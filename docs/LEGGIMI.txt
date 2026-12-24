@@ -1,4 +1,4 @@
-JNR TRAINER 1.3 beta 1
+JNR TRAINER 1.4 beta 1
 ======================
 
 COME SI FA UN QSO
@@ -6,23 +6,32 @@ COME SI FA UN QSO
 2. scrivi il call, Invio    manda call e rapporto
 3. scrivi zona o progressivo, Invio    mette a log e manda TU
 Dopo Invio puoi completare il call mentre viene trasmesso.
-Per correggerlo: torna sul call, correggi e premi Invio. Se zona o progressivo sono vuoti,
-ripete il call corretto; se sono già scritti, mette a log il call corretto e manda solo TU.
-Se metti a log un call sbagliato, il corrispondente di solito richiama: scrivi il call giusto e
-premi Invio entro 25 secondi. Cambia solo il call a log e parte TU con il tuo nominativo e TEST.
+Se hai almeno due caratteri giusti e non più di due sbagliati, il corrispondente più simile
+ripete il proprio nominativo. Per correggerlo: torna sul call, correggi e premi Invio. Se zona o progressivo sono vuoti,
+ripete il call corretto; se sono già scritti, mette a log e manda call corretto e TU.
+Se metti a log un call sbagliato, a volte il corrispondente se ne accorge e richiama dopo il TU:
+il QSO va rifatto da capo, call e numero. Quello sbagliato resta a log con la sua penalità.
 Con "?" nel call (es. K? o W1?) Invio chiede il parziale.
 
 TASTI
 F1 CQ   F2 rapporto   F3 TU   F4 mio call   F5 suo call   F6 QSO B4   F7 ?   F8 AGN / NR?
-Freccia su / giù        velocità, 1 WPM alla volta, anche a trasmissione iniziata
+Freccia su / giù        velocità, 1 WPM alla volta, in ogni modalità e anche in trasmissione.
+                        Durante la sessione puoi usare anche la casella Velocità
 Freccia sx / dx         muove il cursore nel nominativo (dal campo zona: RIT)
 Ctrl sinistro / destro  RIT giù / su; in DXpedition frequenza RX. Un tocco 20 Hz, tenuto scorre
-Ctrl + freccia sx / dx  come sopra, utile se manca il Ctrl destro (con Maiusc: 100 Hz)
+Ctrl + freccia sx / dx  come sopra, ma a passi di 100 Hz (con Maiusc: 20 Hz)
 Ctrl + freccia giù      RIT a zero; in DXpedition RX a UP 1 kHz
 Maiusc sinistro/destro  allarga / stringe il filtro (premuto e rilasciato da solo)
 Spazio                  cambia campo
 Esc                     interrompe la trasmissione
 Alt+F12                 svuota i campi
+
+ALLENAMENTO E GARA
+Allenamento: scegli tu modalità e condizioni.
+Gara: CQ WPX in pile-up, 15 minuti sui 20 m, 5 stazioni, senza QRN, QRM, QSB, flutter e
+chiamate fuori turno. La registrazione è obbligatoria e l'esito si vede solo alla fine.
+Velocità, filtro, tono e RIT restano regolabili. Se la interrompi non è valida.
+In gara punteggio.jnr, Cabrillo e MP3 sono salvati in sola lettura.
 
 NUMERI ABBREVIATI
 Con l'opzione attiva il tuo scambio parte con 5=E, 0=T, 1=A (es. 5NN 001 diventa ENN TTA).
@@ -31,7 +40,8 @@ Nel campo zona o progressivo puoi scrivere T, A, E, N: diventano 0, 1, 5, 9.
 MODALITÀ
 Single call: una stazione alla volta.   Pile-up: più stazioni insieme.
 DXpedition: trasmetti su una frequenza fissa e il pile-up ti chiama sopra, fino ai kHz scelti.
-Lo scambio è solo 5NN. Le bande 30, 17 e 12 m sono disponibili solo qui.
+Lo scambio è solo 5NN: dopo call e Invio il cursore passa al campo 5NN. Da lì Invio manda TU
+e mette a log; se torni sul call e lo correggi, Invio ripete il call corretto. Le bande 30, 17 e 12 m sono disponibili solo qui.
 
 GRAFICO DEL RATEO (single call e pile-up)
 La linea verde è la sessione attuale; le altre sono gli ultimi 3 tentativi completati nella
@@ -43,7 +53,7 @@ sessione.mp3     tutto l'audio ascoltato
 sessione.log     Cabrillo. È una simulazione: non inviarlo a un contest reale
 sessione.adi     solo in DXpedition: ADIF con frequenze TX e RX (non caricarlo su LoTW o ClubLog)
 rapporto.html    errori, punteggio e pulsanti per riascoltare ogni QSO
-sessione.cwv     comandi e seme della sessione, per ricalcolare il punteggio
+punteggio.jnr    file punteggio firmato: se lui, il Cabrillo o l'MP3 vengono modificati, la verifica fallisce
 
 PUNTEGGIO
 CQ WW: 0 punti stesso paese, 1 stesso continente (2 in Nord America), 3 altro continente;
@@ -54,12 +64,28 @@ Nominativo errato o inesistente: meno il doppio dei punti (regola di questa app)
 Zona o progressivo errato, oppure doppio: zero punti.
 DXpedition: 1 punto per QSO corretto, meno 2 per call errato.
 
+NOMINATIVI
+I corrispondenti sono nominativi reali presi da MASTER.DTA; paese e zona vengono da CTY.DAT.
+All'avvio, al massimo una volta al giorno, l'app controlla se su supercheckpartial.com e
+country-files.com ci sono versioni nuove e le scarica. Senza rete usa l'ultima copia disponibile.
+Menu Nominativi:
+  Cerca aggiornamenti       controlla subito
+  Carica da file            usa un MASTER.DTA o CTY.DAT che hai già scaricato
+  Aggiungi nominativi       importa la tua lista: TXT, CSV, SCP o ADIF
+  Rimuovi                   toglie i nominativi aggiunti
+In allenamento circa un corrispondente su cinque viene dalla tua lista. In gara non si usa.
+Le stazioni mandano a caso lo zero iniziale: 03 o 3, 058 o 58. Per il log è lo stesso.
+
 CODICE SESSIONE
-Con lo stesso codice il generatore parte uguale per tutti e i disturbi sono sempre attivi.
+Con lo stesso codice e lo stesso elenco nominativi il generatore parte uguale per tutti e i disturbi sono sempre attivi.
 L'esito dei QSO si vede solo alla fine.
 
 VERIFICA
-cwverify.exe sessione.cwv sessione.log    rigioca la sessione e ricalcola il punteggio
+Menu Aiuto > Verifica un file punteggio: rigioca la sessione e ricalcola il punteggio.
+Da riga di comando: cwverify.exe punteggio.jnr sessione.log sessione.mp3
+Se la sessione usa un altro elenco: cwverify.exe -data elenco.dat punteggio.jnr ...
+Gli elenchi usati sono in %APPDATA%\JNR Trainer\dati.
 
 LICENZE
+MASTER.DTA: Super Check Partial. CTY.DAT: Jim Reisert AD1C.
 L'MP3 usa LAME 3.99.5 (LGPL). Sorgenti di app e LAME: https://github.com/IU4JNR/JNR_Trainer
