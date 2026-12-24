@@ -1,4 +1,4 @@
-JNR TRAINER 1.6.0
+JNR TRAINER 1.7.0
 =================
 
 MAKING A QSO
@@ -19,6 +19,8 @@ With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
 F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
+F2 repeats only report and exchange (5NN 001), without the call if you already sent it.
+Above 5 QSOs in the last minute Enter closes with EE instead of TU and your callsign.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
 exchange (NR?, LOC? or RST?). After F5 the station confirms its call and the cursor stays there.
 PgUp / PgDn             speed, 1 WPM steps, in every mode and even while sending.
@@ -97,6 +99,11 @@ Callsigns menu:
   Remove                    remove the callsigns you added
 In training about one station in five comes from your list. It is never used in a race.
 Stations send leading zeros at random: 03 or 3, 058 or 58. The log treats them the same.
+
+PROGRAM UPDATES
+At startup, at most once a day, the app checks GitHub for a new version. It downloads and
+installs it only if you accept, never during a session. If you answer No it does not ask again
+for that version. To check now: Help > Check for new versions.
 
 SESSION CODE
 With the same code and the same call list the generator starts identically for everyone and all band conditions are on.

@@ -1,4 +1,4 @@
-JNR TRAINER 1.6.0
+JNR TRAINER 1.7.0
 =================
 
 COME SI FA UN QSO
@@ -19,6 +19,8 @@ Con "?" nel call (es. K? o W1?) Invio chiede il parziale.
 
 TASTI
 F1 CQ   F2 rapporto   F3 TU   F4 mio call   F5 suo call   F6 QSO B4   F7 ?   F8 richiesta
+F2 ripete solo rapporto e scambio (5NN 001), senza il nominativo se l'hai già trasmesso.
+Oltre 5 QSO nell'ultimo minuto Invio chiude con EE al posto di TU e del tuo nominativo.
 F8 dal campo nominativo chiede il call (CALL?); dal secondo campo chiede lo scambio
 (NR?, LOC? o RST?). Dopo F5 il corrispondente conferma il suo call e il cursore resta lì.
 Pag su / Pag giù        velocità, 1 WPM alla volta, in ogni modalità e anche in trasmissione.
@@ -96,6 +98,11 @@ Menu Nominativi:
   Rimuovi                   toglie i nominativi aggiunti
 In allenamento circa un corrispondente su cinque viene dalla tua lista. In gara non si usa.
 Le stazioni mandano a caso lo zero iniziale: 03 o 3, 058 o 58. Per il log è lo stesso.
+
+AGGIORNAMENTI DEL PROGRAMMA
+All'avvio, al massimo una volta al giorno, l'app controlla su GitHub se c'è una versione nuova.
+La scarica e la installa solo se accetti, e mai durante una sessione. Se rispondi No non lo chiede
+più per quella versione. Per controllare subito: menu Aiuto > Cerca nuove versioni.
 
 CODICE SESSIONE
 Con lo stesso codice e lo stesso elenco nominativi il generatore parte uguale per tutti e i disturbi sono sempre attivi.

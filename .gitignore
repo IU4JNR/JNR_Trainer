@@ -3,3 +3,4 @@ build/
 *.o
 !download/*.exe
 jnr_sign.key
+/version.txt
