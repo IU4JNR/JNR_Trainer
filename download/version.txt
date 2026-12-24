@@ -1,5 +1,5 @@
-version=1.7.0
-file=JNR_Trainer_Setup_1.7.0.exe
-sha256=6b8d7539b98c3dc30ad1b414aeb2dc39498c68c08a20a1dff64a22977fb60ebe
-it=Controllo automatico delle nuove versioni; F2 ripete solo rapporto e scambio; oltre 5 QSO al minuto chiude con EE.
-en=Automatic check for new versions; F2 repeats only report and exchange; above 5 QSOs per minute it closes with EE.
+version=1.7.1
+file=JNR_Trainer_Setup_1.7.1.exe
+sha256=2be3abe116a47079b33674ead718c918c946f9355ff83bf2a1bccf65db8deb57
+it=Messaggi F1-F8 modificabili con > e < per la velocità; segnali più vari; numeri abbreviati anche dai corrispondenti; propagazione tipica della banda; tasto verde per aggiornare.
+en=Editable F1-F8 messages with > and < for speed; more varied signals; cut numbers from other stations too; typical band propagation; green button to update.

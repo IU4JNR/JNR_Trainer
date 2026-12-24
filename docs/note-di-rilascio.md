@@ -1,10 +1,15 @@
 **Italiano**
 
-JNR Trainer 1.7.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 1.7.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.1.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 1.5.0:
 
-- Controllo automatico delle nuove versioni, con installazione solo se accetti
+- Messaggi F1-F8 modificabili: `>` aumenta e `<` riduce la velocità di 2 WPM
+- Stazioni con velocità, nota e forza diverse
+- Numeri abbreviati scelti uno per uno, e mandati anche dai corrispondenti
+- In allenamento, propagazione tipica della banda per stagione e locatore
+- Tasto verde lampeggiante quando c'è una nuova versione: un clic e il programma si aggiorna
+- In gara l'elenco nominativi è quello incluso, uguale per tutti
 - File punteggio, Cabrillo e MP3 con nome unico, che contiene il nominativo usato
 - Sessioni e gare salvate sul disco del PC, mai su OneDrive
 - Invio dal nominativo chiude il QSO se lo scambio è già passato
@@ -17,11 +22,16 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 1.7.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 1.7.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.1.exe` and run it: you can choose Italian or English.
 
 What's new since 1.5.0:
 
-- Automatic check for new versions, installed only if you accept
+- Editable F1-F8 messages: `>` raises and `<` lowers the speed by 2 WPM
+- Stations with different speed, pitch and strength
+- Cut numbers chosen one by one, and also sent by other stations
+- In training, typical band propagation for season and locator
+- Blinking green button when a new version is available: one click and the program updates
+- Races use the built-in callsign list, the same for everyone
 - Score file, Cabrillo and MP3 with a unique name that includes the callsign used
 - Sessions and races saved on the PC's own disk, never on OneDrive
 - Enter from the callsign field closes the QSO once the exchange has been passed
@@ -32,4 +42,4 @@ What's new since 1.5.0:
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `6b8d7539b98c3dc30ad1b414aeb2dc39498c68c08a20a1dff64a22977fb60ebe`
+SHA-256: `2be3abe116a47079b33674ead718c918c946f9355ff83bf2a1bccf65db8deb57`

@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.0
+JNR TRAINER 1.7.1
 =================
 
 COME SI FA UN QSO
@@ -33,6 +33,16 @@ Spazio                  cambia campo
 Esc                     interrompe la trasmissione
 Alt+F12                 svuota i campi
 
+MESSAGGI F1-F8
+Menu Messaggi, oppure il tasto "Messaggi F1-F8...", a sessione ferma: puoi cambiare ogni messaggio.
+>   aumenta la velocità di 2 WPM        <   la riduce di 2 WPM
+Puoi ripeterli (>> vale 4 WPM) e metterli in qualsiasi punto: valgono da lì alla fine del campo,
+poi la velocità torna normale. Esempio: >>5NN<< oppure CQ >{MYCALL}< TEST.
+{MYCALL} mio call   {CALL} suo call   {EXCH} zona, progressivo o locatore   {ASK} CALL?, NR?...
+Invio unisce tre campi, ognuno con i suoi modificatori: F5 Suo call, F2 RST e F2 Scambio. Quando
+chiude il QSO usa F3 TU. La finestra mostra a che velocità parte ogni parte del messaggio.
+I messaggi per la DXpedition sono separati dagli altri. Oltre 5 QSO al minuto resta EE.
+
 ALLENAMENTO E GARA
 Allenamento: scegli tu modalità e condizioni.
 Gara: CQ WPX in pile-up, 15 minuti sui 20 m, 5 stazioni, senza QRN, QRM, QSB, flutter e
@@ -41,7 +51,9 @@ Velocità, filtro, tono e RIT restano regolabili. Se la interrompi non è valida
 In gara file punteggio, Cabrillo e MP3 sono salvati in sola lettura.
 
 NUMERI ABBREVIATI
-Con l'opzione attiva il tuo scambio parte con 5=E, 0=T, 1=A (es. 5NN 001 diventa ENN TTA).
+Abbrevio: scegli quali numeri abbreviare nel tuo scambio, 5=E, 0=T, 1=A e 9=N, uno per uno.
+Abbreviano anche i corrispondenti: circa la metà manda numeri abbreviati, ognuno a modo suo
+(05T, T58, 0N1...). In gara è sempre attivo.
 Nel campo zona o progressivo puoi scrivere T, A, E, N: diventano 0, 1, 5, 9.
 
 MODALITÀ
@@ -53,6 +65,15 @@ Lo scambio è solo il rapporto e ognuno risponde a modo suo (R 5NN TU, 5NN TU, R
 e mette a log; se torni sul call e lo correggi, Invio manda call corretto e TU. Per ripetere il
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
+
+STAZIONI E PROPAGAZIONE
+Ogni stazione del pile-up ha velocità, nota e forza proprie: alcune arrivano forti, altre deboli.
+In allenamento la banda scelta porta la propagazione tipica della stagione, vista dal tuo locatore:
+d'inverno i 160 m danno soprattutto l'Europa, i 15 e 10 m soprattutto il DX; d'estate i 10 e 6 m
+aprono in E sporadico. I percorsi difficili arrivano più deboli, e il rumore cambia con la banda.
+La stagione è quella della data del PC. Valgono le ore buone per la banda, non l'ora attuale.
+Sono medie tipiche, non una previsione. Senza locatore l'app usa la zona del tuo nominativo.
+In gara e con il codice sessione la propagazione è spenta: condizioni uguali per tutti.
 
 GRAFICO DEL RATEO (tutte le modalità)
 La linea verde è la sessione attuale; le altre sono gli ultimi 3 tentativi completati nella
@@ -96,13 +117,15 @@ Menu Nominativi:
   Carica da file            usa un MASTER.DTA o CTY.DAT che hai già scaricato
   Aggiungi nominativi       importa la tua lista: TXT, CSV, SCP o ADIF
   Rimuovi                   toglie i nominativi aggiunti
-In allenamento circa un corrispondente su cinque viene dalla tua lista. In gara non si usa.
+In allenamento circa un corrispondente su cinque viene dalla tua lista.
+In gara si usano sempre gli elenchi inclusi nel programma, uguali per tutti.
 Le stazioni mandano a caso lo zero iniziale: 03 o 3, 058 o 58. Per il log è lo stesso.
 
 AGGIORNAMENTI DEL PROGRAMMA
-All'avvio, al massimo una volta al giorno, l'app controlla su GitHub se c'è una versione nuova.
-La scarica e la installa solo se accetti, e mai durante una sessione. Se rispondi No non lo chiede
-più per quella versione. Per controllare subito: menu Aiuto > Cerca nuove versioni.
+A ogni avvio l'app controlla su GitHub se c'è una versione nuova. Se c'è, sopra la frequenza TX
+lampeggia un tasto verde: premilo e il programma la scarica, si chiude, si aggiorna e riparte.
+Impostazioni e sessioni restano. Durante una sessione il tasto è nascosto.
+Per controllare subito: menu Aiuto > Cerca nuove versioni.
 
 CODICE SESSIONE
 Con lo stesso codice e lo stesso elenco nominativi il generatore parte uguale per tutti e i disturbi sono sempre attivi.

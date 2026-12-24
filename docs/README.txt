@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.0
+JNR TRAINER 1.7.1
 =================
 
 MAKING A QSO
@@ -33,6 +33,16 @@ Space                   switch field
 Esc                     stop sending
 Alt+F12                 clear the fields
 
+F1-F8 MESSAGES
+Messages menu, or the "F1-F8 messages..." button, while no session is running: you can edit them all.
+>   raises the speed by 2 WPM           <   lowers it by 2 WPM
+Repeat them if you like (>> is 4 WPM) and put them anywhere: they apply from there to the end of
+the field, then the speed goes back to normal. Example: >>5NN<< or CQ >{MYCALL}< TEST.
+{MYCALL} my call   {CALL} his call   {EXCH} zone, serial or locator   {ASK} CALL?, NR?...
+Enter joins three fields, each with its own modifiers: F5 His call, F2 RST and F2 Exchange. When
+it closes the QSO it uses F3 TU. The window shows the speed of each part of the message.
+DXpedition messages are separate from the others. Above 5 QSOs per minute EE is still used.
+
 TRAINING AND RACE
 Training: you choose mode and conditions.
 Race: CQ WPX pile-up, 15 minutes on 20 m, 5 stations, no QRN, QRM, QSB, flutter or lids.
@@ -41,7 +51,9 @@ can still be adjusted. A race stopped early is not valid.
 In a race the score file, Cabrillo and MP3 are saved as read-only.
 
 CUT NUMBERS
-With this option your exchange is sent with 5=E, 0=T, 1=A (e.g. 5NN 001 becomes ENN TTA).
+I send: choose which numbers to cut in your exchange, 5=E, 0=T, 1=A and 9=N, one by one.
+Other stations send cut numbers: about half of them do, each in its own way (05T, T58, 0N1...).
+Always on in a race.
 In the zone or serial field you can type T, A, E, N: they become 0, 1, 5, 9.
 
 MODES
@@ -53,6 +65,15 @@ The exchange is just the report and everyone answers differently (R 5NN TU, 5NN 
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and TU. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
+
+STATIONS AND PROPAGATION
+Each station in the pile-up has its own speed, pitch and strength: some are loud, others weak.
+In training the band you choose brings its typical propagation for the season, seen from your
+locator: in winter 160 m is mostly local, 15 and 10 m mostly DX; in summer 10 and 6 m open on
+sporadic E. Difficult paths are weaker, and the noise changes with the band.
+The season comes from the PC date. It assumes the good hours for the band, not the current time.
+These are typical averages, not a forecast. Without a locator the app uses your callsign's area.
+In a race and with a session code propagation is off: same conditions for everyone.
 
 RATE CHART (all modes)
 The green line is the current session; the others are the last 3 completed attempts in the same
@@ -97,13 +118,15 @@ Callsigns menu:
   Load from file            use a MASTER.DTA or CTY.DAT you already downloaded
   Add callsigns             import your own list: TXT, CSV, SCP or ADIF
   Remove                    remove the callsigns you added
-In training about one station in five comes from your list. It is never used in a race.
+In training about one station in five comes from your list.
+Races always use the lists built into the program, the same for everyone.
 Stations send leading zeros at random: 03 or 3, 058 or 58. The log treats them the same.
 
 PROGRAM UPDATES
-At startup, at most once a day, the app checks GitHub for a new version. It downloads and
-installs it only if you accept, never during a session. If you answer No it does not ask again
-for that version. To check now: Help > Check for new versions.
+At every startup the app checks GitHub for a new version. If there is one, a green button blinks
+above the TX frequency: press it and the program downloads it, closes, updates and restarts.
+Settings and sessions are kept. The button is hidden during a session.
+To check now: Help > Check for new versions.
 
 SESSION CODE
 With the same code and the same call list the generator starts identically for everyone and all band conditions are on.
