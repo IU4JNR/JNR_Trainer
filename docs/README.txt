@@ -1,5 +1,5 @@
-JNR TRAINER 1.4 beta 1
-======================
+JNR TRAINER 1.5.0
+=================
 
 MAKING A QSO
 1. Enter           call CQ
@@ -7,8 +7,9 @@ MAKING A QSO
 3. type zone or serial, Enter    logs the QSO and sends TU
 After Enter you can keep typing the call while it is being sent.
 With at least two right characters and no more than two wrong, the closest station repeats its
-own call. To correct it: go back to the call, fix it and press Enter. If zone or serial is empty, the
-corrected call is repeated; if it is filled in, the QSO is logged and corrected call plus TU are sent.
+own call. After Enter the cursor moves to the second
+field: Left arrow (or Backspace when empty) returns to the call, and Enter sends it again
+repeated with the report (e.g. SM6GOB 5NN 001). TU and logging happen only on the next Enter.
 If you log a wrong call, the other station sometimes notices and calls again after your TU:
 the QSO must be redone from scratch, call and number. The wrong one stays logged with its penalty.
 With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
@@ -17,7 +18,7 @@ KEYS
 F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 AGN / NR?
 Up / Down arrow         speed, 1 WPM steps, in every mode and even while sending.
                         The Speed box also works during a session
-Left / Right arrow      move the cursor in the callsign (from the zone field: RIT)
+Left / Right arrow      move the cursor in the callsign; Left from the second field returns to the call
 Left / Right Ctrl       RIT down / up; RX frequency in DXpedition mode. Tap 20 Hz, hold to scroll
 Ctrl + Left / Right     same, in 100 Hz steps (with Shift: 20 Hz)
 Ctrl + Down             RIT to zero; RX to UP 1 kHz in DXpedition mode
@@ -39,11 +40,14 @@ In the zone or serial field you can type T, A, E, N: they become 0, 1, 5, 9.
 
 MODES
 Single call: one station at a time.   Pile-up: several stations together.
+Contest: like a real contest, with waves of callers and moments when nobody answers.
+The 6 m band and the locator exchange are available only here.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.
-The exchange is just 5NN: after call and Enter the cursor moves to the 5NN field. From there Enter
-sends TU and logs; if you go back and fix the call, Enter repeats the corrected call. 30, 17 and 12 m are available only here.
+The exchange is just the report and everyone answers differently (R 5NN TU, 5NN TU, R 599...): after call and Enter the cursor moves to the 5NN field. From there Enter
+sends TU and logs; if you go back and fix the call, Enter repeats corrected call and 5NN. 
+30, 17 and 12 m are available only here.
 
-RATE CHART (single call and pile-up)
+RATE CHART (all modes)
 The green line is the current session; the others are the last 3 completed attempts in the same
 mode. Completed: time expired, or a free session of at least one minute with one QSO.
 The value is a 3-minute average and counts every logged QSO.
@@ -55,13 +59,21 @@ sessione.adi     DXpedition only: ADIF with TX and RX frequencies (do not upload
 rapporto.html    report: errors, score and buttons to replay each QSO
 punteggio.jnr    signed score file: if it, the Cabrillo or the MP3 is changed, verification fails
 
+EXCHANGE
+CQ WW: report + CQ zone. CQ WPX: report + serial (yours advances by itself).
+Locator: report + 6-character locator. Enter yours in "My locator".
+Received serials stay close to yours: if you send 3 you get low numbers, not 456.
+Station locators are plausible for the area, not the real ones.
+There are at most two dupes per session, never in a row.
+
 SCORING
 CQ WW: 0 points same country, 1 same continent (2 in North America), 3 other continents;
 multipliers are zones + countries.
 CQ WPX: as above, but 1 point for your own country and double points for the others on 160, 80
 and 40 m; multipliers are prefixes.
+Locator: one point per kilometre, no multipliers.
 Busted or non-existent call: minus twice the points (this app's own rule).
-Wrong zone or serial, or dupe: zero points.
+Wrong zone, serial or locator, or dupe: zero points.
 DXpedition: 1 point per correct QSO, minus 2 per busted call.
 
 CALLSIGNS
