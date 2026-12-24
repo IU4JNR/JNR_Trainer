@@ -1,10 +1,13 @@
-JNR TRAINER 1.7.1
+JNR TRAINER 1.7.2
 =================
 
 MAKING A QSO
 1. Enter           call CQ
 2. type the call, Enter     sends call and report
 3. type zone or serial, Enter    logs the QSO and sends TU
+With the cursor on the second field (report, zone, serial or locator) Enter always logs the QSO.
+If you are still sending, it does so as soon as the transmission ends; Esc cancels it. If the
+received exchange is missing or not valid it asks for it; if you have not sent your report, it sends it.
 After Enter you can keep typing the call while it is being sent.
 With at least two right characters and no more than two wrong, the closest station repeats its
 own call. After Enter the cursor moves to the

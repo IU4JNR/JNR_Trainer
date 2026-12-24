@@ -1,2 +1,2 @@
-it=Messaggi F1-F8 modificabili con > e < per la velocità; segnali più vari; numeri abbreviati anche dai corrispondenti; propagazione tipica della banda; tasto verde per aggiornare.
-en=Editable F1-F8 messages with > and < for speed; more varied signals; cut numbers from other stations too; typical band propagation; green button to update.
+it=Con il cursore sul rapporto Invio mette sempre a log, anche se premuto mentre stai ancora trasmettendo.
+en=With the cursor on the report field Enter always logs the QSO, even if pressed while still sending.

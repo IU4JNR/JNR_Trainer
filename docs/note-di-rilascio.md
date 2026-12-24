@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 1.7.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 1.7.2 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.2.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 1.5.0:
 
+- Con il cursore sul rapporto Invio mette sempre a log, anche durante la trasmissione
 - Messaggi F1-F8 modificabili: `>` aumenta e `<` riduce la velocità di 2 WPM
 - Stazioni con velocità, nota e forza diverse
 - Numeri abbreviati scelti uno per uno, e mandati anche dai corrispondenti
@@ -22,10 +23,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 1.7.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 1.7.2 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.2.exe` and run it: you can choose Italian or English.
 
 What's new since 1.5.0:
 
+- With the cursor on the report field Enter always logs, even while still sending
 - Editable F1-F8 messages: `>` raises and `<` lowers the speed by 2 WPM
 - Stations with different speed, pitch and strength
 - Cut numbers chosen one by one, and also sent by other stations
@@ -42,4 +44,4 @@ What's new since 1.5.0:
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `2be3abe116a47079b33674ead718c918c946f9355ff83bf2a1bccf65db8deb57`
+SHA-256: `0dc1ba960e3fb2c0459fde1a5a5d81251ef2832b09af8a81df6550839c4e5589`

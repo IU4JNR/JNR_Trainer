@@ -1,10 +1,13 @@
-JNR TRAINER 1.7.1
+JNR TRAINER 1.7.2
 =================
 
 COME SI FA UN QSO
 1. Invio           chiama CQ
 2. scrivi il call, Invio    manda call e rapporto
 3. scrivi zona o progressivo, Invio    mette a log e manda TU
+Con il cursore sul secondo campo (rapporto, zona, progressivo o locatore) Invio mette sempre a log.
+Se stai ancora trasmettendo lo fa appena la trasmissione finisce; Esc lo annulla. Se lo scambio
+ricevuto manca o non è valido lo chiede; se non hai ancora mandato il tuo rapporto, lo manda.
 Dopo Invio puoi completare il call mentre viene trasmesso.
 Se hai almeno due caratteri giusti e non più di due sbagliati, il corrispondente più simile
 ripete il proprio nominativo. Dopo Invio il cursore passa al
