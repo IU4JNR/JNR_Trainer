@@ -1,4 +1,4 @@
-JNR TRAINER 1.5.0
+JNR TRAINER 1.6.0
 =================
 
 MAKING A QSO
@@ -7,22 +7,26 @@ MAKING A QSO
 3. type zone or serial, Enter    logs the QSO and sends TU
 After Enter you can keep typing the call while it is being sent.
 With at least two right characters and no more than two wrong, the closest station repeats its
-own call. After Enter the cursor moves to the second
-field: Left arrow (or Backspace when empty) returns to the call, and Enter sends it again
-repeated with the report (e.g. SM6GOB 5NN 001). TU and logging happen only on the next Enter.
+own call. After Enter the cursor moves to the
+second field; Left arrow or Space returns to the call. From there Enter does this:
+  exchange already passed   sends TU and calls. If you fixed the call: SM6GOB TU IU4JNR TEST
+  exchange still empty      repeats only the fixed call; if unchanged, call and report
+If the station you just logged asks NR?, LOC?, RST? or AGN after your TU, press F2 with empty
+fields: the app repeats the last QSO's exchange, then TU and calls (012 012 TU IU4JNR TEST).
 If you log a wrong call, the other station sometimes notices and calls again after your TU:
 the QSO must be redone from scratch, call and number. The wrong one stays logged with its penalty.
 With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
-F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 AGN / NR?
-Up / Down arrow         speed, 1 WPM steps, in every mode and even while sending.
+F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
+F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
+exchange (NR?, LOC? or RST?). After F5 the station confirms its call and the cursor stays there.
+PgUp / PgDn             speed, 1 WPM steps, in every mode and even while sending.
                         The Speed box also works during a session
+Up / Down arrow         RIT in 10 Hz steps; RX frequency in 100 Hz steps in DXpedition mode
 Left / Right arrow      move the cursor in the callsign; Left from the second field returns to the call
-Left / Right Ctrl       RIT down / up; RX frequency in DXpedition mode. Tap 20 Hz, hold to scroll
-Ctrl + Left / Right     same, in 100 Hz steps (with Shift: 20 Hz)
 Ctrl + Down             RIT to zero; RX to UP 1 kHz in DXpedition mode
-Left / Right Shift      wider / narrower filter (pressed and released alone)
+Left / Right Shift      narrower / wider filter (pressed and released alone)
 Space                   switch field
 Esc                     stop sending
 Alt+F12                 clear the fields
@@ -32,7 +36,7 @@ Training: you choose mode and conditions.
 Race: CQ WPX pile-up, 15 minutes on 20 m, 5 stations, no QRN, QRM, QSB, flutter or lids.
 Recording is mandatory and results are shown only at the end. Speed, filter, pitch and RIT
 can still be adjusted. A race stopped early is not valid.
-In a race punteggio.jnr, Cabrillo and MP3 are saved as read-only.
+In a race the score file, Cabrillo and MP3 are saved as read-only.
 
 CUT NUMBERS
 With this option your exchange is sent with 5=E, 0=T, 1=A (e.g. 5NN 001 becomes ENN TTA).
@@ -44,7 +48,8 @@ Contest: like a real contest, with waves of callers and moments when nobody answ
 The 6 m band and the locator exchange are available only here.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.
 The exchange is just the report and everyone answers differently (R 5NN TU, 5NN TU, R 599...): after call and Enter the cursor moves to the 5NN field. From there Enter
-sends TU and logs; if you go back and fix the call, Enter repeats corrected call and 5NN. 
+sends TU and logs; if you go back and fix the call, Enter sends the corrected
+call and TU. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
 
 RATE CHART (all modes)
@@ -52,12 +57,17 @@ The green line is the current session; the others are the last 3 completed attem
 mode. Completed: time expired, or a free session of at least one minute with one QSO.
 The value is a 3-minute average and counts every logged QSO.
 
-SESSION FILES (Documents\JNR Trainer)
-sessione.mp3     everything you heard
-sessione.log     Cabrillo. It is a simulation: do not submit it to a real contest
-sessione.adi     DXpedition only: ADIF with TX and RX frequencies (do not upload to LoTW or ClubLog)
-rapporto.html    report: errors, score and buttons to replay each QSO
-punteggio.jnr    signed score file: if it, the Cabrillo or the MP3 is changed, verification fails
+SESSION FILES
+They are in C:\Users\<user name>\JNR Trainer, in the Sessioni (sessions) and Gare (races) folders:
+on the PC's own disk, never on OneDrive. Each session has a unique name with callsign, UTC date and
+time, type and code:
+  IU4JNR_20261224_145100Z_GARA-WPX_7F3A9C21
+.jnr             signed score file: if it, the Cabrillo or the MP3 is changed, verification fails.
+                 It also holds the unique session identifier
+.log             Cabrillo. It is a simulation: do not submit it to a real contest
+.mp3             everything you heard
+_rapporto.html   report: errors, score and buttons to replay each QSO
+.adi             DXpedition only: ADIF with TX and RX frequencies (do not upload to LoTW or ClubLog)
 
 EXCHANGE
 CQ WW: report + CQ zone. CQ WPX: report + serial (yours advances by itself).
@@ -94,8 +104,8 @@ QSO results are shown only at the end.
 
 VERIFICATION
 Help > Verify a score file: replays the session and recomputes the score.
-Command line: cwverify.exe -en punteggio.jnr sessione.log sessione.mp3
-If the session used another list: cwverify.exe -en -data list.dat punteggio.jnr ...
+Command line: cwverify.exe -en NOME.jnr NOME.log NOME.mp3
+If the session used another list: cwverify.exe -en -data list.dat NOME.jnr ...
 The lists used are in %APPDATA%\JNR Trainer\dati.
 
 LICENSES

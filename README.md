@@ -18,7 +18,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 - Grafico del rateo confrontato con gli ultimi 3 tentativi
 - MP3, Cabrillo, ADIF (DXpedition) e rapporto con riascolto degli errori
 
-**Installazione:** scarica **[JNR Trainer 1.5.0](../../raw/main/download/JNR_Trainer_Setup_1.5.0.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
+**Installazione:** scarica **[JNR Trainer 1.6.0](../../raw/main/download/JNR_Trainer_Setup_1.6.0.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
 
 Tasti e regole sono in [docs/LEGGIMI.txt](docs/LEGGIMI.txt). I log sono simulazioni: non inviarli a contest reali, LoTW o ClubLog.
 
@@ -38,13 +38,15 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 - Rate chart compared with your last 3 attempts
 - MP3, Cabrillo, ADIF (DXpedition) and a report that replays your errors
 
-**Install:** download **[JNR Trainer 1.5.0](../../raw/main/download/JNR_Trainer_Setup_1.5.0.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
+**Install:** download **[JNR Trainer 1.6.0](../../raw/main/download/JNR_Trainer_Setup_1.6.0.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
 
 Keys and rules are in [docs/README.txt](docs/README.txt). Logs are simulations: do not submit them to real contests, LoTW or ClubLog.
 
 Tested in Wine, not yet extensively on Windows. Please report problems in Issues.
 
 ## Build
+
+GitHub Actions runs the tests and builds the installer on every code change: see the [Actions](../../actions/workflows/build.yml) page. Official builds need the `JNR_SIGN_KEY` repository secret.
 
 `./build.sh` needs mingw-w64 (posix threads) and, for the installer, NSIS. The engine (`src/engine.cpp`, `src/calls.cpp`, `src/session.cpp`) is portable C++17; `src/cwverify.cpp` replays a session and recomputes its score.
 
