@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.3
+JNR TRAINER 1.7.4
 =================
 
 COME SI FA UN QSO
@@ -64,6 +64,8 @@ Single call: una stazione alla volta.   Pile-up: più stazioni insieme.
 Contest: come un contest vero, con ondate di chiamate e momenti in cui non risponde nessuno.
 Solo qui ci sono la banda dei 6 m e lo scambio con il locatore.
 DXpedition: trasmetti su una frequenza fissa e il pile-up ti chiama sopra, fino ai kHz scelti.
+F1 (o Invio a campi vuoti) manda prima la chiamata intera, CQ CQ IU4JNR UP, poi quella ridotta,
+IU4JNR UP. Dopo due ridotte senza risposta torna a quella intera. I due testi si modificano.
 All'inizio il pile-up sta nei primi 2 kHz, poi si allarga fino a riempire tutto lo split: dopo 10
 minuti, o a metà delle sessioni più brevi di 20. Stazioni: basso 0-15, medio 16-30, alto 31-60; il
 numero cambia di continuo dentro la fascia scelta.

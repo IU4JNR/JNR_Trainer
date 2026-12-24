@@ -1,2 +1,2 @@
-it=DXpedition: il pile-up parte in 2 kHz e si allarga a tutto lo split; stazioni basso, medio o alto, fino a 60.
-en=DXpedition: the pile-up starts in 2 kHz and spreads over the whole split; low, medium or high station count, up to 60.
+it=Corrispondenti più pronti a rispondere; in DXpedition la prima chiamata è intera, le successive ridotte.
+en=Stations answer more promptly; in DXpedition the first call is full, the next ones are short.
