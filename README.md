@@ -15,7 +15,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 - Grafico del rateo confrontato con gli ultimi 3 tentativi
 - MP3, Cabrillo, ADIF (DXpedition) e rapporto con riascolto degli errori
 
-**Installazione:** scarica `JNR_Trainer_Setup` dalla pagina [Releases](../../releases) e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
+**Installazione:** scarica **[JNR Trainer 1.3.0 beta 1](../../raw/main/download/JNR_Trainer_Setup_1.3.0-beta.1.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
 
 Tasti e regole sono in [docs/LEGGIMI.txt](docs/LEGGIMI.txt). I log sono simulazioni: non inviarli a contest reali, LoTW o ClubLog.
 
@@ -32,7 +32,7 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 - Rate chart compared with your last 3 attempts
 - MP3, Cabrillo, ADIF (DXpedition) and a report that replays your errors
 
-**Install:** download `JNR_Trainer_Setup` from [Releases](../../releases) and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
+**Install:** download **[JNR Trainer 1.3.0 beta 1](../../raw/main/download/JNR_Trainer_Setup_1.3.0-beta.1.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
 
 Keys and rules are in [docs/README.txt](docs/README.txt). Logs are simulations: do not submit them to real contests, LoTW or ClubLog.
 
