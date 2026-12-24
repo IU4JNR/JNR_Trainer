@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 1.7.2 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.2.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 1.7.3 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.7.3.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 1.5.0:
 
+- DXpedition: pile-up che parte in 2 kHz e si allarga a tutto lo split, con affluenza bassa, media o alta fino a 60 stazioni
 - Con il cursore sul rapporto Invio mette sempre a log, anche durante la trasmissione
 - Messaggi F1-F8 modificabili: `>` aumenta e `<` riduce la velocità di 2 WPM
 - Stazioni con velocità, nota e forza diverse
@@ -23,10 +24,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 1.7.2 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.2.exe` and run it: you can choose Italian or English.
+JNR Trainer 1.7.3 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.7.3.exe` and run it: you can choose Italian or English.
 
 What's new since 1.5.0:
 
+- DXpedition: the pile-up starts in 2 kHz and spreads over the whole split, with low, medium or high activity up to 60 stations
 - With the cursor on the report field Enter always logs, even while still sending
 - Editable F1-F8 messages: `>` raises and `<` lowers the speed by 2 WPM
 - Stations with different speed, pitch and strength
@@ -44,4 +46,4 @@ What's new since 1.5.0:
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `0dc1ba960e3fb2c0459fde1a5a5d81251ef2832b09af8a81df6550839c4e5589`
+SHA-256: `eea0848e128accfba963d3677f4184d846b40ae3f50339bddf74a6b3f529ba17`

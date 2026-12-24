@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.2
+JNR TRAINER 1.7.3
 =================
 
 MAKING A QSO
@@ -64,6 +64,9 @@ Single call: one station at a time.   Pile-up: several stations together.
 Contest: like a real contest, with waves of callers and moments when nobody answers.
 The 6 m band and the locator exchange are available only here.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.
+At first the pile-up sits in the first 2 kHz, then it spreads until it fills the whole split: after
+10 minutes, or halfway through sessions shorter than 20. Stations: low 0-15, medium 16-30, high
+31-60; the number keeps changing within the chosen range.
 The exchange is just the report and everyone answers differently (R 5NN TU, 5NN TU, R 599...): after call and Enter the cursor moves to the 5NN field. From there Enter
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and TU. To repeat the report without closing the QSO use F2. 

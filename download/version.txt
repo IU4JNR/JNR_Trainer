@@ -1,5 +1,5 @@
-version=1.7.2
-file=JNR_Trainer_Setup_1.7.2.exe
-sha256=0dc1ba960e3fb2c0459fde1a5a5d81251ef2832b09af8a81df6550839c4e5589
-it=Con il cursore sul rapporto Invio mette sempre a log, anche se premuto mentre stai ancora trasmettendo.
-en=With the cursor on the report field Enter always logs the QSO, even if pressed while still sending.
+version=1.7.3
+file=JNR_Trainer_Setup_1.7.3.exe
+sha256=eea0848e128accfba963d3677f4184d846b40ae3f50339bddf74a6b3f529ba17
+it=DXpedition: il pile-up parte in 2 kHz e si allarga a tutto lo split; stazioni basso, medio o alto, fino a 60.
+en=DXpedition: the pile-up starts in 2 kHz and spreads over the whole split; low, medium or high station count, up to 60.
