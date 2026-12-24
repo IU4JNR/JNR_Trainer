@@ -48,7 +48,7 @@ Tested in Wine, not yet extensively on Windows. Please report problems in Issues
 
 ## Build
 
-To publish a version: raise `APP_VERSION` in `src/version.h`, update `docs/novita.txt`, build, then put the installer and the generated `version.txt` in `download/`. The app reads that file to offer the update.
+To publish a version: raise `APP_VERSION` in `src/version.h`, update `docs/novita.txt`, build, then put the installer and the generated `version.txt` in `download/`. The app reads that file to offer the update. Finally update `docs/note-di-rilascio.md` and start [Pubblica release](../../actions/workflows/release.yml) from the Actions page: it publishes that installer as the latest release and removes the older ones.
 
 GitHub Actions runs the tests and builds the installer on every code change: see the [Actions](../../actions/workflows/build.yml) page. Official builds need the `JNR_SIGN_KEY` repository secret.
 
