@@ -1,4 +1,4 @@
-JNR TRAINER 2.2.1
+JNR TRAINER 2.2.2
 =================
 
 MAKING A QSO
@@ -11,9 +11,10 @@ received exchange is missing or not valid it asks for it; if you have not sent y
 After Enter you can keep typing the call while it is being sent.
 With at least two right characters and no more than two wrong, the closest station repeats its
 own call. After Enter the cursor moves to the
-second field; Left arrow or Space returns to the call. From there Enter does this:
-  exchange already passed   sends TU and calls. If you fixed the call: SM6GOB TU IU4JNR TEST
-  exchange still empty      repeats only the fixed call; if unchanged, call and report
+second field; Left arrow or Space returns to the call. If you complete or fix it, Enter or F2:
+  exchange already typed    logs, sends the fixed call, TU and calls: SM6GOB TU IU4JNR TEST
+  exchange still empty      sends fixed call and report, then waits for the exchange: SM6GOB 5NN 001
+If you did not change the call, Enter sends TU (exchange typed) or repeats call and report (empty).
 If the station you just logged asks NR?, LOC?, RST? or AGN after your TU, press F2 with empty
 fields: the app repeats the last QSO's exchange, then TU and calls (012 012 TU IU4JNR TEST).
 If you log a wrong call, the other station sometimes notices and calls again after your TU:
@@ -22,7 +23,8 @@ With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
 F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
-F2 repeats only report and exchange (5NN 001), without the call if you already sent it.
+F2 repeats only report and exchange (5NN 001), without the call if you already sent it and did
+not change it.
 Above 5 QSOs in the last minute Enter closes with EE instead of TU and your callsign.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
 exchange (NR?, LOC? or RST?). After F5 the station confirms its call and the cursor stays there.

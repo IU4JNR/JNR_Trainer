@@ -1,2 +1,2 @@
-it=Il numero di versione si legge nella barra del titolo.
-en=The version number is shown in the title bar.
+it=Nominativo completato o corretto: Invio o F2 lo mandano con il TU se lo scambio è già scritto, altrimenti con il rapporto.
+en=Callsign completed or fixed: Enter or F2 sends it with TU if the exchange is already typed, otherwise with the report.

@@ -1,6 +1,6 @@
-version=2.2.1
-file=JNR_Trainer_Setup_2.2.1.exe
-sha256=8f871783cbd8228bdadcaba80dcc743fa7459973d54f100aaf6062fb094069c2
+version=2.2.2
+file=JNR_Trainer_Setup_2.2.2.exe
+sha256=433e89e04c6a357bfabd9765677a01bd7def20b407c646995831aab164968f46
 site=https://iu4jnr.pythonanywhere.com
-it=Il numero di versione si legge nella barra del titolo.
-en=The version number is shown in the title bar.
+it=Nominativo completato o corretto: Invio o F2 lo mandano con il TU se lo scambio è già scritto, altrimenti con il rapporto.
+en=Callsign completed or fixed: Enter or F2 sends it with TU if the exchange is already typed, otherwise with the report.
