@@ -1,5 +1,5 @@
-version=2.0.2
-file=JNR_Trainer_Setup_2.0.2.exe
-sha256=fc93cf76eb55401946ac2f34061a41cab589561a1441bdd6d4daae41d0623b1c
-it=Il pannello delle impostazioni si chiude da solo quando parte la sessione e si riapre alla fine.
-en=The settings panel closes by itself when the session starts and reopens at the end.
+version=2.0.3
+file=JNR_Trainer_Setup_2.0.3.exe
+sha256=a9d250791049b9a523713d4089ea4fb32083a36ae65ca6a47992058b9774091e
+it=SO2R: a F7 (?) la stazione sulla radio 2 ripete il nominativo a cui ha risposto.
+en=SO2R: on F7 (?) the station on radio 2 repeats the callsign it answered.
