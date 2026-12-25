@@ -1,2 +1,2 @@
-it=Registrazione gratuita e facoltativa, per far sapere quanti operatori usano il programma. Nessuna funzione è limitata.
-en=Free, optional registration, to show how many operators use the program. No feature is limited.
+it=Nella finestra di registrazione c'è il collegamento diretto al sito.
+en=The registration window now has a direct link to the site.

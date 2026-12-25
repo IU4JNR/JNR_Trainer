@@ -1,11 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.1.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.1.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.1.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.1.1.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 2.0.4:
+Novità rispetto alla 2.1.0:
 
-- Registrazione gratuita e facoltativa, in Aiuto: fa sapere all'autore quanti operatori usano il programma. Tutte le funzioni restano disponibili anche senza
-- Chi si registra invia al sito solo il codice e la versione, al massimo una volta al giorno; chi non si registra non invia nulla
+- Finestra di registrazione: collegamento diretto a [iu4jnr.pythonanywhere.com](https://iu4jnr.pythonanywhere.com) per iscriversi. La registrazione resta gratuita e facoltativa, tutte le funzioni sono disponibili anche senza
 
 Novità della versione 2:
 
@@ -20,12 +19,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.1.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.1.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.1.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.1.1.exe` and run it: you can choose Italian or English.
 
-What's new since 2.0.4:
+What's new since 2.1.0:
 
-- Free, optional registration, under Help: it tells the author how many operators use the program. Every feature stays available without it
-- If you register, the app sends the site only the code and version, at most once a day; if you do not, it sends nothing
+- Registration window: direct link to [iu4jnr.pythonanywhere.com](https://iu4jnr.pythonanywhere.com) to sign up. Registration stays free and optional, every feature is available without it
 
 New in version 2:
 
@@ -38,4 +36,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `5dcb3683b3a181fcfe22871c58e18f83c081c14a503fd352814089df99779cce`
+SHA-256: `997602e4456e13aec8312f3af6903975cb83395d11ae4bf1eee9d32a850b7c70`
