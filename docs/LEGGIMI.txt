@@ -1,4 +1,4 @@
-JNR TRAINER 2.0.4
+JNR TRAINER 2.1.0
 =================
 
 COME SI FA UN QSO
@@ -180,6 +180,13 @@ Menu Nominativi:
 In allenamento circa un corrispondente su cinque viene dalla tua lista.
 In gara si usano sempre gli elenchi inclusi nel programma, uguali per tutti.
 Le stazioni mandano a caso lo zero iniziale: 03 o 3, 058 o 58. Per il log è lo stesso.
+
+REGISTRAZIONE (gratuita e facoltativa)
+Il programma è completo anche senza registrazione. Se vuoi far sapere che lo usi, iscriviti al sito
+della classifica, copia il codice dalla pagina del tuo nominativo e scrivilo in Aiuto, Registrazione.
+Da quel momento l'app invia al sito solo il codice e la sua versione, al massimo una volta al
+giorno. "Togli la registrazione" interrompe tutto; senza registrazione al sito non arriva nulla. La
+voce compare nel menu quando il sito è disponibile.
 
 AGGIORNAMENTI DEL PROGRAMMA
 A ogni avvio l'app controlla su GitHub se c'è una versione nuova. Se c'è, sopra la frequenza TX

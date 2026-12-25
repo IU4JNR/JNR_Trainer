@@ -1,5 +1,5 @@
-version=2.0.4
-file=JNR_Trainer_Setup_2.0.4.exe
-sha256=37a5e276ea34def156f2136f7f86b03e9872a3d590a6b48bf23b1b7d95d8f61a
-it=Aggiornamento tecnico: la libreria MP3 è ora un file separato. Nessun cambiamento nell'uso.
-en=Technical update: the MP3 library is now a separate file. Nothing changes in use.
+version=2.1.0
+file=JNR_Trainer_Setup_2.1.0.exe
+sha256=5dcb3683b3a181fcfe22871c58e18f83c081c14a503fd352814089df99779cce
+it=Registrazione gratuita e facoltativa, per far sapere quanti operatori usano il programma. Nessuna funzione è limitata.
+en=Free, optional registration, to show how many operators use the program. No feature is limited.

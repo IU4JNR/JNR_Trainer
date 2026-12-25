@@ -1,4 +1,4 @@
-JNR TRAINER 2.0.4
+JNR TRAINER 2.1.0
 =================
 
 MAKING A QSO
@@ -181,6 +181,13 @@ Callsigns menu:
 In training about one station in five comes from your list.
 Races always use the lists built into the program, the same for everyone.
 Stations send leading zeros at random: 03 or 3, 058 or 58. The log treats them the same.
+
+REGISTRATION (free and optional)
+The program is complete without registration. If you want to let the author know you use it, sign up
+on the standings site, copy the code from your callsign page and type it in Help, Registration. From
+then on the app sends the site only the code and its version, at most once a day. "Remove
+registration" stops it; without registration nothing reaches the site. The menu item appears when
+the site is available.
 
 PROGRAM UPDATES
 At every startup the app checks GitHub for a new version. If there is one, a green button blinks

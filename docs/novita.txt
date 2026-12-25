@@ -1,2 +1,2 @@
-it=Aggiornamento tecnico: la libreria MP3 è ora un file separato. Nessun cambiamento nell'uso.
-en=Technical update: the MP3 library is now a separate file. Nothing changes in use.
+it=Registrazione gratuita e facoltativa, per far sapere quanti operatori usano il programma. Nessuna funzione è limitata.
+en=Free, optional registration, to show how many operators use the program. No feature is limited.

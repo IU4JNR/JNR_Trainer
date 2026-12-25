@@ -1,10 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.0.4 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.4.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.1.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.1.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 2.0.3:
+Novità rispetto alla 2.0.4:
 
-- Aggiornamento tecnico: la libreria MP3 (LAME) è ora un file separato, libmp3lame.dll. Nell'uso non cambia nulla
+- Registrazione gratuita e facoltativa, in Aiuto: fa sapere all'autore quanti operatori usano il programma. Tutte le funzioni restano disponibili anche senza
+- Chi si registra invia al sito solo il codice e la versione, al massimo una volta al giorno; chi non si registra non invia nulla
 
 Novità della versione 2:
 
@@ -19,11 +20,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.0.4 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.4.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.1.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.1.0.exe` and run it: you can choose Italian or English.
 
-What's new since 2.0.3:
+What's new since 2.0.4:
 
-- Technical update: the MP3 library (LAME) is now a separate file, libmp3lame.dll. Nothing changes in use
+- Free, optional registration, under Help: it tells the author how many operators use the program. Every feature stays available without it
+- If you register, the app sends the site only the code and version, at most once a day; if you do not, it sends nothing
 
 New in version 2:
 
@@ -36,4 +38,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `37a5e276ea34def156f2136f7f86b03e9872a3d590a6b48bf23b1b7d95d8f61a`
+SHA-256: `5dcb3683b3a181fcfe22871c58e18f83c081c14a503fd352814089df99779cce`
