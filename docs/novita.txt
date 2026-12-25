@@ -1,2 +1,2 @@
-it=Propagazione reale: con i dati solari del momento, la tua posizione, banda e ora decidono chi ti chiama. Si attiva con la nuova casella, solo in allenamento.
-en=Real-time propagation: current solar data, your location, band and time decide who calls you. Turn it on with the new checkbox, training only.
+it=Corretto: velocità, stazioni, filtro, tono e durata non restano più evidenziati. Dalla 2.3 c'è la propagazione reale.
+en=Fixed: speed, stations, filter, pitch and time no longer stay highlighted. Since 2.3: real-time propagation.
