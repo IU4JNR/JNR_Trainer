@@ -1,2 +1,2 @@
-it=Nessuno chiama finché il primo CQ non è completo. Dopo una risposta sbagliata il pile-up riprende da solo. SO2R, ESM e abbreviazioni in un riquadro a parte.
-en=Nobody calls until your first CQ is complete. After a wrong reply the pile-up starts again by itself. SO2R, ESM and cut numbers have their own box.
+it=Il numero di versione si legge nella barra del titolo.
+en=The version number is shown in the title bar.

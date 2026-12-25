@@ -1,4 +1,4 @@
-JNR TRAINER 2.2.0
+JNR TRAINER 2.2.1
 =================
 
 MAKING A QSO

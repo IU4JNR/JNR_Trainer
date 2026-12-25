@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.2.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.2.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.2.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.2.1.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Il numero di versione si legge nella barra del titolo
 - Nessuno chiama finché il primo CQ non è stato trasmesso per intero: se lo interrompi resta silenzio
 - Dopo una risposta a un nominativo sbagliato, passato un secondo e mezzo di silenzio il pile-up riprende a chiamare
 - Pannello: SO2R, ESM e numeri abbreviati in un riquadro a parte
@@ -21,10 +22,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.2.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.2.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.2.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.2.1.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- The version number is shown in the title bar
 - Nobody calls until your first CQ has been sent in full: if you stop it, the band stays silent
 - After a reply to a wrong callsign, the pile-up starts calling again after a second and a half of silence
 - Panel: SO2R, ESM and cut numbers in a box of their own
@@ -40,4 +42,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `d7501082ae496130607caf075a36001e982bdd865218e17dba5e1091eeb8c12b`
+SHA-256: `8f871783cbd8228bdadcaba80dcc743fa7459973d54f100aaf6062fb094069c2`
