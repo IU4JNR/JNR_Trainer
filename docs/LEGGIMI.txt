@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.4
+JNR TRAINER 1.8.0
 =================
 
 COME SI FA UN QSO
@@ -73,6 +73,25 @@ Lo scambio è solo il rapporto e ognuno risponde a modo suo (R 5NN TU, 5NN TU, R
 e mette a log; se torni sul call e lo correggi, Invio manda call corretto e TU. Per ripetere il
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
+
+SO2R, DUE RADIO
+Solo in allenamento, modalità Contest: spunta "SO2R, due radio". La radio 1 fa run, la radio 2 fa
+S&P su un'altra banda. Servono le cuffie: radio 1 a sinistra, radio 2 a destra. Il cursore Sx-Dx
+regola il bilanciamento, fino a sentire una sola radio. Anche l'MP3 è stereo.
+Tab                     passa da una radio all'altra. La radio in uso è quella verde
+Freccia su / giù        sulla radio 2 passano allo spot precedente o successivo (niente RIT)
+Ctrl + Pag su / giù     cambia la banda della radio 2, anche durante la sessione
+F1                      CQ sulla radio 1, anche se stai usando la 2
+Al primo passaggio alla radio 2 si apre il cluster: a destra se lo schermo è abbastanza largo,
+altrimenti al posto della legenda. "molt." è un nuovo moltiplicatore, "doppio" una stazione che hai
+già a log su quella banda. Alcuni spot hanno il nominativo sbagliato e qualche stazione se n'è
+andata: ascolta sempre prima di mettere a log.
+Sulla radio 2 il primo Invio manda il tuo call. Quando ti risponde scrivi lo scambio: Invio manda il
+tuo e mette a log. Se sceglie un altro, Invio a scambio vuoto (o F4) richiama. Se dopo il log ti
+chiede NR? o AGN, F2 a campi vuoti ripete lo scambio.
+Trasmette una radio alla volta: il CQ continua mentre ascolti la 2, ma si interrompe se la 2
+trasmette. Sulla radio 1 chiama un po' meno gente. Il log è unico; in CQ WW e con il locatore i
+moltiplicatori valgono su ogni banda, i prefissi WPX una volta sola.
 
 STAZIONI E PROPAGAZIONE
 Ogni stazione del pile-up ha velocità, nota e forza proprie: alcune arrivano forti, altre deboli.

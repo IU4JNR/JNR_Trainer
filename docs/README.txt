@@ -1,4 +1,4 @@
-JNR TRAINER 1.7.4
+JNR TRAINER 1.8.0
 =================
 
 MAKING A QSO
@@ -73,6 +73,25 @@ The exchange is just the report and everyone answers differently (R 5NN TU, 5NN 
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and TU. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
+
+SO2R, TWO RADIOS
+Training only, Contest mode: tick "SO2R, two radios". Radio 1 runs, radio 2 does S&P on another
+band. Use headphones: radio 1 on the left, radio 2 on the right. The L-R slider sets the balance,
+down to one radio only. The MP3 is stereo too.
+Tab                     switches radio. The one in use is green
+Up / down arrow         on radio 2 they move to the previous or next spot (no RIT)
+Ctrl + PgUp / PgDn      changes the radio 2 band, also during the session
+F1                      CQ on radio 1, even while you are using radio 2
+The first time you move to radio 2 the cluster opens: on the right if the screen is wide enough,
+otherwise in place of the key legend. "mult" is a new multiplier, "dupe" a station you already
+logged on that band. Some spots have a busted callsign and some stations have left: always listen
+before logging.
+On radio 2 the first Enter sends your call. When the station answers, type its exchange: Enter sends
+yours and logs. If it picks someone else, Enter with an empty exchange (or F4) calls again. If it
+asks NR? or AGN after logging, F2 with empty fields repeats your exchange.
+One radio transmits at a time: the CQ goes on while you listen to radio 2, but stops if radio 2
+transmits. Slightly fewer stations call on radio 1. There is one log; in CQ WW and with locators
+multipliers count on each band, WPX prefixes only once.
 
 STATIONS AND PROPAGATION
 Each station in the pile-up has its own speed, pitch and strength: some are loud, others weak.

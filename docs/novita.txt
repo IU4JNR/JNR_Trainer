@@ -1,2 +1,2 @@
-it=Corrispondenti più pronti a rispondere; in DXpedition la prima chiamata è intera, le successive ridotte.
-en=Stations answer more promptly; in DXpedition the first call is full, the next ones are short.
+it=SO2R nel contest di allenamento: due radio, cluster simulato, audio a sinistra e a destra.
+en=SO2R in training contests: two radios, simulated cluster, audio left and right.
