@@ -1,0 +1,29 @@
+# Avvio manuale: Actions > Pubblica release > Run workflow
+# Pubblica l'installer ufficiale che si trova in download/ e la segna come Latest. Le precedenti restano in elenco, salvo richiesta.
+# Manual start: publishes the official installer in download/ and marks it as latest. Older releases stay listed unless asked.
+name: Pubblica release
+on:
+   push:
+    branches: [main]
+    paths: [download/version.txt]
+   workflow_dispatch:
+    inputs:
+      elimina_vecchie:
+        description: Elimina le release precedenti
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pubblicazione
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ELIMINA: ${{ inputs.elimina_vecchie }}
+        run: ./installer/release.sh

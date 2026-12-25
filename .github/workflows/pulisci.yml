@@ -1,0 +1,21 @@
+# Avvio solo manuale: Actions > Ripulisci release vecchie > Run workflow
+# Toglie i sorgenti da "Source code" delle release vecchie. Release e installer restano.
+name: Ripulisci release vecchie
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  pulisci:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pulizia
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: ./.github/pulisci.sh
