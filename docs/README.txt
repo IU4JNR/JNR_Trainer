@@ -1,4 +1,4 @@
-JNR TRAINER 2.1.1
+JNR TRAINER 2.2.0
 =================
 
 MAKING A QSO
@@ -61,6 +61,9 @@ In the zone or serial field you can type T, A, E, N: they become 0, 1, 5, 9.
 
 MODES
 Single call: one station at a time.   Pile-up: several stations together.
+Nobody calls until your first CQ has been sent in full.
+If you reply to a wrong callsign, the pile-up starts calling again after a second and a half of
+silence. If the callsign is right, the others wait.
 Contest: like a real contest, with waves of callers and moments when nobody answers.
 The 6 m band and the locator exchange are available only here.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.

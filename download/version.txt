@@ -1,6 +1,6 @@
-version=2.1.1
-file=JNR_Trainer_Setup_2.1.1.exe
-sha256=997602e4456e13aec8312f3af6903975cb83395d11ae4bf1eee9d32a850b7c70
+version=2.2.0
+file=JNR_Trainer_Setup_2.2.0.exe
+sha256=d7501082ae496130607caf075a36001e982bdd865218e17dba5e1091eeb8c12b
 site=https://iu4jnr.pythonanywhere.com
-it=Nella finestra di registrazione c'è il collegamento diretto al sito.
-en=The registration window now has a direct link to the site.
+it=Nessuno chiama finché il primo CQ non è completo. Dopo una risposta sbagliata il pile-up riprende da solo. SO2R, ESM e abbreviazioni in un riquadro a parte.
+en=Nobody calls until your first CQ is complete. After a wrong reply the pile-up starts again by itself. SO2R, ESM and cut numbers have their own box.
