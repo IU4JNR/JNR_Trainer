@@ -1,5 +1,5 @@
-version=2.0.0
-file=JNR_Trainer_Setup_2.0.0.exe
-sha256=79b4932316aea473eb01140b933383179fd17a3e9c743806edac74c43c658306
-it=JNR Trainer 2: Performance measure nel rapporto, finestra divisa in riquadri, ESM escludibile, segni ogni 10 secondi nel grafico.
-en=JNR Trainer 2: Performance measure in the report, window split into boxes, optional ESM, marks every 10 seconds in the chart.
+version=2.0.1
+file=JNR_Trainer_Setup_2.0.1.exe
+sha256=ed06b8719924f76d0954a3f2bb484771483c9835c7ebc82df3fe8fe5848df0cf
+it=SO2R: se la stazione sulla radio 2 chiede NR?, Invio o F2 ripetono solo il numero.
+en=SO2R: if the station on radio 2 asks NR?, Enter or F2 repeat only the number.

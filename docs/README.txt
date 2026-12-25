@@ -1,4 +1,4 @@
-JNR TRAINER 2.0.0
+JNR TRAINER 2.0.1
 =================
 
 MAKING A QSO
@@ -112,7 +112,8 @@ as soon as you log it on that band. Some spots have a busted callsign and some s
 before logging.
 On radio 2 the first Enter sends your call. When the station answers, type its exchange: Enter sends
 yours and logs. If it picks someone else, Enter with an empty exchange (or F4) calls again. If it
-asks NR? or AGN after logging, F2 with empty fields repeats your exchange.
+asks NR? or AGN after logging, Enter (or F2) with empty fields repeats only the number, without
+callsign or 5NN.
 One radio transmits at a time: the CQ goes on while you listen to radio 2, but stops if radio 2
 transmits. Slightly fewer stations call on radio 1. There is one log; in CQ WW and with locators
 multipliers count on each band, WPX prefixes only once.
