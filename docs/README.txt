@@ -1,4 +1,4 @@
-JNR TRAINER 1.8.0
+JNR TRAINER 1.9.0
 =================
 
 MAKING A QSO
@@ -17,7 +17,7 @@ second field; Left arrow or Space returns to the call. From there Enter does thi
 If the station you just logged asks NR?, LOC?, RST? or AGN after your TU, press F2 with empty
 fields: the app repeats the last QSO's exchange, then TU and calls (012 012 TU IU4JNR TEST).
 If you log a wrong call, the other station sometimes notices and calls again after your TU:
-the QSO must be redone from scratch, call and number. The wrong one stays logged with its penalty.
+the QSO must be redone from scratch, call and number. The wrong one stays logged and scores 0 points.
 With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
@@ -74,17 +74,29 @@ sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and TU. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
 
+AUTORUN (all modes)
+Tick "Autorun every" above the fields, or press Alt+R, and choose a pause from 1 to 30 seconds.
+After the first call (F1 or Enter) the app repeats it by itself, counting the pause from the end of
+your last transmission. It stops as soon as you type a callsign and resumes after the TU. Esc pauses
+it, F1 resumes. In SO2R it calls on radio 1 even while you work on radio 2.
+
+SCORING
+Points from correct QSOs times the multipliers, as in contests. Errors and dupes score 0, with no
+penalty.
+
 SO2R, TWO RADIOS
 Training only, Contest mode: tick "SO2R, two radios". Radio 1 runs, radio 2 does S&P on another
-band. Use headphones: radio 1 on the left, radio 2 on the right. The L-R slider sets the balance,
-down to one radio only. The MP3 is stereo too.
+band. Use headphones: radio 1 on the left, radio 2 on the right. The MP3 is stereo too, always
+with the two radios apart. "Volume settings..." opens volume and balance of each VFO, one for when
+it is active and one for when it is inactive; they switch by themselves with Tab. A tick box mutes
+the inactive VFO completely.
 Tab                     switches radio. The one in use is green
 Up / down arrow         on radio 2 they move to the previous or next spot (no RIT)
 Ctrl + PgUp / PgDn      changes the radio 2 band, also during the session
 F1                      CQ on radio 1, even while you are using radio 2
 The first time you move to radio 2 the cluster opens: on the right if the screen is wide enough,
-otherwise in place of the key legend. "mult" is a new multiplier, "dupe" a station you already
-logged on that band. Some spots have a busted callsign and some stations have left: always listen
+otherwise in place of the key legend. New multipliers are red, the others blue. A station disappears
+as soon as you log it on that band. Some spots have a busted callsign and some stations have left: always listen
 before logging.
 On radio 2 the first Enter sends your call. When the station answers, type its exchange: Enter sends
 yours and logs. If it picks someone else, Enter with an empty exchange (or F4) calls again. If it

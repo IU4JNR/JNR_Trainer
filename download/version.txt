@@ -1,5 +1,5 @@
-version=1.8.0
-file=JNR_Trainer_Setup_1.8.0.exe
-sha256=48059ba94ecb80371df60f3a1b313ad8ad16f8ef209c45dc5f5c27188c9943c2
-it=SO2R nel contest di allenamento: due radio, cluster simulato, audio a sinistra e a destra.
-en=SO2R in training contests: two radios, simulated cluster, audio left and right.
+version=1.9.0
+file=JNR_Trainer_Setup_1.9.0.exe
+sha256=622c22014ffa3387536cdf38bb251d236690eae266aa81d9c573d78c6f5f7692
+it=Autorun con pausa regolabile, volumi separati per le due radio, cluster a colori. Errori e doppi valgono 0, senza penalità.
+en=Autorun with adjustable pause, separate volumes for the two radios, coloured cluster. Errors and dupes score 0, no penalty.

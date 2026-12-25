@@ -1,4 +1,4 @@
-JNR TRAINER 1.8.0
+JNR TRAINER 1.9.0
 =================
 
 COME SI FA UN QSO
@@ -17,7 +17,7 @@ secondo campo; freccia sinistra o Spazio torna sul call. Da lì Invio fa così:
 Se dopo il TU la stazione appena messa a log chiede NR?, LOC?, RST? o AGN, premi F2 a campi
 vuoti: l'app ripete lo scambio dell'ultimo QSO, poi TU e chiama (012 012 TU IU4JNR TEST).
 Se metti a log un call sbagliato, a volte il corrispondente se ne accorge e richiama dopo il TU:
-il QSO va rifatto da capo, call e numero. Quello sbagliato resta a log con la sua penalità.
+il QSO va rifatto da capo, call e numero. Quello sbagliato resta a log e vale 0 punti.
 Con "?" nel call (es. K? o W1?) Invio chiede il parziale.
 
 TASTI
@@ -74,17 +74,29 @@ e mette a log; se torni sul call e lo correggi, Invio manda call corretto e TU. 
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
 
+AUTORUN (tutte le modalità)
+Spunta "Autorun ogni" sopra i campi, o premi Alt+R, e scegli la pausa da 1 a 30 secondi. Dopo la
+prima chiamata (F1 o Invio) l'app la ripete da sola, contando la pausa dalla fine della tua ultima
+trasmissione. Si ferma appena scrivi un nominativo e riprende dopo il TU. Esc lo mette in pausa, F1
+lo riprende. In SO2R chiama sulla radio 1 anche mentre lavori sulla 2.
+
+PUNTEGGIO
+Punti dei QSO corretti per i moltiplicatori, come nei contest. Errori e doppi valgono 0, senza
+penalità.
+
 SO2R, DUE RADIO
 Solo in allenamento, modalità Contest: spunta "SO2R, due radio". La radio 1 fa run, la radio 2 fa
-S&P su un'altra banda. Servono le cuffie: radio 1 a sinistra, radio 2 a destra. Il cursore Sx-Dx
-regola il bilanciamento, fino a sentire una sola radio. Anche l'MP3 è stereo.
+S&P su un'altra banda. Servono le cuffie: radio 1 a sinistra, radio 2 a destra. Anche l'MP3
+è stereo, sempre con le due radio separate. "Regolazione volumi..." apre volume e bilanciamento di
+ciascun VFO, uno per quando è attivo e uno per quando è inattivo; cambiano da soli con Tab. Una
+casella disattiva del tutto il volume del VFO inattivo.
 Tab                     passa da una radio all'altra. La radio in uso è quella verde
 Freccia su / giù        sulla radio 2 passano allo spot precedente o successivo (niente RIT)
 Ctrl + Pag su / giù     cambia la banda della radio 2, anche durante la sessione
 F1                      CQ sulla radio 1, anche se stai usando la 2
 Al primo passaggio alla radio 2 si apre il cluster: a destra se lo schermo è abbastanza largo,
-altrimenti al posto della legenda. "molt." è un nuovo moltiplicatore, "doppio" una stazione che hai
-già a log su quella banda. Alcuni spot hanno il nominativo sbagliato e qualche stazione se n'è
+altrimenti al posto della legenda. In rosso i nuovi moltiplicatori, in blu gli altri. Una stazione
+sparisce appena la metti a log su quella banda. Alcuni spot hanno il nominativo sbagliato e qualche stazione se n'è
 andata: ascolta sempre prima di mettere a log.
 Sulla radio 2 il primo Invio manda il tuo call. Quando ti risponde scrivi lo scambio: Invio manda il
 tuo e mette a log. Se sceglie un altro, Invio a scambio vuoto (o F4) richiama. Se dopo il log ti

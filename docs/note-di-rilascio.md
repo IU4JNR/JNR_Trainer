@@ -1,29 +1,27 @@
 **Italiano**
 
-JNR Trainer 1.8.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.8.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 1.9.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.9.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 1.7.4:
+Novità rispetto alla 1.8.0:
 
-- SO2R nel contest di allenamento: radio 1 in run, radio 2 in S&P su un'altra banda
-- Tab passa da una radio all'altra; sulla radio 2 frecce su e giù scorrono gli spot
-- Cluster simulato, con nuovi moltiplicatori, doppi e nominativi sbagliati
-- Audio e MP3 stereo: radio 1 a sinistra, radio 2 a destra, con bilanciamento regolabile
-- Banda della radio 2 cambiabile durante la sessione
+- Autorun: la chiamata si ripete da sola, con pausa da 1 a 30 secondi. Alt+R lo accende e lo spegne
+- SO2R: finestra "Regolazione volumi", con volume e bilanciamento di ogni radio quando è attiva e quando è inattiva, e silenzio per quella inattiva
+- Cluster a colori: moltiplicatori in rosso, altri in blu. Le stazioni lavorate spariscono subito
+- Punteggio: errori e doppi valgono 0, senza penalità
 
 Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine: segnala nelle Issues i problemi che trovi su Windows.
 
 **English**
 
-JNR Trainer 1.8.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.8.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 1.9.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.9.0.exe` and run it: you can choose Italian or English.
 
-What's new since 1.7.4:
+What's new since 1.8.0:
 
-- SO2R in training contests: radio 1 runs, radio 2 does S&P on another band
-- Tab switches radio; on radio 2 the up and down arrows move through the spots
-- Simulated cluster, with new multipliers, dupes and busted callsigns
-- Stereo audio and MP3: radio 1 left, radio 2 right, with adjustable balance
-- Radio 2 band can be changed during the session
+- Autorun: the call repeats by itself, with a pause from 1 to 30 seconds. Alt+R turns it on and off
+- SO2R: "Volume settings" window, with volume and balance of each radio when active and when inactive, and mute for the inactive one
+- Coloured cluster: multipliers in red, others in blue. Worked stations disappear at once
+- Scoring: errors and dupes score 0, with no penalty
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `48059ba94ecb80371df60f3a1b313ad8ad16f8ef209c45dc5f5c27188c9943c2`
+SHA-256: `622c22014ffa3387536cdf38bb251d236690eae266aa81d9c573d78c6f5f7692`
