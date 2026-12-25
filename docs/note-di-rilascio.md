@@ -1,25 +1,31 @@
 **Italiano**
 
-JNR Trainer 1.9.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_1.9.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.0.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 1.9.0:
+Novità rispetto alla 1.9.1:
 
-- Monitor: volume della tua trasmissione regolabile a parte e sempre al centro, anche in SO2R
-- Velocità: elenco da 10 a 60 WPM a passi di 1
-- Pannello di sinistra a scomparsa, con F9 o con la linguetta, anche durante la sessione
+- Rapporto: andamento delle ultime 10 sessioni dello stesso tipo e **Performance measure**, la barra che sale in verde o scende in rosso rispetto alla tua media, con la percentuale
+- Finestra divisa in riquadri, frequenze più piccole, volume sopra la radio 2, regolazione volumi nel pannello di sinistra
+- ESM escludibile: Spazio passa dal call allo scambio, Invio mette a log senza trasmettere
+- Grafico del rateo: segni ogni 10 secondi sull'asse dei tempi
+
+Arrivati nelle ultime versioni: SO2R con cluster simulato a colori, autorun, monitor e volumi separati, pannello a scomparsa, messaggi F1-F8 modificabili, propagazione tipica, punteggio senza penalità.
 
 Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine: segnala nelle Issues i problemi che trovi su Windows.
 
 **English**
 
-JNR Trainer 1.9.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_1.9.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.0.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.0.exe` and run it: you can choose Italian or English.
 
-What's new since 1.9.0:
+What's new since 1.9.1:
 
-- Monitor: separate volume for your own sending, always centred, in SO2R too
-- Speed: list from 10 to 60 WPM in steps of 1
-- Collapsible left panel, with F9 or its tab, also during a session
+- Report: trend of the last 10 sessions of the same kind and the **Performance measure**, a bar that rises in green or drops in red against your average, with the percentage
+- Window split into boxes, smaller frequencies, volume above radio 2, volume settings in the left panel
+- Optional ESM: Space goes from callsign to exchange, Enter logs without sending
+- Rate chart: marks every 10 seconds on the time axis
+
+Added in recent versions: SO2R with a coloured simulated cluster, autorun, separate monitor and volumes, collapsible panel, editable F1-F8 messages, typical propagation, scoring without penalties.
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `17b3b09d17415eb379b73ddc2bf94d8cd46027fb6d80a31c8730d683b0760171`
+SHA-256: `79b4932316aea473eb01140b933383179fd17a3e9c743806edac74c43c658306`

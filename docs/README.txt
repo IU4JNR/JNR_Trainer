@@ -1,4 +1,4 @@
-JNR TRAINER 1.9.1
+JNR TRAINER 2.0.0
 =================
 
 MAKING A QSO
@@ -75,10 +75,16 @@ call and TU. To repeat the report without closing the QSO use F2.
 30, 17 and 12 m are available only here.
 
 MONITOR AND PANEL
+The main volume is at the top right, above the RX or R2 frequency.
 "Monitor" sets the volume of your own sending, separate from the receive volume. Your sidetone is
 always centred, in SO2R too. In the MP3 it stays at the normal level.
 F9, or the tab next to the settings, hides and reopens the left panel, also during a session. With
 the panel closed the Start or Stop button is at the bottom right.
+
+ESM
+With "ESM: Enter sends messages" Enter moves the QSO forward, as described above. Without it Enter
+only logs and does not send: Space goes from callsign to exchange, and messages are sent with
+F1-F8. If the callsign or the exchange is missing, the app tells you and does not log.
 
 AUTORUN (all modes)
 Tick "Autorun every" above the fields, or press Alt+R, and choose a pause from 1 to 30 seconds.
@@ -120,10 +126,16 @@ The season comes from the PC date. It assumes the good hours for the band, not t
 These are typical averages, not a forecast. Without a locator the app uses your callsign's area.
 In a race and with a session code propagation is off: same conditions for everyone.
 
+TREND AND PERFORMANCE MEASURE
+The report compares the session with the average of the last 10 completed in the same mode, using
+correct QSOs per hour. The bar starts from the centre, which is the average: it rises and turns green
+if you do better, drops and turns red if you do worse, with the percentage beside it. Its ends are 50%.
+
 RATE CHART (all modes)
 The green line is the current session; the others are the last 3 completed attempts in the same
 mode. Completed: time expired, or a free session of at least one minute with one QSO.
-The value is a 3-minute average and counts every logged QSO.
+The value is a 3-minute average and counts every logged QSO. The marks
+below the axis are every 10 seconds, wider only in very long sessions.
 
 SESSION FILES
 They are in C:\Users\<user name>\JNR Trainer, in the Sessioni (sessions) and Gare (races) folders:

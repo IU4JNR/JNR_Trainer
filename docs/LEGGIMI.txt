@@ -1,4 +1,4 @@
-JNR TRAINER 1.9.1
+JNR TRAINER 2.0.0
 =================
 
 COME SI FA UN QSO
@@ -75,10 +75,16 @@ rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
 
 MONITOR E PANNELLO
+Il volume generale è in alto a destra, sopra la frequenza RX o R2.
 "Monitor" regola il volume della tua trasmissione, separato da quello della ricezione. La tua nota è
 sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
 F9, o la linguetta accanto alle impostazioni, nasconde e riapre il pannello di sinistra, anche
 durante la sessione. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
+
+ESM
+Con "ESM: Invio manda i messaggi" Invio fa avanzare il QSO, come descritto sopra. Senza la spunta
+Invio mette solo a log e non trasmette: Spazio passa dal call allo scambio, i messaggi si mandano
+con F1-F8. Se manca il call o lo scambio, l'app te lo dice e non salva.
 
 AUTORUN (tutte le modalità)
 Spunta "Autorun ogni" sopra i campi, o premi Alt+R, e scegli la pausa da 1 a 30 secondi. Dopo la
@@ -120,10 +126,16 @@ La stagione è quella della data del PC. Valgono le ore buone per la banda, non 
 Sono medie tipiche, non una previsione. Senza locatore l'app usa la zona del tuo nominativo.
 In gara e con il codice sessione la propagazione è spenta: condizioni uguali per tutti.
 
+ANDAMENTO E PERFORMANCE MEASURE
+Il rapporto confronta la sessione con la media delle ultime 10 completate nella stessa modalità, sui
+QSO corretti all'ora. La barra parte dal centro, che è la media: sale e diventa verde se fai meglio,
+scende e diventa rossa se fai peggio, con la percentuale accanto. Gli estremi valgono 50%.
+
 GRAFICO DEL RATEO (tutte le modalità)
 La linea verde è la sessione attuale; le altre sono gli ultimi 3 tentativi completati nella
 stessa modalità. Completato: tempo scaduto, oppure sessione libera di almeno un minuto con un QSO.
-Il valore è la media degli ultimi 3 minuti e conta tutti i QSO a log.
+Il valore è la media degli ultimi 3 minuti e conta tutti i QSO a log. I segni sotto l'asse sono ogni
+10 secondi, più radi solo nelle sessioni molto lunghe.
 
 FILE DELLA SESSIONE
 Si trovano in C:\Users\<nome utente>\JNR Trainer, nelle cartelle Sessioni e Gare: sul disco del

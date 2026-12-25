@@ -1,5 +1,5 @@
-version=1.9.1
-file=JNR_Trainer_Setup_1.9.1.exe
-sha256=17b3b09d17415eb379b73ddc2bf94d8cd46027fb6d80a31c8730d683b0760171
-it=Monitor della tua trasmissione regolabile e sempre al centro, velocità a passi di 1 WPM, pannello di sinistra a scomparsa (F9).
-en=Adjustable monitor for your own sending, always centred, speed in 1 WPM steps, collapsible left panel (F9).
+version=2.0.0
+file=JNR_Trainer_Setup_2.0.0.exe
+sha256=79b4932316aea473eb01140b933383179fd17a3e9c743806edac74c43c658306
+it=JNR Trainer 2: Performance measure nel rapporto, finestra divisa in riquadri, ESM escludibile, segni ogni 10 secondi nel grafico.
+en=JNR Trainer 2: Performance measure in the report, window split into boxes, optional ESM, marks every 10 seconds in the chart.
