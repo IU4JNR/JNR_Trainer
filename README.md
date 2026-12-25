@@ -14,6 +14,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 
 - **Allenamento:** single call, pile-up, contest e DXpedition in split, a tempo libero o determinato
 - **SO2R** nel contest di allenamento: run sulla radio 1, S&P sulla radio 2 con cluster simulato a colori, volume e bilanciamento separati per ogni radio
+- **Gare e classifica mondiale:** [iu4jnr.pythonanywhere.com](https://iu4jnr.pythonanywhere.com)
 - **Autorun:** la chiamata si ripete da sola, con pausa regolabile
 - Monitor della propria trasmissione regolabile a parte, pannello impostazioni a scomparsa
 - **Performance measure:** il rapporto dice di quanto sei sopra o sotto la tua media
@@ -43,6 +44,7 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 
 - **Training:** single call, pile-up, contest and split DXpedition, free or timed
 - **SO2R** in training contests: run on radio 1, S&P on radio 2 with a coloured simulated cluster, separate volume and balance for each radio
+- **Races and worldwide standings:** [iu4jnr.pythonanywhere.com](https://iu4jnr.pythonanywhere.com)
 - **Autorun:** the call repeats by itself, with adjustable pause
 - Separate monitor level for your own sending, collapsible settings panel
 - **Performance measure:** the report shows how far you are above or below your average

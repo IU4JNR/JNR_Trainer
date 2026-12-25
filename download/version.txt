@@ -1,5 +1,6 @@
 version=2.1.0
 file=JNR_Trainer_Setup_2.1.0.exe
 sha256=5dcb3683b3a181fcfe22871c58e18f83c081c14a503fd352814089df99779cce
+site=https://iu4jnr.pythonanywhere.com
 it=Registrazione gratuita e facoltativa, per far sapere quanti operatori usano il programma. Nessuna funzione è limitata.
 en=Free, optional registration, to show how many operators use the program. No feature is limited.
