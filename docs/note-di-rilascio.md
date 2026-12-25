@@ -1,10 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.0.3 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.3.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.0.4 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.4.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 2.0.2:
+Novità rispetto alla 2.0.3:
 
-- SO2R: a F7 (?) la stazione sulla radio 2 ripete il nominativo a cui ha risposto, il tuo o quello di un altro; F8 chiede lo scambio
+- Aggiornamento tecnico: la libreria MP3 (LAME) è ora un file separato, libmp3lame.dll. Nell'uso non cambia nulla
 
 Novità della versione 2:
 
@@ -19,11 +19,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.0.3 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.3.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.0.4 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.4.exe` and run it: you can choose Italian or English.
 
-What's new since 2.0.2:
+What's new since 2.0.3:
 
-- SO2R: on F7 (?) the station on radio 2 repeats the callsign it answered, yours or someone else's; F8 asks for the exchange
+- Technical update: the MP3 library (LAME) is now a separate file, libmp3lame.dll. Nothing changes in use
 
 New in version 2:
 
@@ -36,4 +36,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `a9d250791049b9a523713d4089ea4fb32083a36ae65ca6a47992058b9774091e`
+SHA-256: `37a5e276ea34def156f2136f7f86b03e9872a3d590a6b48bf23b1b7d95d8f61a`

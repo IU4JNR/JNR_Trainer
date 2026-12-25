@@ -1,2 +1,2 @@
-it=SO2R: a F7 (?) la stazione sulla radio 2 ripete il nominativo a cui ha risposto.
-en=SO2R: on F7 (?) the station on radio 2 repeats the callsign it answered.
+it=Aggiornamento tecnico: la libreria MP3 è ora un file separato. Nessun cambiamento nell'uso.
+en=Technical update: the MP3 library is now a separate file. Nothing changes in use.

@@ -31,7 +31,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 - MP3, Cabrillo, ADIF (DXpedition) e rapporto con riascolto degli errori
 - Aggiornamento con un clic quando esce una nuova versione
 
-**Installazione:** scarica **[JNR Trainer 2.0.3](../../raw/main/download/JNR_Trainer_Setup_2.0.3.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
+**Installazione:** scarica **[JNR Trainer 2.0.4](../../raw/main/download/JNR_Trainer_Setup_2.0.4.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
 
 Tasti e regole sono in [docs/LEGGIMI.txt](docs/LEGGIMI.txt). I log sono simulazioni: non inviarli a contest reali, LoTW o ClubLog.
 
@@ -60,22 +60,16 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 - MP3, Cabrillo, ADIF (DXpedition) and a report that replays your errors
 - One-click update when a new version is available
 
-**Install:** download **[JNR Trainer 2.0.3](../../raw/main/download/JNR_Trainer_Setup_2.0.3.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
+**Install:** download **[JNR Trainer 2.0.4](../../raw/main/download/JNR_Trainer_Setup_2.0.4.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
 
 Keys and rules are in [docs/README.txt](docs/README.txt). Logs are simulations: do not submit them to real contests, LoTW or ClubLog.
 
 Tested in Wine, not yet extensively on Windows. Please report problems in Issues.
 
-## Build
+## Licenze / Licenses
 
-To publish a version: raise `APP_VERSION` in `src/version.h`, update `docs/novita.txt`, build, then put the installer and the generated `version.txt` in `download/`. The app reads that file to offer the update. Finally update `docs/note-di-rilascio.md` and start [Pubblica release](../../actions/workflows/release.yml) from the Actions page: it publishes that installer as the latest release; older releases stay listed.
+Il codice sorgente di JNR Trainer non è pubblico. L'MP3 usa [LAME](https://lame.sourceforge.io) 3.99.5 (LGPL) come libreria separata, `libmp3lame.dll`: i sorgenti e lo script per compilarla sono in `lame/`, e puoi sostituirla con una tua versione.
 
-GitHub Actions runs the tests and builds the installer on every code change: see the [Actions](../../actions/workflows/build.yml) page. Official builds need the `JNR_SIGN_KEY` repository secret.
+The JNR Trainer source code is not public. MP3 encoding uses [LAME](https://lame.sourceforge.io) 3.99.5 (LGPL) as a separate library, `libmp3lame.dll`: its sources and build script are in `lame/`, and you can replace it with your own build.
 
-`./build.sh` needs mingw-w64 (posix threads) and, for the installer, NSIS. The engine (`src/engine.cpp`, `src/calls.cpp`, `src/session.cpp`) is portable C++17; `src/cwverify.cpp` replays a session and recomputes its score.
-
-Score files are signed with a private key read from `jnr_sign.key`, which is not in this repository. Builds without it use a development key, so their score files are not accepted by the official program.
-
-`data/` holds the fallback copies of MASTER.DTA (Super Check Partial, supercheckpartial.com) and CTY.DAT (Jim Reisert AD1C, country-files.com).
-
-MP3 encoding uses [LAME](https://lame.sourceforge.io) 3.99.5 (LGPL), included in `lame/`.
+Nominativi / callsigns: MASTER.DTA (Super Check Partial, supercheckpartial.com). Paesi / countries: CTY.DAT (Jim Reisert AD1C, country-files.com).
