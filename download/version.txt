@@ -1,5 +1,5 @@
-version=2.0.1
-file=JNR_Trainer_Setup_2.0.1.exe
-sha256=ed06b8719924f76d0954a3f2bb484771483c9835c7ebc82df3fe8fe5848df0cf
-it=SO2R: se la stazione sulla radio 2 chiede NR?, Invio o F2 ripetono solo il numero.
-en=SO2R: if the station on radio 2 asks NR?, Enter or F2 repeat only the number.
+version=2.0.2
+file=JNR_Trainer_Setup_2.0.2.exe
+sha256=fc93cf76eb55401946ac2f34061a41cab589561a1441bdd6d4daae41d0623b1c
+it=Il pannello delle impostazioni si chiude da solo quando parte la sessione e si riapre alla fine.
+en=The settings panel closes by itself when the session starts and reopens at the end.

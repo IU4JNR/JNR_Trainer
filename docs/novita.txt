@@ -1,2 +1,2 @@
-it=SO2R: se la stazione sulla radio 2 chiede NR?, Invio o F2 ripetono solo il numero.
-en=SO2R: if the station on radio 2 asks NR?, Enter or F2 repeat only the number.
+it=Il pannello delle impostazioni si chiude da solo quando parte la sessione e si riapre alla fine.
+en=The settings panel closes by itself when the session starts and reopens at the end.

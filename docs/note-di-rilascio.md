@@ -1,10 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.0.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.0.2 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.0.2.exe` e aprilo: puoi scegliere italiano o inglese.
 
-Novità rispetto alla 2.0.0:
+Novità rispetto alla 2.0.1:
 
-- SO2R: se la stazione sulla radio 2 chiede di ripetere, Invio o F2 mandano solo il numero, senza nominativo né 5NN
+- Il pannello delle impostazioni si chiude da solo quando parte la sessione e si riapre alla fine; F9 lo riapre in qualsiasi momento
 
 Novità della versione 2:
 
@@ -19,11 +19,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.0.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.0.2 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.0.2.exe` and run it: you can choose Italian or English.
 
-What's new since 2.0.0:
+What's new since 2.0.1:
 
-- SO2R: when the station on radio 2 asks for a repeat, Enter or F2 send only the number, without callsign or 5NN
+- The settings panel closes by itself when the session starts and reopens at the end; F9 reopens it at any time
 
 New in version 2:
 
@@ -36,4 +36,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `ed06b8719924f76d0954a3f2bb484771483c9835c7ebc82df3fe8fe5848df0cf`
+SHA-256: `fc93cf76eb55401946ac2f34061a41cab589561a1441bdd6d4daae41d0623b1c`

@@ -1,4 +1,4 @@
-JNR TRAINER 2.0.1
+JNR TRAINER 2.0.2
 =================
 
 COME SI FA UN QSO
@@ -79,7 +79,8 @@ Il volume generale è in alto a destra, sopra la frequenza RX o R2.
 "Monitor" regola il volume della tua trasmissione, separato da quello della ricezione. La tua nota è
 sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
 F9, o la linguetta accanto alle impostazioni, nasconde e riapre il pannello di sinistra, anche
-durante la sessione. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
+durante la sessione. Si chiude da solo quando parte la sessione e si riapre alla
+fine. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
 
 ESM
 Con "ESM: Invio manda i messaggi" Invio fa avanzare il QSO, come descritto sopra. Senza la spunta

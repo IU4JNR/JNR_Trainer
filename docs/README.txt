@@ -1,4 +1,4 @@
-JNR TRAINER 2.0.1
+JNR TRAINER 2.0.2
 =================
 
 MAKING A QSO
@@ -78,7 +78,8 @@ MONITOR AND PANEL
 The main volume is at the top right, above the RX or R2 frequency.
 "Monitor" sets the volume of your own sending, separate from the receive volume. Your sidetone is
 always centred, in SO2R too. In the MP3 it stays at the normal level.
-F9, or the tab next to the settings, hides and reopens the left panel, also during a session. With
+F9, or the tab next to the settings, hides and reopens the left panel, also during a session. It
+closes by itself when the session starts and reopens at the end. With
 the panel closed the Start or Stop button is at the bottom right.
 
 ESM
