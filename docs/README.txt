@@ -1,4 +1,4 @@
-JNR TRAINER 1.9.0
+JNR TRAINER 1.9.1
 =================
 
 MAKING A QSO
@@ -73,6 +73,12 @@ The exchange is just the report and everyone answers differently (R 5NN TU, 5NN 
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and TU. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
+
+MONITOR AND PANEL
+"Monitor" sets the volume of your own sending, separate from the receive volume. Your sidetone is
+always centred, in SO2R too. In the MP3 it stays at the normal level.
+F9, or the tab next to the settings, hides and reopens the left panel, also during a session. With
+the panel closed the Start or Stop button is at the bottom right.
 
 AUTORUN (all modes)
 Tick "Autorun every" above the fields, or press Alt+R, and choose a pause from 1 to 30 seconds.

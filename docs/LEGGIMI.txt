@@ -1,4 +1,4 @@
-JNR TRAINER 1.9.0
+JNR TRAINER 1.9.1
 =================
 
 COME SI FA UN QSO
@@ -73,6 +73,12 @@ Lo scambio è solo il rapporto e ognuno risponde a modo suo (R 5NN TU, 5NN TU, R
 e mette a log; se torni sul call e lo correggi, Invio manda call corretto e TU. Per ripetere il
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
+
+MONITOR E PANNELLO
+"Monitor" regola il volume della tua trasmissione, separato da quello della ricezione. La tua nota è
+sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
+F9, o la linguetta accanto alle impostazioni, nasconde e riapre il pannello di sinistra, anche
+durante la sessione. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
 
 AUTORUN (tutte le modalità)
 Spunta "Autorun ogni" sopra i campi, o premi Alt+R, e scegli la pausa da 1 a 30 secondi. Dopo la

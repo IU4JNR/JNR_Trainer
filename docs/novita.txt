@@ -1,2 +1,2 @@
-it=Autorun con pausa regolabile, volumi separati per le due radio, cluster a colori. Errori e doppi valgono 0, senza penalità.
-en=Autorun with adjustable pause, separate volumes for the two radios, coloured cluster. Errors and dupes score 0, no penalty.
+it=Monitor della tua trasmissione regolabile e sempre al centro, velocità a passi di 1 WPM, pannello di sinistra a scomparsa (F9).
+en=Adjustable monitor for your own sending, always centred, speed in 1 WPM steps, collapsible left panel (F9).

@@ -13,6 +13,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 - **Allenamento:** single call, pile-up, contest e DXpedition in split, a tempo libero o determinato
 - **SO2R** nel contest di allenamento: run sulla radio 1, S&P sulla radio 2 con cluster simulato a colori, volume e bilanciamento separati per ogni radio
 - **Autorun:** la chiamata si ripete da sola, con pausa regolabile
+- Monitor della propria trasmissione regolabile a parte, pannello impostazioni a scomparsa
 - Punteggio da contest: errori e doppi valgono 0, senza penalità
 - **Gara:** CQ WPX, 15 minuti sui 20 m, condizioni uguali per tutti, registrazione obbligatoria e file punteggio firmato
 - Nominativi reali da MASTER.DTA e paesi da CTY.DAT, con controllo degli aggiornamenti e la tua lista personale
@@ -26,7 +27,7 @@ Allenamento CW per Windows 10 e 11 a 64 bit, con corrispondenti simulati.
 - MP3, Cabrillo, ADIF (DXpedition) e rapporto con riascolto degli errori
 - Aggiornamento con un clic quando esce una nuova versione
 
-**Installazione:** scarica **[JNR Trainer 1.9.0](../../raw/main/download/JNR_Trainer_Setup_1.9.0.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
+**Installazione:** scarica **[JNR Trainer 1.9.1](../../raw/main/download/JNR_Trainer_Setup_1.9.1.exe)** e aprilo. Non servono permessi di amministratore. Il programma non è firmato, quindi Windows può mostrare un avviso.
 
 Tasti e regole sono in [docs/LEGGIMI.txt](docs/LEGGIMI.txt). I log sono simulazioni: non inviarli a contest reali, LoTW o ClubLog.
 
@@ -39,6 +40,7 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 - **Training:** single call, pile-up, contest and split DXpedition, free or timed
 - **SO2R** in training contests: run on radio 1, S&P on radio 2 with a coloured simulated cluster, separate volume and balance for each radio
 - **Autorun:** the call repeats by itself, with adjustable pause
+- Separate monitor level for your own sending, collapsible settings panel
 - Contest scoring: errors and dupes score 0, with no penalty
 - **Race:** CQ WPX, 15 minutes on 20 m, same conditions for everyone, mandatory recording and signed score file
 - Real callsigns from MASTER.DTA and countries from CTY.DAT, with update checks and your own list
@@ -52,7 +54,7 @@ CW training for 64-bit Windows 10 and 11, with simulated stations.
 - MP3, Cabrillo, ADIF (DXpedition) and a report that replays your errors
 - One-click update when a new version is available
 
-**Install:** download **[JNR Trainer 1.9.0](../../raw/main/download/JNR_Trainer_Setup_1.9.0.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
+**Install:** download **[JNR Trainer 1.9.1](../../raw/main/download/JNR_Trainer_Setup_1.9.1.exe)** and run it. No administrator rights needed. The program is unsigned, so Windows may show a warning.
 
 Keys and rules are in [docs/README.txt](docs/README.txt). Logs are simulations: do not submit them to real contests, LoTW or ClubLog.
 
