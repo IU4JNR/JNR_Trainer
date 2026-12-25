@@ -1,4 +1,4 @@
-JNR TRAINER 2.2.2
+JNR TRAINER 2.3.0
 =================
 
 MAKING A QSO
@@ -88,7 +88,7 @@ closes by itself when the session starts and reopens at the end. With
 the panel closed the Start or Stop button is at the bottom right.
 
 ESM
-With "ESM: Enter sends messages" Enter moves the QSO forward, as described above. Without it Enter
+With "ESM on Enter" Enter moves the QSO forward, as described above. Without it Enter
 only logs and does not send: Space goes from callsign to exchange, and messages are sent with
 F1-F8. If the callsign or the exchange is missing, the app tells you and does not log.
 
@@ -133,6 +133,17 @@ sporadic E. Difficult paths are weaker, and the noise changes with the band.
 The season comes from the PC date. It assumes the good hours for the band, not the current time.
 These are typical averages, not a forecast. Without a locator the app uses your callsign's area.
 In a race and with a session code propagation is off: same conditions for everyone.
+
+REAL-TIME PROPAGATION
+Training only: tick "Real-time prop.". The app reads the current solar flux and K index from NOAA and
+works out who you can hear right now, from band, date, UTC time and the path between your locator and
+the other station. The line at the bottom tells where the band is open; if it is almost closed only a
+few weak stations call, and the app suggests better bands. During the session conditions follow the
+clock. It also applies to the radio 2 cluster. With a high K northern paths get worse. In summer
+sporadic E is added, the only mode on 6 m besides nearby stations.
+The figures reproduce VOACAP predictions for 1 kW and antennas without gain: they are probabilities,
+not a measurement of the band at that instant. It needs internet and your locator. Data are read once
+an hour at most; offline, the last ones are used for a week, then the typical propagation returns.
 
 TREND AND PERFORMANCE MEASURE
 The report compares the session with the average of the last 10 completed in the same mode, using

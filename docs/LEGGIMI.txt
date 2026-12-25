@@ -1,4 +1,4 @@
-JNR TRAINER 2.2.2
+JNR TRAINER 2.3.0
 =================
 
 COME SI FA UN QSO
@@ -88,7 +88,7 @@ durante la sessione. Si chiude da solo quando parte la sessione e si riapre alla
 fine. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
 
 ESM
-Con "ESM: Invio manda i messaggi" Invio fa avanzare il QSO, come descritto sopra. Senza la spunta
+Con "ESM con Invio" Invio fa avanzare il QSO, come descritto sopra. Senza la spunta
 Invio mette solo a log e non trasmette: Spazio passa dal call allo scambio, i messaggi si mandano
 con F1-F8. Se manca il call o lo scambio, l'app te lo dice e non salva.
 
@@ -133,6 +133,17 @@ aprono in E sporadico. I percorsi difficili arrivano più deboli, e il rumore ca
 La stagione è quella della data del PC. Valgono le ore buone per la banda, non l'ora attuale.
 Sono medie tipiche, non una previsione. Senza locatore l'app usa la zona del tuo nominativo.
 In gara e con il codice sessione la propagazione è spenta: condizioni uguali per tutti.
+
+PROPAGAZIONE REALE
+Solo in allenamento: spunta "Propag. reale". L'app legge dal NOAA il flusso solare e l'indice K del
+momento e calcola chi puoi sentire adesso, da banda, data, ora UTC e percorso tra il tuo locatore e il
+corrispondente. La riga in basso dice verso dove è aperta la banda; se è quasi chiusa chiamano in
+pochi, deboli, e l'app suggerisce le bande migliori. Durante la sessione le condizioni seguono l'ora.
+Vale anche per il cluster della radio 2. Con K alto i percorsi verso nord peggiorano. D'estate si
+aggiunge l'E sporadico, unico modo sui 6 m insieme alle stazioni vicine.
+I calcoli riproducono le previsioni di VOACAP per 1 kW e antenne senza guadagno: sono probabilità, non
+la misura della banda in quell'istante. Servono internet e il locatore. I dati si leggono al massimo una
+volta l'ora; senza connessione restano validi gli ultimi per una settimana, poi torna quella tipica.
 
 ANDAMENTO E PERFORMANCE MEASURE
 Il rapporto confronta la sessione con la media delle ultime 10 completate nella stessa modalità, sui

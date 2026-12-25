@@ -1,2 +1,2 @@
-it=Nominativo completato o corretto: Invio o F2 lo mandano con il TU se lo scambio è già scritto, altrimenti con il rapporto.
-en=Callsign completed or fixed: Enter or F2 sends it with TU if the exchange is already typed, otherwise with the report.
+it=Propagazione reale: con i dati solari del momento, la tua posizione, banda e ora decidono chi ti chiama. Si attiva con la nuova casella, solo in allenamento.
+en=Real-time propagation: current solar data, your location, band and time decide who calls you. Turn it on with the new checkbox, training only.

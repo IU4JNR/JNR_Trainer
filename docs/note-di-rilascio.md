@@ -1,9 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.2.2 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.2.2.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.3.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.3.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- **Propagazione reale**, a scelta e solo in allenamento: l'app legge dal NOAA flusso solare e indice K e calcola chi puoi sentire adesso da banda, stagione, ora UTC e locatori. Segue l'ora durante la sessione e vale anche per il cluster SO2R
+- Ascolto in QSK spostato nel riquadro di SO2R ed ESM
 - Nominativo completato o corretto: dal campo nominativo Invio o F2 mandano il call con TU se lo scambio è già scritto, altrimenti con il rapporto, e aspettano lo scambio
 - Il numero di versione si legge nella barra del titolo
 - Nessuno chiama finché il primo CQ non è stato trasmesso per intero: se lo interrompi resta silenzio
@@ -23,10 +25,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.2.2 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.2.2.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.3.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.3.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- **Real-time propagation**, optional and for training only: the app reads solar flux and K index from NOAA and works out who you can hear now from band, season, UTC time and locators. It follows the clock during the session and also applies to the SO2R cluster
+- QSK listening moved to the box with SO2R and ESM
 - Callsign completed or fixed: from the callsign field, Enter or F2 sends the call with TU if the exchange is already typed, otherwise with the report, then waits for the exchange
 - The version number is shown in the title bar
 - Nobody calls until your first CQ has been sent in full: if you stop it, the band stays silent
@@ -44,4 +48,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `433e89e04c6a357bfabd9765677a01bd7def20b407c646995831aab164968f46`
+SHA-256: `498cded195b7b229a3066648aad628faa3aeb86fa0d261388e4ce91141a1e6b9`
