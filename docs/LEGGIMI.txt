@@ -1,4 +1,4 @@
-JNR TRAINER 2.3.1
+JNR TRAINER 2.4.0
 =================
 
 COME SI FA UN QSO
@@ -80,7 +80,7 @@ rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
 
 MONITOR E PANNELLO
-Il volume generale è in alto a destra, sopra la frequenza RX o R2.
+Il volume generale è sotto i tasti F1-F8.
 "Monitor" regola il volume della tua trasmissione, separato da quello della ricezione. La tua nota è
 sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
 F9, o la linguetta accanto alle impostazioni, nasconde e riapre il pannello di sinistra, anche
@@ -113,7 +113,7 @@ Freccia su / giù        sulla radio 2 passano allo spot precedente o successivo
 Ctrl + Pag su / giù     cambia la banda della radio 2, anche durante la sessione
 F1                      CQ sulla radio 1, anche se stai usando la 2
 Al primo passaggio alla radio 2 si apre il cluster: a destra se lo schermo è abbastanza largo,
-altrimenti al posto della legenda. In rosso i nuovi moltiplicatori, in blu gli altri. Una stazione
+altrimenti sopra il log. In arancio i nuovi moltiplicatori, in blu gli altri. Una stazione
 sparisce appena la metti a log su quella banda. Alcuni spot hanno il nominativo sbagliato e qualche stazione se n'è
 andata: ascolta sempre prima di mettere a log.
 Sulla radio 2 il primo Invio manda il tuo call. Quando ti risponde scrivi lo scambio: Invio manda il
@@ -133,6 +133,11 @@ aprono in E sporadico. I percorsi difficili arrivano più deboli, e il rumore ca
 La stagione è quella della data del PC. Valgono le ore buone per la banda, non l'ora attuale.
 Sono medie tipiche, non una previsione. Senza locatore l'app usa la zona del tuo nominativo.
 In gara e con il codice sessione la propagazione è spenta: condizioni uguali per tutti.
+
+ASPETTO
+Menu Vista: Tema chiaro o Tema notte, anche a sessione aperta. La scelta resta memorizzata.
+In alto ci sono tempo, QSO, rateo, corretti e punti; sotto, una scheda per ogni radio: quella in uso è
+incorniciata. In sessione "Ferma e salva" è in alto a destra. Fuori sessione Alt apre i menu.
 
 PROPAGAZIONE REALE
 Solo in allenamento: spunta "Propag. reale". L'app legge dal NOAA il flusso solare e l'indice K del

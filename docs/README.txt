@@ -1,4 +1,4 @@
-JNR TRAINER 2.3.1
+JNR TRAINER 2.4.0
 =================
 
 MAKING A QSO
@@ -80,7 +80,7 @@ call and TU. To repeat the report without closing the QSO use F2.
 30, 17 and 12 m are available only here.
 
 MONITOR AND PANEL
-The main volume is at the top right, above the RX or R2 frequency.
+The main volume is below the F1-F8 keys.
 "Monitor" sets the volume of your own sending, separate from the receive volume. Your sidetone is
 always centred, in SO2R too. In the MP3 it stays at the normal level.
 F9, or the tab next to the settings, hides and reopens the left panel, also during a session. It
@@ -113,7 +113,7 @@ Up / down arrow         on radio 2 they move to the previous or next spot (no RI
 Ctrl + PgUp / PgDn      changes the radio 2 band, also during the session
 F1                      CQ on radio 1, even while you are using radio 2
 The first time you move to radio 2 the cluster opens: on the right if the screen is wide enough,
-otherwise in place of the key legend. New multipliers are red, the others blue. A station disappears
+otherwise above the log. New multipliers are orange, the others blue. A station disappears
 as soon as you log it on that band. Some spots have a busted callsign and some stations have left: always listen
 before logging.
 On radio 2 the first Enter sends your call. When the station answers, type its exchange: Enter sends
@@ -133,6 +133,11 @@ sporadic E. Difficult paths are weaker, and the noise changes with the band.
 The season comes from the PC date. It assumes the good hours for the band, not the current time.
 These are typical averages, not a forecast. Without a locator the app uses your callsign's area.
 In a race and with a session code propagation is off: same conditions for everyone.
+
+APPEARANCE
+View menu: Light theme or Night theme, also during a session. Your choice is remembered.
+At the top you see time, QSOs, rate, correct QSOs and points; below, one card per radio: the one in use
+is outlined. During a session "Stop and save" is at the top right. Outside a session Alt opens the menus.
 
 REAL-TIME PROPAGATION
 Training only: tick "Real-time prop.". The app reads the current solar flux and K index from NOAA and

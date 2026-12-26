@@ -1,2 +1,2 @@
-it=Corretto: velocità, stazioni, filtro, tono e durata non restano più evidenziati. Dalla 2.3 c'è la propagazione reale.
-en=Fixed: speed, stations, filter, pitch and time no longer stay highlighted. Since 2.3: real-time propagation.
+it=Nuovo aspetto, con tema chiaro e tema notte: si scelgono dal menu Vista.
+en=New look, with a light and a night theme: choose from the View menu.

@@ -1,6 +1,6 @@
-version=2.3.1
-file=JNR_Trainer_Setup_2.3.1.exe
-sha256=f63fa999e4dc5e67ec08ba113714cb04a2b2a9db7edf0f6cc5891f7d42ee5889
+version=2.4.0
+file=JNR_Trainer_Setup_2.4.0.exe
+sha256=c3e2878b2b10bc8f1ddd7d73363619ae7e1cb9582116f47ad326709bd8c9b765
 site=https://iu4jnr.pythonanywhere.com
-it=Corretto: velocità, stazioni, filtro, tono e durata non restano più evidenziati. Dalla 2.3 c'è la propagazione reale.
-en=Fixed: speed, stations, filter, pitch and time no longer stay highlighted. Since 2.3: real-time propagation.
+it=Nuovo aspetto, con tema chiaro e tema notte: si scelgono dal menu Vista.
+en=New look, with a light and a night theme: choose from the View menu.
