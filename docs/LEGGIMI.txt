@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.4
+JNR TRAINER 2.5.5
 =================
 
 COME SI FA UN QSO
@@ -15,7 +15,9 @@ secondo campo; freccia sinistra o Spazio torna sul call. Se lo completi o lo cor
   scambio già scritto       mette a log, manda il call corretto, TU e chiama: SM6GOB TU IU4JNR TEST
   scambio ancora vuoto      manda call corretto e rapporto, poi aspetta lo scambio: SM6GOB 5NN 001
 Se non hai cambiato il call, Invio manda TU (scambio scritto) o ripete call e rapporto (vuoto).
-Se dopo il TU la stazione appena messa a log chiede NR?, LOC?, RST? o AGN, premi F2 a campi
+In DXpedition, se correggi il call dopo averlo trasmesso, Invio (o F2) manda call corretto e 5NN e
+aspetta la conferma del corrispondente. Un altro Invio, o F3, mette a log, manda TU e richiama.
+Se dopo il TU la stazione appena messa a log chiede NR?, LOC? o AGN, premi F2 a campi
 vuoti: l'app ripete lo scambio dell'ultimo QSO, poi TU e chiama (012 012 TU IU4JNR TEST).
 Se metti a log un call sbagliato, a volte il corrispondente se ne accorge e richiama dopo il TU:
 il QSO va rifatto da capo, call e numero. Quello sbagliato resta a log e vale 0 punti.
@@ -28,7 +30,8 @@ F2 ripete solo rapporto e scambio (5NN 001), senza il nominativo se l'hai già t
 l'hai cambiato.
 Oltre 5 QSO nell'ultimo minuto Invio chiude con EE al posto di TU e del tuo nominativo.
 F8 dal campo nominativo chiede il call (CALL?); dal secondo campo chiede lo scambio
-(NR?, LOC? o RST?). Dopo F5 il corrispondente conferma il suo call e il cursore resta lì.
+(NR? o LOC?). In DXpedition F8 chiede sempre il call, e nessuno ti chiede di ripetere
+il rapporto. Dopo F5 il corrispondente conferma il suo call e il cursore resta lì.
 Pag su / Pag giù        velocità, 1 WPM alla volta, in ogni modalità e anche in trasmissione.
                         Durante la sessione puoi usare anche la casella Velocità
 Freccia su / giù        RIT di 10 Hz; in DXpedition frequenza RX di 100 Hz

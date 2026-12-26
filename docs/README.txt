@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.4
+JNR TRAINER 2.5.5
 =================
 
 MAKING A QSO
@@ -15,7 +15,9 @@ second field; Left arrow or Space returns to the call. If you complete or fix it
   exchange already typed    logs, sends the fixed call, TU and calls: SM6GOB TU IU4JNR TEST
   exchange still empty      sends fixed call and report, then waits for the exchange: SM6GOB 5NN 001
 If you did not change the call, Enter sends TU (exchange typed) or repeats call and report (empty).
-If the station you just logged asks NR?, LOC?, RST? or AGN after your TU, press F2 with empty
+In DXpedition mode, if you fix the call after sending it, Enter (or F2) sends the fixed call and 5NN and
+waits for the station to confirm. Another Enter, or F3, logs the QSO, sends TU and calls again.
+If the station you just logged asks NR?, LOC? or AGN after your TU, press F2 with empty
 fields: the app repeats the last QSO's exchange, then TU and calls (012 012 TU IU4JNR TEST).
 If you log a wrong call, the other station sometimes notices and calls again after your TU:
 the QSO must be redone from scratch, call and number. The wrong one stays logged and scores 0 points.
@@ -28,7 +30,8 @@ F2 repeats only report and exchange (5NN 001), without the call if you already s
 not change it.
 Above 5 QSOs in the last minute Enter closes with EE instead of TU and your callsign.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
-exchange (NR?, LOC? or RST?). After F5 the station confirms its call and the cursor stays there.
+exchange (NR? or LOC?). In DXpedition mode F8 always asks for the call, and nobody asks you to
+repeat the report. After F5 the station confirms its call and the cursor stays there.
 PgUp / PgDn             speed, 1 WPM steps, in every mode and even while sending.
                         The Speed box also works during a session
 Up / Down arrow         RIT in 10 Hz steps; RX frequency in 100 Hz steps in DXpedition mode
