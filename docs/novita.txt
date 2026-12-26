@@ -1,2 +1,2 @@
-it=SO2R: mentre lavori sulla radio 2 il CQ sulla 1 si ferma; passato lo scambio l'app torna alla radio 1 e chiama CQ. In Contest Alt+B cambia banda.
-en=SO2R: while you work a station on radio 2, CQ on radio 1 stops; once you have sent the exchange the app returns to radio 1 and calls CQ. In Contest mode Alt+B changes band.
+it=SO2R: mentre lavori sulla radio 2 il CQ sulla 1 si ferma; passato lo scambio l'app torna alla radio 1 e dopo mezzo secondo chiama CQ. In Contest Alt+B cambia banda.
+en=SO2R: while you work a station on radio 2, CQ on radio 1 stops; once you have sent the exchange the app returns to radio 1 and calls CQ half a second later. In Contest mode Alt+B changes band.
