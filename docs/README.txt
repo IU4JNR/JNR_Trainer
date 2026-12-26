@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.3
+JNR TRAINER 2.5.4
 =================
 
 MAKING A QSO
@@ -127,7 +127,7 @@ asks NR? or AGN after logging, Enter (or F2) with empty fields repeats only the 
 callsign or 5NN. F7 (?) makes the station repeat the callsign it answered, yours or someone else's;
 for the exchange use F8.
 When you transmit on radio 2, autorun on radio 1 stops. Once your exchange has been sent the app goes back
-to radio 1 by itself and calls CQ half a second later. If a callsign is waiting on radio 1 it switches but does not call. Without
+to radio 1 by itself and calls CQ one second later. If a callsign is waiting on radio 1 it switches but does not call. Without
 ESM it calls all the same, and the cursor returns to radio 1 when you log the radio 2 QSO. If the station on
 radio 2 asks for your exchange again: Tab, Enter. Esc stops everything.
 One radio transmits at a time: the CQ goes on while you listen to radio 2, but stops if radio 2
