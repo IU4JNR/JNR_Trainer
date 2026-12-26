@@ -1,2 +1,2 @@
-it=Nuovo aspetto, con tema chiaro e tema notte: si scelgono dal menu Vista.
-en=New look, with a light and a night theme: choose from the View menu.
+it=In Contest Alt+B cambia banda alla radio in uso. In run F1 cancella il nominativo rimasto nel campo e richiama.
+en=In Contest mode Alt+B changes the band of the radio in use. While running, F1 clears any callsign left in the field and calls again.

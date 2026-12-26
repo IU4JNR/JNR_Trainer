@@ -1,4 +1,4 @@
-JNR TRAINER 2.4.0
+JNR TRAINER 2.5.0
 =================
 
 COME SI FA UN QSO
@@ -23,6 +23,7 @@ Con "?" nel call (es. K? o W1?) Invio chiede il parziale.
 
 TASTI
 F1 CQ   F2 rapporto   F3 TU   F4 mio call   F5 suo call   F6 QSO B4   F7 ?   F8 richiesta
+F1 cancella il nominativo rimasto nel campo, con il suo scambio, e richiama.
 F2 ripete solo rapporto e scambio (5NN 001), senza il nominativo se l'hai già trasmesso e non
 l'hai cambiato.
 Oltre 5 QSO nell'ultimo minuto Invio chiude con EE al posto di TU e del tuo nominativo.
@@ -68,6 +69,9 @@ Se rispondi a un nominativo sbagliato, dopo un secondo e mezzo di silenzio il pi
 a chiamare. Se il nominativo è giusto, gli altri aspettano.
 Contest: come un contest vero, con ondate di chiamate e momenti in cui non risponde nessuno.
 Solo qui ci sono la banda dei 6 m e lo scambio con il locatore.
+Alt + B cambia banda durante la sessione, Alt + Maiusc + B torna alla precedente: si riparte con un CQ
+completo. Puoi ricollegare la stessa stazione su un'altra banda; zone, paesi e quadrati contano su ogni
+banda, i prefissi WPX una volta sola. La B da sola si scrive nel nominativo.
 DXpedition: trasmetti su una frequenza fissa e il pile-up ti chiama sopra, fino ai kHz scelti.
 F1 (o Invio a campi vuoti) manda prima la chiamata intera, CQ CQ IU4JNR UP, poi quella ridotta,
 IU4JNR UP. Dopo due ridotte senza risposta torna a quella intera. I due testi si modificano.
@@ -110,7 +114,8 @@ ciascun VFO, uno per quando è attivo e uno per quando è inattivo; cambiano da 
 casella disattiva del tutto il volume del VFO inattivo.
 Tab                     passa da una radio all'altra. La radio in uso è quella verde
 Freccia su / giù        sulla radio 2 passano allo spot precedente o successivo (niente RIT)
-Ctrl + Pag su / giù     cambia la banda della radio 2, anche durante la sessione
+Alt + B                 cambia banda alla radio in uso, saltando quella dell'altra radio
+Ctrl + Pag su / giù     cambia la banda della radio 2, da qualunque radio
 F1                      CQ sulla radio 1, anche se stai usando la 2
 Al primo passaggio alla radio 2 si apre il cluster: a destra se lo schermo è abbastanza largo,
 altrimenti sopra il log. In arancio i nuovi moltiplicatori, in blu gli altri. Una stazione

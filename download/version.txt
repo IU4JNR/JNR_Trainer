@@ -1,6 +1,6 @@
-version=2.4.0
-file=JNR_Trainer_Setup_2.4.0.exe
-sha256=c3e2878b2b10bc8f1ddd7d73363619ae7e1cb9582116f47ad326709bd8c9b765
+version=2.5.0
+file=JNR_Trainer_Setup_2.5.0.exe
+sha256=ff5647cd0ea40220c7cddcfd44208551c9c59083a731235fdf8d532ce88c55c4
 site=https://iu4jnr.pythonanywhere.com
-it=Nuovo aspetto, con tema chiaro e tema notte: si scelgono dal menu Vista.
-en=New look, with a light and a night theme: choose from the View menu.
+it=In Contest Alt+B cambia banda alla radio in uso. In run F1 cancella il nominativo rimasto nel campo e richiama.
+en=In Contest mode Alt+B changes the band of the radio in use. While running, F1 clears any callsign left in the field and calls again.

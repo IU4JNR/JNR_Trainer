@@ -1,4 +1,4 @@
-JNR TRAINER 2.4.0
+JNR TRAINER 2.5.0
 =================
 
 MAKING A QSO
@@ -23,6 +23,7 @@ With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
 F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
+F1 clears any callsign left in the field, with its exchange, and calls again.
 F2 repeats only report and exchange (5NN 001), without the call if you already sent it and did
 not change it.
 Above 5 QSOs in the last minute Enter closes with EE instead of TU and your callsign.
@@ -68,6 +69,9 @@ If you reply to a wrong callsign, the pile-up starts calling again after a secon
 silence. If the callsign is right, the others wait.
 Contest: like a real contest, with waves of callers and moments when nobody answers.
 The 6 m band and the locator exchange are available only here.
+Alt + B changes band during the session, Alt + Shift + B goes back: start again with a full CQ. You can
+work the same station again on another band; zones, countries and grid squares count on each band, WPX
+prefixes only once. B on its own is typed into the callsign.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.
 F1 (or Enter with empty fields) sends the full call first, CQ CQ IU4JNR UP, then the short one,
 IU4JNR UP. After two short calls with no answer it goes back to the full one. Both can be edited.
@@ -110,7 +114,8 @@ it is active and one for when it is inactive; they switch by themselves with Tab
 the inactive VFO completely.
 Tab                     switches radio. The one in use is green
 Up / down arrow         on radio 2 they move to the previous or next spot (no RIT)
-Ctrl + PgUp / PgDn      changes the radio 2 band, also during the session
+Alt + B                 changes the band of the radio in use, skipping the other radio's band
+Ctrl + PgUp / PgDn      changes the radio 2 band, from either radio
 F1                      CQ on radio 1, even while you are using radio 2
 The first time you move to radio 2 the cluster opens: on the right if the screen is wide enough,
 otherwise above the log. New multipliers are orange, the others blue. A station disappears

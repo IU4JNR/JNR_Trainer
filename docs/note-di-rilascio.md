@@ -1,9 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.4.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.4.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.5.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- **Cambio banda durante la sessione** in Contest: Alt+B porta la radio in uso sulla banda successiva, Alt+Maiusc+B sulla precedente. Collegati, moltiplicatori, rapporto e Cabrillo tengono conto della banda
+- F1 in run: se nel campo nominativo è rimasto qualcosa, lo cancella insieme allo scambio e chiama CQ
 - **Nuovo aspetto con due temi, chiaro e notte**: si scelgono dal menu Vista, anche durante la sessione. Risultati sempre in vista in alto, una scheda per ogni radio, tasti e legenda più compatti
 - Corretto: durata, velocità, stazioni, filtro e tono non restano più evidenziati
 - **Propagazione reale**, a scelta e solo in allenamento: l'app legge dal NOAA flusso solare e indice K e calcola chi puoi sentire adesso da banda, stagione, ora UTC e locatori. Segue l'ora durante la sessione e vale anche per il cluster SO2R
@@ -27,10 +29,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.4.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.4.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.5.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- **Change band during the session** in Contest mode: Alt+B moves the radio in use to the next band, Alt+Shift+B to the previous one. Dupes, multipliers, report and Cabrillo follow the band
+- F1 while running: if anything is left in the callsign field, it is cleared with its exchange, then CQ is sent
 - **New look with two themes, light and night**: choose from the View menu, also during a session. Results always visible at the top, one card per radio, more compact keys and legend
 - Fixed: time, speed, stations, filter and pitch no longer stay highlighted
 - **Real-time propagation**, optional and for training only: the app reads solar flux and K index from NOAA and works out who you can hear now from band, season, UTC time and locators. It follows the clock during the session and also applies to the SO2R cluster
@@ -52,4 +56,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `c3e2878b2b10bc8f1ddd7d73363619ae7e1cb9582116f47ad326709bd8c9b765`
+SHA-256: `ff5647cd0ea40220c7cddcfd44208551c9c59083a731235fdf8d532ce88c55c4`
