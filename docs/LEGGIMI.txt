@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.1
+JNR TRAINER 2.5.2
 =================
 
 COME SI FA UN QSO
@@ -126,6 +126,10 @@ tuo e mette a log. Se sceglie un altro, Invio a scambio vuoto (o F4) richiama. S
 chiede NR? o AGN, Invio (o F2) a campi vuoti ripete solo il numero, senza nominativo né 5NN.
 F7 (?) fa ripetere il nominativo a cui la stazione ha risposto, il tuo o quello di un altro; per lo
 scambio usa F8.
+Quando trasmetti sulla radio 2 l'autorun della 1 si ferma. Finito di passare lo scambio l'app torna da sola
+alla radio 1 e chiama CQ. Se sulla 1 hai un nominativo in sospeso passa alla radio ma non chiama. Senza
+ESM chiama subito, e il cursore torna alla 1 quando metti a log il QSO della 2. Se la stazione della 2
+ti richiede lo scambio: Tab, Invio. Esc ferma tutto.
 Trasmette una radio alla volta: il CQ continua mentre ascolti la 2, ma si interrompe se la 2
 trasmette. Sulla radio 1 chiama un po' meno gente. Il log è unico; in CQ WW e con il locatore i
 moltiplicatori valgono su ogni banda, i prefissi WPX una volta sola.

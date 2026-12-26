@@ -1,9 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.5.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.5.2 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.2.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- **SO2R**: quando trasmetti sulla radio 2 il CQ sulla radio 1 si ferma, anche con l'autorun. Appena hai passato lo scambio l'app torna da sola alla radio 1 e chiama CQ
+- Al primo avvio dopo l'installazione una finestra mostra le novità, nella lingua scelta per installare; si riapre da Aiuto
 - **Cambio banda durante la sessione** in Contest: Alt+B porta la radio in uso sulla banda successiva, Alt+Maiusc+B sulla precedente. Collegati, moltiplicatori, rapporto e Cabrillo tengono conto della banda
 - F1 in run: se nel campo nominativo è rimasto qualcosa, lo cancella insieme allo scambio e chiama CQ
 - **Nuovo aspetto con due temi, chiaro e notte**: si scelgono dal menu Vista, anche durante la sessione. Risultati sempre in vista in alto, una scheda per ogni radio, tasti e legenda più compatti
@@ -30,10 +32,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.5.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.5.2 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.2.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- **SO2R**: when you transmit on radio 2, CQ on radio 1 stops, autorun included. As soon as you have sent the exchange the app goes back to radio 1 and calls CQ
+- The first start after installing shows what's new, in the language chosen in the installer; open it again from Help
 - **Change band during the session** in Contest mode: Alt+B moves the radio in use to the next band, Alt+Shift+B to the previous one. Dupes, multipliers, report and Cabrillo follow the band
 - F1 while running: if anything is left in the callsign field, it is cleared with its exchange, then CQ is sent
 - **New look with two themes, light and night**: choose from the View menu, also during a session. Results always visible at the top, one card per radio, more compact keys and legend
@@ -58,4 +62,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `060f3b7b6e6355eab1cc8dd9cfac72bea5c8a86761a101201b268604c8d36679`
+SHA-256: `d9f09d46727fdad7343d37807340aa4a0f858095e2ce109f7732142b9a1e53eb`

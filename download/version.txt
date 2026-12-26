@@ -1,6 +1,6 @@
-version=2.5.1
-file=JNR_Trainer_Setup_2.5.1.exe
-sha256=060f3b7b6e6355eab1cc8dd9cfac72bea5c8a86761a101201b268604c8d36679
+version=2.5.2
+file=JNR_Trainer_Setup_2.5.2.exe
+sha256=d9f09d46727fdad7343d37807340aa4a0f858095e2ce109f7732142b9a1e53eb
 site=https://iu4jnr.pythonanywhere.com
-it=In Contest Alt+B cambia banda alla radio in uso. In run F1 cancella il nominativo rimasto nel campo e richiama.
-en=In Contest mode Alt+B changes the band of the radio in use. While running, F1 clears any callsign left in the field and calls again.
+it=SO2R: mentre lavori sulla radio 2 il CQ sulla 1 si ferma; passato lo scambio l'app torna alla radio 1 e chiama CQ. In Contest Alt+B cambia banda.
+en=SO2R: while you work a station on radio 2, CQ on radio 1 stops; once you have sent the exchange the app returns to radio 1 and calls CQ. In Contest mode Alt+B changes band.
