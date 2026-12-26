@@ -1,6 +1,6 @@
-version=2.5.5
-file=JNR_Trainer_Setup_2.5.5.exe
-sha256=0538232179855f916f2ac9951c4b0ba8be48531595cb556d2fa5dcb3df0e2742
+version=2.5.6
+file=JNR_Trainer_Setup_2.5.6.exe
+sha256=ff1ad75c5b26a1748f79662a1b07b02b31fc4ca7d6069a1337aaff3b7bf5967e
 site=https://iu4jnr.pythonanywhere.com
-it=DXpedition: se correggi un nominativo, Invio manda call e 5NN e aspetta la conferma; un altro Invio o F3 chiude con TU. Nessuno chiede più di ripetere il rapporto.
-en=DXpedition: if you fix a callsign, Enter sends the call and 5NN and waits for confirmation; another Enter or F3 closes with TU. Nobody asks for the report again.
+it=DXpedition: stazioni su tutto lo split, con il grosso dove ascolti. Se correggi un nominativo, Invio manda call e 5NN e aspetta la conferma.
+en=DXpedition: stations over the whole split, most of them where you listen. If you fix a callsign, Enter sends the call and 5NN and waits for confirmation.

@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.5
+JNR TRAINER 2.5.6
 =================
 
 COME SI FA UN QSO
@@ -78,11 +78,12 @@ banda, i prefissi WPX una volta sola. La B da sola si scrive nel nominativo.
 DXpedition: trasmetti su una frequenza fissa e il pile-up ti chiama sopra, fino ai kHz scelti.
 F1 (o Invio a campi vuoti) manda prima la chiamata intera, CQ CQ IU4JNR UP, poi quella ridotta,
 IU4JNR UP. Dopo due ridotte senza risposta torna a quella intera. I due testi si modificano.
-All'inizio il pile-up sta nei primi 2 kHz, poi si allarga fino a riempire tutto lo split: dopo 10
-minuti, o a metà delle sessioni più brevi di 20. Stazioni: basso 0-15, medio 16-30, alto 31-60; il
+Circa metà del pile-up si sposta dove hai fatto l'ultimo QSO, gli altri restano sparsi su tutto lo split:
+puoi cambiare frequenza e trovare qualcuno (con affluenza bassa resta qualche buco). All'inizio i primi 2 kHz sono un po' più affollati.
+Stazioni: basso 0-15, medio 16-30, alto 31-60; il
 numero cambia di continuo dentro la fascia scelta.
 Lo scambio è solo il rapporto e ognuno risponde a modo suo (R 5NN TU, 5NN TU, R 599...): dopo call e Invio il cursore passa al campo 5NN. Da lì Invio manda TU
-e mette a log; se torni sul call e lo correggi, Invio manda call corretto e TU. Per ripetere il
+e mette a log; se torni sul call e lo correggi, Invio manda call corretto e 5NN. Per ripetere il
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
 

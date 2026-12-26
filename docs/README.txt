@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.5
+JNR TRAINER 2.5.6
 =================
 
 MAKING A QSO
@@ -78,12 +78,13 @@ prefixes only once. B on its own is typed into the callsign.
 DXpedition: you transmit on a fixed frequency and the pile-up calls above it, up to the chosen kHz.
 F1 (or Enter with empty fields) sends the full call first, CQ CQ IU4JNR UP, then the short one,
 IU4JNR UP. After two short calls with no answer it goes back to the full one. Both can be edited.
-At first the pile-up sits in the first 2 kHz, then it spreads until it fills the whole split: after
-10 minutes, or halfway through sessions shorter than 20. Stations: low 0-15, medium 16-30, high
+About half of the pile-up moves to where you made your last QSO, the others stay spread over the whole
+split: you can change frequency and still find someone (a few gaps remain when activity is low). At first the lowest 2 kHz are a bit more crowded.
+Stations: low 0-15, medium 16-30, high
 31-60; the number keeps changing within the chosen range.
 The exchange is just the report and everyone answers differently (R 5NN TU, 5NN TU, R 599...): after call and Enter the cursor moves to the 5NN field. From there Enter
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
-call and TU. To repeat the report without closing the QSO use F2. 
+call and 5NN. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
 
 MONITOR AND PANEL

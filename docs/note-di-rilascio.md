@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.5.5 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.5.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.5.6 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.6.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- DXpedition: il pile-up occupa tutto lo split fin dall'inizio. Circa metà delle stazioni si sposta dove ascolti, le altre restano sparse sul resto della banda
 - DXpedition: nessuna stazione chiede più di ripetere il rapporto (RST?, AGN), che è sempre 5NN. F8 chiede solo il nominativo
 - DXpedition: se correggi un nominativo già trasmesso, Invio manda call corretto e 5NN e aspetta la conferma. Un altro Invio, o F3, mette a log, manda TU e richiama
 - **SO2R**: quando trasmetti sulla radio 2 il CQ sulla radio 1 si ferma, anche con l'autorun. Appena hai passato lo scambio l'app torna da sola alla radio 1 e dopo un secondo chiama CQ
@@ -34,10 +35,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.5.5 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.5.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.5.6 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.6.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- DXpedition: the pile-up fills the whole split from the start. About half of the stations move to where you listen, the others stay spread over the rest of the band
 - DXpedition: no station asks for the report again (RST?, AGN), since it is always 5NN. F8 only asks for the callsign
 - DXpedition: if you fix a callsign already sent, Enter sends the fixed call and 5NN and waits for confirmation. Another Enter, or F3, logs it, sends TU and calls again
 - **SO2R**: when you transmit on radio 2, CQ on radio 1 stops, autorun included. As soon as you have sent the exchange the app goes back to radio 1 and calls CQ one second later
@@ -66,4 +68,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `0538232179855f916f2ac9951c4b0ba8be48531595cb556d2fa5dcb3df0e2742`
+SHA-256: `ff1ad75c5b26a1748f79662a1b07b02b31fc4ca7d6069a1337aaff3b7bf5967e`

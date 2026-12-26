@@ -1,2 +1,2 @@
-it=DXpedition: se correggi un nominativo, Invio manda call e 5NN e aspetta la conferma; un altro Invio o F3 chiude con TU. Nessuno chiede più di ripetere il rapporto.
-en=DXpedition: if you fix a callsign, Enter sends the call and 5NN and waits for confirmation; another Enter or F3 closes with TU. Nobody asks for the report again.
+it=DXpedition: stazioni su tutto lo split, con il grosso dove ascolti. Se correggi un nominativo, Invio manda call e 5NN e aspetta la conferma.
+en=DXpedition: stations over the whole split, most of them where you listen. If you fix a callsign, Enter sends the call and 5NN and waits for confirmation.
