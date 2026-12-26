@@ -1,6 +1,6 @@
-version=2.5.0
-file=JNR_Trainer_Setup_2.5.0.exe
-sha256=ff5647cd0ea40220c7cddcfd44208551c9c59083a731235fdf8d532ce88c55c4
+version=2.5.1
+file=JNR_Trainer_Setup_2.5.1.exe
+sha256=060f3b7b6e6355eab1cc8dd9cfac72bea5c8a86761a101201b268604c8d36679
 site=https://iu4jnr.pythonanywhere.com
 it=In Contest Alt+B cambia banda alla radio in uso. In run F1 cancella il nominativo rimasto nel campo e richiama.
 en=In Contest mode Alt+B changes the band of the radio in use. While running, F1 clears any callsign left in the field and calls again.
