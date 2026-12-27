@@ -1,9 +1,12 @@
 **Italiano**
 
-JNR Trainer 2.5.7 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.7.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.5.8 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.8.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Volume del monitor accanto al volume generale, sempre a portata. Corretto: dopo un passaggio in Gara il monitor e la banda della radio 2 restavano bloccati
+- La casella SO2R è sempre visibile: dalle altre modalità passa da sola a Contest. In DXpedition lo split sta al posto dello scambio
+- Corretto: i cursori lasciavano una scia durante il trascinamento
 - Tasto azzurro "Ottieni un codice gara" accanto ad Aiuto: apre la pagina dei codici sul sito
 - DXpedition: il pile-up occupa tutto lo split fin dall'inizio. Circa metà delle stazioni si sposta dove ascolti, le altre restano sparse sul resto della banda
 - DXpedition: nessuna stazione chiede più di ripetere il rapporto (RST?, AGN), che è sempre 5NN. F8 chiede solo il nominativo
@@ -36,10 +39,13 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.5.7 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.7.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.5.8 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.8.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- Monitor volume next to the main volume, always at hand. Fixed: after switching to Race the monitor and the radio 2 band stayed locked
+- The SO2R box is always visible: from other modes it switches to Contest by itself. In DXpedition mode the split takes the place of the exchange
+- Fixed: sliders left a trail while being dragged
 - Light blue "Get a race code" button next to Help: it opens the race code page on the site
 - DXpedition: the pile-up fills the whole split from the start. About half of the stations move to where you listen, the others stay spread over the rest of the band
 - DXpedition: no station asks for the report again (RST?, AGN), since it is always 5NN. F8 only asks for the callsign
@@ -70,4 +76,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `3542382e716ad0deccc0099176d97b8986c5273df8b1bc1665a129080565aead`
+SHA-256: `fc717cf9d31fabddee32ad3a5f21ecded71b270ec40d31059cf8eb3eb7c4b0e5`

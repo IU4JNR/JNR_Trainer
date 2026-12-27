@@ -1,2 +1,2 @@
-it=Tasto azzurro "Ottieni un codice gara" accanto ad Aiuto. DXpedition: stazioni su tutto lo split, con il grosso dove ascolti.
-en=Light blue "Get a race code" button next to Help. DXpedition: stations over the whole split, most of them where you listen.
+it=Volume del monitor sempre a portata, accanto al volume. Casella SO2R sempre visibile. Corretti il monitor bloccato dopo la Gara e la scia dei cursori.
+en=Monitor volume always at hand, next to the main volume. SO2R box always visible. Fixed the monitor locked after Race mode and the slider trails.

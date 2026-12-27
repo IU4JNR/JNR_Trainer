@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.7
+JNR TRAINER 2.5.8
 =================
 
 MAKING A QSO
@@ -90,8 +90,8 @@ call and 5NN. To repeat the report without closing the QSO use F2.
 
 MONITOR AND PANEL
 The main volume is below the F1-F8 keys.
-"Monitor" sets the volume of your own sending, separate from the receive volume. Your sidetone is
-always centred, in SO2R too. In the MP3 it stays at the normal level.
+"Monitor", next to the volume, is always at hand, also during a session and in a race. It sets the volume
+of your own sending, separate from the receive volume. Your sidetone is always centred, in SO2R too. In the MP3 it stays at the normal level.
 F9, or the tab next to the settings, hides and reopens the left panel, also during a session. It
 closes by itself when the session starts and reopens at the end. With
 the panel closed the Start or Stop button is at the bottom right.
@@ -112,7 +112,8 @@ Points from correct QSOs times the multipliers, as in contests. Errors and dupes
 penalty.
 
 SO2R, TWO RADIOS
-Training only, Contest mode: tick "SO2R, two radios". Radio 1 runs, radio 2 does S&P on another
+Training only, Contest mode: tick "SO2R, two radios" (from other modes it switches
+to Contest by itself). Radio 1 runs, radio 2 does S&P on another
 band. Use headphones: radio 1 on the left, radio 2 on the right. The MP3 is stereo too, always
 with the two radios apart. "Volume settings..." opens volume and balance of each VFO, one for when
 it is active and one for when it is inactive; they switch by themselves with Tab. A tick box mutes

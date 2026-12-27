@@ -1,6 +1,6 @@
-version=2.5.7
-file=JNR_Trainer_Setup_2.5.7.exe
-sha256=3542382e716ad0deccc0099176d97b8986c5273df8b1bc1665a129080565aead
+version=2.5.8
+file=JNR_Trainer_Setup_2.5.8.exe
+sha256=fc717cf9d31fabddee32ad3a5f21ecded71b270ec40d31059cf8eb3eb7c4b0e5
 site=https://iu4jnr.pythonanywhere.com
-it=Tasto azzurro "Ottieni un codice gara" accanto ad Aiuto. DXpedition: stazioni su tutto lo split, con il grosso dove ascolti.
-en=Light blue "Get a race code" button next to Help. DXpedition: stations over the whole split, most of them where you listen.
+it=Volume del monitor sempre a portata, accanto al volume. Casella SO2R sempre visibile. Corretti il monitor bloccato dopo la Gara e la scia dei cursori.
+en=Monitor volume always at hand, next to the main volume. SO2R box always visible. Fixed the monitor locked after Race mode and the slider trails.

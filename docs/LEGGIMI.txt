@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.7
+JNR TRAINER 2.5.8
 =================
 
 COME SI FA UN QSO
@@ -90,8 +90,8 @@ rapporto senza chiudere il QSO usa F2. Le bande
 
 MONITOR E PANNELLO
 Il volume generale è sotto i tasti F1-F8.
-"Monitor" regola il volume della tua trasmissione, separato da quello della ricezione. La tua nota è
-sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
+"Monitor", accanto al volume, è sempre a portata, anche durante la sessione e in gara. Regola il volume della tua trasmissione,
+separato da quello della ricezione. La tua nota è sempre al centro, anche in SO2R. Nell'MP3 resta al livello normale.
 F9, o la linguetta accanto alle impostazioni, nasconde e riapre il pannello di sinistra, anche
 durante la sessione. Si chiude da solo quando parte la sessione e si riapre alla
 fine. A pannello chiuso il tasto Avvia o Ferma è in basso a destra.
@@ -112,7 +112,8 @@ Punti dei QSO corretti per i moltiplicatori, come nei contest. Errori e doppi va
 penalità.
 
 SO2R, DUE RADIO
-Solo in allenamento, modalità Contest: spunta "SO2R, due radio". La radio 1 fa run, la radio 2 fa
+Solo in allenamento, modalità Contest: spunta "SO2R, due radio" (dalle altre modalità
+passa da sola a Contest). La radio 1 fa run, la radio 2 fa
 S&P su un'altra banda. Servono le cuffie: radio 1 a sinistra, radio 2 a destra. Anche l'MP3
 è stereo, sempre con le due radio separate. "Regolazione volumi..." apre volume e bilanciamento di
 ciascun VFO, uno per quando è attivo e uno per quando è inattivo; cambiano da soli con Tab. Una
