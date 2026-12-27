@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.6
+JNR TRAINER 2.5.7
 =================
 
 MAKING A QSO
@@ -57,6 +57,7 @@ Training: you choose mode and conditions.
 Race: CQ WPX pile-up, 15 minutes on 20 m, 5 stations, no QRN, QRM, QSB, flutter or lids.
 Recording is mandatory and results are shown only at the end. Speed, filter, pitch and RIT
 can still be adjusted. A race stopped early is not valid.
+Race codes come from the site: the light blue "Get a race code" button, next to Help, opens the page.
 In a race the score file, Cabrillo and MP3 are saved as read-only.
 
 CUT NUMBERS

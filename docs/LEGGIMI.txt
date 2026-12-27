@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.6
+JNR TRAINER 2.5.7
 =================
 
 COME SI FA UN QSO
@@ -57,6 +57,7 @@ Allenamento: scegli tu modalità e condizioni.
 Gara: CQ WPX in pile-up, 15 minuti sui 20 m, 5 stazioni, senza QRN, QRM, QSB, flutter e
 chiamate fuori turno. La registrazione è obbligatoria e l'esito si vede solo alla fine.
 Velocità, filtro, tono e RIT restano regolabili. Se la interrompi non è valida.
+Il codice gara si prende sul sito: il tasto azzurro "Ottieni un codice gara", accanto ad Aiuto, apre la pagina.
 In gara file punteggio, Cabrillo e MP3 sono salvati in sola lettura.
 
 NUMERI ABBREVIATI

@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 2.5.6 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.6.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.5.7 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.5.7.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Tasto azzurro "Ottieni un codice gara" accanto ad Aiuto: apre la pagina dei codici sul sito
 - DXpedition: il pile-up occupa tutto lo split fin dall'inizio. Circa metà delle stazioni si sposta dove ascolti, le altre restano sparse sul resto della banda
 - DXpedition: nessuna stazione chiede più di ripetere il rapporto (RST?, AGN), che è sempre 5NN. F8 chiede solo il nominativo
 - DXpedition: se correggi un nominativo già trasmesso, Invio manda call corretto e 5NN e aspetta la conferma. Un altro Invio, o F3, mette a log, manda TU e richiama
@@ -35,10 +36,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.5.6 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.6.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.5.7 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.5.7.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- Light blue "Get a race code" button next to Help: it opens the race code page on the site
 - DXpedition: the pile-up fills the whole split from the start. About half of the stations move to where you listen, the others stay spread over the rest of the band
 - DXpedition: no station asks for the report again (RST?, AGN), since it is always 5NN. F8 only asks for the callsign
 - DXpedition: if you fix a callsign already sent, Enter sends the fixed call and 5NN and waits for confirmation. Another Enter, or F3, logs it, sends TU and calls again
@@ -68,4 +70,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `ff1ad75c5b26a1748f79662a1b07b02b31fc4ca7d6069a1337aaff3b7bf5967e`
+SHA-256: `3542382e716ad0deccc0099176d97b8986c5273df8b1bc1665a129080565aead`

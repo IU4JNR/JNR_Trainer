@@ -1,6 +1,6 @@
-version=2.5.6
-file=JNR_Trainer_Setup_2.5.6.exe
-sha256=ff1ad75c5b26a1748f79662a1b07b02b31fc4ca7d6069a1337aaff3b7bf5967e
+version=2.5.7
+file=JNR_Trainer_Setup_2.5.7.exe
+sha256=3542382e716ad0deccc0099176d97b8986c5273df8b1bc1665a129080565aead
 site=https://iu4jnr.pythonanywhere.com
-it=DXpedition: stazioni su tutto lo split, con il grosso dove ascolti. Se correggi un nominativo, Invio manda call e 5NN e aspetta la conferma.
-en=DXpedition: stations over the whole split, most of them where you listen. If you fix a callsign, Enter sends the call and 5NN and waits for confirmation.
+it=Tasto azzurro "Ottieni un codice gara" accanto ad Aiuto. DXpedition: stazioni su tutto lo split, con il grosso dove ascolti.
+en=Light blue "Get a race code" button next to Help. DXpedition: stations over the whole split, most of them where you listen.
