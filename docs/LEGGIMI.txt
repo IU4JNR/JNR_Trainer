@@ -1,4 +1,4 @@
-JNR TRAINER 2.7.1
+JNR TRAINER 2.8.0
 =================
 
 COME SI FA UN QSO
@@ -29,10 +29,8 @@ F1 cancella il nominativo rimasto nel campo, con il suo scambio, e richiama.
 F2 ripete solo rapporto e scambio (5NN 001), senza il nominativo se l'hai già trasmesso e non
 l'hai cambiato.
 Il tasto Ins fa come F2, su entrambe le radio.
-Fine veloce: dal numero di QSO nell'ultimo minuto che scegli tu (da 1 a 12, all'inizio 6) Invio
-chiude con EE al posto di TU e del tuo nominativo. È nel pannello, "Fine veloce da": si cambia anche
-durante la sessione e in gara, e senza spunta chiude sempre con TU. Conta il QSO che stai chiudendo
-e non quelli della radio 2.
+Fast end: quando il ritmo è alto Invio chiude con un testo breve al posto di F3. Si regola nella
+finestra dei messaggi F1-F8, vedi sotto.
 F8 dal campo nominativo chiede il call (CALL?); dal secondo campo chiede lo scambio
 (NR? o LOC?). In DXpedition F8 chiede sempre il call, e nessuno ti chiede di ripetere
 il rapporto. Dopo F5 il corrispondente conferma il suo call e il cursore resta lì.
@@ -54,7 +52,14 @@ poi la velocità torna normale. Esempio: >>5NN<< oppure CQ >{MYCALL}< TEST.
 {MYCALL} mio call   {CALL} suo call   {EXCH} zona, progressivo o locatore   {ASK} CALL?, NR?...
 Invio unisce tre campi, ognuno con i suoi modificatori: F5 Suo call, F2 RST e F2 Scambio. Quando
 chiude il QSO usa F3 TU. La finestra mostra a che velocità parte ogni parte del messaggio.
-I messaggi per la DXpedition sono separati dagli altri. La fine veloce vale per tutti.
+I messaggi per la DXpedition sono separati dagli altri.
+
+Fast end, in fondo alla stessa finestra, vale per tutte le modalità. Spunta la casella, scrivi il testo
+che vuoi (TU, EE, 73...; anche {MYCALL}, > e <) e scegli da quanti QSO nell'ultimo minuto parte:
+0      sempre attivo: Invio chiude ogni QSO con quel testo
+1-12   da quel numero di QSO al minuto, compreso quello che stai chiudendo. All'inizio è 6 con EE
+Senza spunta Invio chiude sempre con F3. I QSO della radio 2 non contano. Il tasto F3 manda sempre
+il suo messaggio. In gara il testo deve contenere TU, TNX o EE: altrimenti parte F3.
 
 ALLENAMENTO E GARA
 Allenamento: scegli tu modalità e condizioni.

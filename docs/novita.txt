@@ -1,2 +1,2 @@
-it=Tolta la scelta della velocità dei corrispondenti: torna quella di sempre, calcolata sulla tua. Fine veloce (EE) regolabile e tasto Ins per il rapporto.
-en=Removed the speed choice for the other stations: they use the usual speeds again, based on yours. Adjustable fast end (EE) and Ins key for the report.
+it=Fast end con il tuo testo (TU, EE, 73...) e da quanti QSO al minuto vuoi, anche sempre: è nella finestra Messaggi F1-F8.
+en=Fast end with your own text (TU, EE, 73...), from as many QSOs per minute as you like or always: it is in the F1-F8 messages window.

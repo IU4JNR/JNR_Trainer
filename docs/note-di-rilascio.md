@@ -1,13 +1,12 @@
 **Italiano**
 
-JNR Trainer 2.7.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.7.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.8.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.8.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Fast end con il tuo testo: nella finestra "Messaggi F1-F8" scrivi con che cosa Invio chiude il QSO quando il ritmo è alto (TU, EE, 73...) e da quanti QSO al minuto. Con 0 è sempre attivo. In gara il testo deve contenere TU, TNX o EE.
 - La guida (Aiuto, Guida) riporta le velocità dei corrispondenti in base alla tua, con una tabella.
-- Fine veloce a scelta: decidi tu da quanti QSO al minuto Invio chiude con EE, oppure la spegni. È nel pannello, "Fine veloce da", e si cambia anche durante la sessione.
 - Il tasto Ins manda il rapporto, come F2.
-- La finestra dei messaggi F1-F8 spiega la fine veloce e mostra il numero scelto.
 - Volume del monitor accanto al volume generale, sempre a portata. Corretto: dopo un passaggio in Gara il monitor e la banda della radio 2 restavano bloccati
 - La casella SO2R è sempre visibile: dalle altre modalità passa da sola a Contest. In DXpedition lo split sta al posto dello scambio
 - Corretto: i cursori lasciavano una scia durante il trascinamento
@@ -43,14 +42,13 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.7.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.7.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.8.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.8.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- Fast end with your own text: in the "F1-F8 messages" window you write what Enter closes the QSO with when the rate is high (TU, EE, 73...) and from how many QSOs per minute. With 0 it is always on. In a race the text must contain TU, TNX or EE.
 - The guide (Help, Guide) lists the speeds of the other stations based on yours, with a table.
-- Fast end of your choice: you decide from how many QSOs per minute Enter closes with EE, or turn it off. It is in the panel, "Fast end from", and you can change it during the session too.
 - The Ins key sends the report, like F2.
-- The F1-F8 messages window explains fast end and shows the number you chose.
 - Monitor volume next to the main volume, always at hand. Fixed: after switching to Race the monitor and the radio 2 band stayed locked
 - The SO2R box is always visible: from other modes it switches to Contest by itself. In DXpedition mode the split takes the place of the exchange
 - Fixed: sliders left a trail while being dragged
@@ -84,4 +82,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `e7a5c68632e55dfab68d1985d3354bb65a742ed5394638bf51d1b9e02b5e8293`
+SHA-256: `953e4788de1a41119e08a8dd14a9c38524aa6856c319648dbb686d11db26a10e`

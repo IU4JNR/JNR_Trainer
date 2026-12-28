@@ -1,4 +1,4 @@
-JNR TRAINER 2.7.1
+JNR TRAINER 2.8.0
 =================
 
 MAKING A QSO
@@ -29,10 +29,8 @@ F1 clears any callsign left in the field, with its exchange, and calls again.
 F2 repeats only report and exchange (5NN 001), without the call if you already sent it and did
 not change it.
 The Ins key does the same as F2, on both radios.
-Fast end: from the number of QSOs in the last minute that you choose (1 to 12, 6 at first) Enter
-closes with EE instead of TU and your callsign. It is in the panel, "Fast end from": you can change it
-during the session and in a race too, and without the tick Enter always closes with TU. It counts the
-QSO you are closing, not those on radio 2.
+Fast end: when the rate is high Enter closes with a short text instead of F3. Set it in the F1-F8
+messages window, see below.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
 exchange (NR? or LOC?). In DXpedition mode F8 always asks for the call, and nobody asks you to
 repeat the report. After F5 the station confirms its call and the cursor stays there.
@@ -54,7 +52,14 @@ the field, then the speed goes back to normal. Example: >>5NN<< or CQ >{MYCALL}<
 {MYCALL} my call   {CALL} his call   {EXCH} zone, serial or locator   {ASK} CALL?, NR?...
 Enter joins three fields, each with its own modifiers: F5 His call, F2 RST and F2 Exchange. When
 it closes the QSO it uses F3 TU. The window shows the speed of each part of the message.
-DXpedition messages are separate from the others. Fast end applies to both sets.
+DXpedition messages are separate from the others.
+
+Fast end, at the bottom of the same window, applies to all modes. Tick the box, write any text you like
+(TU, EE, 73...; {MYCALL}, > and < too) and choose from how many QSOs in the last minute it is used:
+0      always on: Enter closes every QSO with that text
+1-12   from that number of QSOs per minute, including the one you are closing. At first it is 6 with EE
+Without the tick Enter always closes with F3. QSOs on radio 2 do not count. The F3 key always sends its
+own message. In a race the text must contain TU, TNX or EE: otherwise F3 is sent.
 
 TRAINING AND RACE
 Training: you choose mode and conditions.
