@@ -1,2 +1,2 @@
-it=Volume del monitor sempre a portata, accanto al volume. Casella SO2R sempre visibile. Corretti il monitor bloccato dopo la Gara e la scia dei cursori.
-en=Monitor volume always at hand, next to the main volume. SO2R box always visible. Fixed the monitor locked after Race mode and the slider trails.
+it=Fine veloce (EE) da quanti QSO al minuto vuoi tu. Il tasto Ins manda il rapporto, come F2.
+en=Fast end (EE) from as many QSOs per minute as you like. The Ins key sends the report, like F2.

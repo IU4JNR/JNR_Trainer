@@ -1,6 +1,6 @@
-version=2.5.8
-file=JNR_Trainer_Setup_2.5.8.exe
-sha256=fc717cf9d31fabddee32ad3a5f21ecded71b270ec40d31059cf8eb3eb7c4b0e5
+version=2.6.0
+file=JNR_Trainer_Setup_2.6.0.exe
+sha256=7aee9c2d358c5ba883f91c145fa4063bb82a4bc76fa23b6cbcee4808c42ecfd8
 site=https://iu4jnr.pythonanywhere.com
-it=Volume del monitor sempre a portata, accanto al volume. Casella SO2R sempre visibile. Corretti il monitor bloccato dopo la Gara e la scia dei cursori.
-en=Monitor volume always at hand, next to the main volume. SO2R box always visible. Fixed the monitor locked after Race mode and the slider trails.
+it=Fine veloce (EE) da quanti QSO al minuto vuoi tu. Il tasto Ins manda il rapporto, come F2.
+en=Fast end (EE) from as many QSOs per minute as you like. The Ins key sends the report, like F2.

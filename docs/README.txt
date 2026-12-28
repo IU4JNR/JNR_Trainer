@@ -1,4 +1,4 @@
-JNR TRAINER 2.5.8
+JNR TRAINER 2.6.0
 =================
 
 MAKING A QSO
@@ -24,11 +24,15 @@ the QSO must be redone from scratch, call and number. The wrong one stays logged
 With "?" in the call (e.g. K? or W1?) Enter asks for the partial.
 
 KEYS
-F1 CQ   F2 report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
+F1 CQ   F2 or Ins report   F3 TU   F4 my call   F5 his call   F6 QSO B4   F7 ?   F8 ask
 F1 clears any callsign left in the field, with its exchange, and calls again.
 F2 repeats only report and exchange (5NN 001), without the call if you already sent it and did
 not change it.
-Above 5 QSOs in the last minute Enter closes with EE instead of TU and your callsign.
+The Ins key does the same as F2, on both radios.
+Fast end: from the number of QSOs in the last minute that you choose (1 to 12, 6 at first) Enter
+closes with EE instead of TU and your callsign. It is in the panel, "Fast end from": you can change it
+during the session and in a race too, and without the tick Enter always closes with TU. It counts the
+QSO you are closing, not those on radio 2.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
 exchange (NR? or LOC?). In DXpedition mode F8 always asks for the call, and nobody asks you to
 repeat the report. After F5 the station confirms its call and the cursor stays there.
@@ -50,7 +54,7 @@ the field, then the speed goes back to normal. Example: >>5NN<< or CQ >{MYCALL}<
 {MYCALL} my call   {CALL} his call   {EXCH} zone, serial or locator   {ASK} CALL?, NR?...
 Enter joins three fields, each with its own modifiers: F5 His call, F2 RST and F2 Exchange. When
 it closes the QSO it uses F3 TU. The window shows the speed of each part of the message.
-DXpedition messages are separate from the others. Above 5 QSOs per minute EE is still used.
+DXpedition messages are separate from the others. Fast end applies to both sets.
 
 TRAINING AND RACE
 Training: you choose mode and conditions.
