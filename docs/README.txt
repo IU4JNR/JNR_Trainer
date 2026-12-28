@@ -242,4 +242,4 @@ The lists used are in %APPDATA%\JNR Trainer\dati.
 
 LICENSES
 MASTER.DTA: Super Check Partial. CTY.DAT: Jim Reisert AD1C.
-MP3 encoding uses LAME 3.99.5 (LGPL). App and LAME sources: https://github.com/IU4JNR/JNR_Trainer
+MP3 encoding uses LAME 3.99.5 (LGPL). LAME sources: https://github.com/IU4JNR/JNR_Trainer (lame folder). The JNR Trainer source code is not public.

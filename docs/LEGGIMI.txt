@@ -241,4 +241,4 @@ Gli elenchi usati sono in %APPDATA%\JNR Trainer\dati.
 
 LICENZE
 MASTER.DTA: Super Check Partial. CTY.DAT: Jim Reisert AD1C.
-L'MP3 usa LAME 3.99.5 (LGPL). Sorgenti di app e LAME: https://github.com/IU4JNR/JNR_Trainer
+L'MP3 usa LAME 3.99.5 (LGPL). I sorgenti di LAME sono su https://github.com/IU4JNR/JNR_Trainer (cartella lame). Il codice di JNR Trainer non è pubblico.
