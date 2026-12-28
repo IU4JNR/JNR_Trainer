@@ -1,6 +1,6 @@
-version=2.7.0
-file=JNR_Trainer_Setup_2.7.0.exe
-sha256=1a1612e9587baa862306e6b5cedd5c9f5fe49f17b15563c9a321a3f2606ac576
+version=2.7.1
+file=JNR_Trainer_Setup_2.7.1.exe
+sha256=e7a5c68632e55dfab68d1985d3354bb65a742ed5394638bf51d1b9e02b5e8293
 site=https://iu4jnr.pythonanywhere.com
-it=In allenamento scegli la velocità dei corrispondenti: come la tua, più lenti o più veloci. Fine veloce (EE) regolabile e tasto Ins per il rapporto.
-en=In training you choose how fast the other stations send: like you, slower or faster. Adjustable fast end (EE) and Ins key for the report.
+it=Tolta la scelta della velocità dei corrispondenti: torna quella di sempre, calcolata sulla tua. Fine veloce (EE) regolabile e tasto Ins per il rapporto.
+en=Removed the speed choice for the other stations: they use the usual speeds again, based on yours. Adjustable fast end (EE) and Ins key for the report.

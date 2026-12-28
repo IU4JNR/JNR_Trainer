@@ -1,2 +1,2 @@
-it=In allenamento scegli la velocità dei corrispondenti: come la tua, più lenti o più veloci. Fine veloce (EE) regolabile e tasto Ins per il rapporto.
-en=In training you choose how fast the other stations send: like you, slower or faster. Adjustable fast end (EE) and Ins key for the report.
+it=Tolta la scelta della velocità dei corrispondenti: torna quella di sempre, calcolata sulla tua. Fine veloce (EE) regolabile e tasto Ins per il rapporto.
+en=Removed the speed choice for the other stations: they use the usual speeds again, based on yours. Adjustable fast end (EE) and Ins key for the report.
