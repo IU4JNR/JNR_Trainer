@@ -1,4 +1,4 @@
-JNR TRAINER 2.6.0
+JNR TRAINER 2.6.1
 =================
 
 MAKING A QSO
@@ -91,6 +91,23 @@ The exchange is just the report and everyone answers differently (R 5NN TU, 5NN 
 sends TU and logs; if you go back and fix the call, Enter sends the corrected
 call and 5NN. To repeat the report without closing the QSO use F2. 
 30, 17 and 12 m are available only here.
+
+SPEED OF THE OTHER STATIONS
+Each station gets a random speed, based on yours:
+  Pile-up, contest, race and DXpedition   -20% to +24%
+  Single call                             -14% to +6%
+  Radio 2 in SO2R, stations calling CQ    -10% to +20%
+
+Your speed        Pile-up, contest, race, DXped.  Single call       Radio 2 (SO2R)
+20 WPM            16-25                           17-21             18-24
+25 WPM            20-31                           22-27             23-30
+30 WPM            24-37                           26-32             27-36
+35 WPM            28-43                           30-37             32-42
+40 WPM            32-50                           34-42             36-48
+
+Nobody goes below 10 or above 60 WPM. If you change speed during the session, only stations that arrive
+later use it: those already there keep their own. The same applies to "Auto speed".
+QRM stations do not depend on your speed.
 
 MONITOR AND PANEL
 The main volume is below the F1-F8 keys.

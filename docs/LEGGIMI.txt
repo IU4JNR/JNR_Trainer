@@ -1,4 +1,4 @@
-JNR TRAINER 2.6.0
+JNR TRAINER 2.6.1
 =================
 
 COME SI FA UN QSO
@@ -91,6 +91,23 @@ Lo scambio è solo il rapporto e ognuno risponde a modo suo (R 5NN TU, 5NN TU, R
 e mette a log; se torni sul call e lo correggi, Invio manda call corretto e 5NN. Per ripetere il
 rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
+
+VELOCITÀ DEI CORRISPONDENTI
+Ogni stazione ha una velocità casuale, calcolata sulla tua:
+  Pile-up, contest, gara e DXpedition   da -20% a +24%
+  Single call                           da -14% a +6%
+  Radio 2 in SO2R, chi chiama CQ        da -10% a +20%
+
+La tua velocità   Pile-up, contest, gara, DXped.  Single call       Radio 2 (SO2R)
+20 WPM            16-25                           17-21             18-24
+25 WPM            20-31                           22-27             23-30
+30 WPM            24-37                           26-32             27-36
+35 WPM            28-43                           30-37             32-42
+40 WPM            32-50                           34-42             36-48
+
+Nessuno scende sotto 10 o sale sopra 60 WPM. Se cambi velocità durante la sessione, la usano solo le
+stazioni che arrivano dopo: quelle già presenti tengono la loro. Lo stesso vale con "Vel. adattiva".
+Le stazioni del QRM non dipendono dalla tua velocità.
 
 MONITOR E PANNELLO
 Il volume generale è sotto i tasti F1-F8.

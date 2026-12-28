@@ -1,2 +1,2 @@
-it=Fine veloce (EE) da quanti QSO al minuto vuoi tu. Il tasto Ins manda il rapporto, come F2.
-en=Fast end (EE) from as many QSOs per minute as you like. The Ins key sends the report, like F2.
+it=Guida: velocità dei corrispondenti in base alla tua. Fine veloce (EE) da quanti QSO al minuto vuoi tu. Il tasto Ins manda il rapporto, come F2.
+en=Guide: speeds of the other stations based on yours. Fast end (EE) from as many QSOs per minute as you like. The Ins key sends the report, like F2.
