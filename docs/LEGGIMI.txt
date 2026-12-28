@@ -1,4 +1,4 @@
-JNR TRAINER 2.6.1
+JNR TRAINER 2.7.0
 =================
 
 COME SI FA UN QSO
@@ -93,7 +93,10 @@ rapporto senza chiudere il QSO usa F2. Le bande
 30, 17 e 12 m sono disponibili solo qui.
 
 VELOCITÀ DEI CORRISPONDENTI
-Ogni stazione ha una velocità casuale, calcolata sulla tua:
+"Loro velocità", nel pannello, sceglie quanto si allontanano dalla tua: Normale, Come la mia,
+Da -10 a +10%, Da -30 a +30%, Da -30 a 0% (più lenti) o Da 0 a +30% (più veloci). Vale in allenamento,
+anche per la radio 2; in gara e con il codice sessione resta Normale, uguale per tutti.
+Con Normale ogni stazione ha una velocità casuale, calcolata sulla tua:
   Pile-up, contest, gara e DXpedition   da -20% a +24%
   Single call                           da -14% a +6%
   Radio 2 in SO2R, chi chiama CQ        da -10% a +20%
@@ -136,7 +139,7 @@ SO2R, DUE RADIO
 Solo in allenamento, modalità Contest: spunta "SO2R, due radio" (dalle altre modalità
 passa da sola a Contest). La radio 1 fa run, la radio 2 fa
 S&P su un'altra banda. Servono le cuffie: radio 1 a sinistra, radio 2 a destra. Anche l'MP3
-è stereo, sempre con le due radio separate. "Regolazione volumi..." apre volume e bilanciamento di
+è stereo, sempre con le due radio separate. "Volumi...", accanto alla casella SO2R, apre volume e bilanciamento di
 ciascun VFO, uno per quando è attivo e uno per quando è inattivo; cambiano da soli con Tab. Una
 casella disattiva del tutto il volume del VFO inattivo.
 Tab                     passa da una radio all'altra. La radio in uso è quella verde

@@ -1,9 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.6.1 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.6.1.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.7.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.7.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- In allenamento scegli la velocità dei corrispondenti: casella "Loro velocità" nel pannello, dalla stessa tua fino a 30% più lenti o più veloci. In gara non cambia nulla.
+- La regolazione dei volumi SO2R è ora il tasto "Volumi...", accanto alla casella SO2R.
 - La guida (Aiuto, Guida) riporta le velocità dei corrispondenti in base alla tua, con una tabella.
 - Fine veloce a scelta: decidi tu da quanti QSO al minuto Invio chiude con EE, oppure la spegni. È nel pannello, "Fine veloce da", e si cambia anche durante la sessione.
 - Il tasto Ins manda il rapporto, come F2.
@@ -43,10 +45,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.6.1 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.6.1.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.7.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.7.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- In training you choose how fast the other stations send: "Their speed" in the panel, from the same as yours to 30% slower or faster. Nothing changes in a race.
+- The SO2R volume settings are now the "Volumes..." button, next to the SO2R box.
 - The guide (Help, Guide) lists the speeds of the other stations based on yours, with a table.
 - Fast end of your choice: you decide from how many QSOs per minute Enter closes with EE, or turn it off. It is in the panel, "Fast end from", and you can change it during the session too.
 - The Ins key sends the report, like F2.
@@ -84,4 +88,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `0b4d4e9eb404e921c8b783300af332c318b022fb6d5f1ca8dfe151938b844a1d`
+SHA-256: `1a1612e9587baa862306e6b5cedd5c9f5fe49f17b15563c9a321a3f2606ac576`

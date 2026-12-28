@@ -1,4 +1,4 @@
-JNR TRAINER 2.6.1
+JNR TRAINER 2.7.0
 =================
 
 MAKING A QSO
@@ -93,7 +93,10 @@ call and 5NN. To repeat the report without closing the QSO use F2.
 30, 17 and 12 m are available only here.
 
 SPEED OF THE OTHER STATIONS
-Each station gets a random speed, based on yours:
+"Their speed", in the panel, sets how far they stray from yours: Normal, Same as mine, -10 to +10%,
+-30 to +30%, -30 to 0% (slower) or 0 to +30% (faster). It applies to training, radio 2 included;
+in a race and with a session code it stays Normal, the same for everyone.
+With Normal each station gets a random speed, based on yours:
   Pile-up, contest, race and DXpedition   -20% to +24%
   Single call                             -14% to +6%
   Radio 2 in SO2R, stations calling CQ    -10% to +20%
@@ -136,7 +139,7 @@ SO2R, TWO RADIOS
 Training only, Contest mode: tick "SO2R, two radios" (from other modes it switches
 to Contest by itself). Radio 1 runs, radio 2 does S&P on another
 band. Use headphones: radio 1 on the left, radio 2 on the right. The MP3 is stereo too, always
-with the two radios apart. "Volume settings..." opens volume and balance of each VFO, one for when
+with the two radios apart. "Volumes...", next to the SO2R box, opens volume and balance of each VFO, one for when
 it is active and one for when it is inactive; they switch by themselves with Tab. A tick box mutes
 the inactive VFO completely.
 Tab                     switches radio. The one in use is green
