@@ -1,4 +1,4 @@
-JNR TRAINER 3.1.0
+JNR TRAINER 3.2.0
 =================
 
 COME SI FA UN QSO
@@ -14,6 +14,8 @@ ripete il proprio nominativo. Dopo Invio il cursore passa al
 secondo campo; freccia sinistra o Spazio torna sul call. Se lo completi o lo correggi, Invio o F2:
   scambio già scritto       mette a log, manda il call corretto, TU e chiama: SM6GOB TU IU4JNR TEST
   scambio ancora vuoto      manda call corretto e rapporto, poi aspetta lo scambio: SM6GOB 5NN 001
+Se il corrispondente ti ha già passato il suo scambio non si ripete 5NN: con il campo vuoto Invio manda solo
+il call corretto e aspetta che tu scriva lo scambio; in DXpedition manda call corretto, TU e chiama.
 Se non hai cambiato il call, Invio manda TU (scambio scritto) o ripete call e rapporto (vuoto).
 In DXpedition, se correggi il call dopo averlo trasmesso, Invio (o F2) manda call corretto e 5NN e
 aspetta la conferma del corrispondente. Un altro Invio, o F3, mette a log, manda TU e richiama.
@@ -29,6 +31,8 @@ F1 cancella il nominativo rimasto nel campo, con il suo scambio, e richiama.
 F2 ripete solo rapporto e scambio (5NN 001), senza il nominativo se l'hai già trasmesso e non
 l'hai cambiato.
 Il tasto Ins fa come F2, su entrambe le radio.
+F7 ? fa richiamare le stazioni in attesa. Se stai lavorando una stazione con il nominativo giusto risponde
+solo lei, con il suo scambio. In gara richiama solo chi ti stava già chiamando.
 Fast end: quando il ritmo è alto Invio chiude con un testo breve al posto di F3. Si regola nella
 finestra dei messaggi F1-F8, vedi sotto.
 F8 dal campo nominativo chiede il call (CALL?); dal secondo campo chiede lo scambio
@@ -117,8 +121,9 @@ La tua velocità   Pile-up, contest, gara, DXped.  Single call       Radio 2 (SO
 35 WPM            28-43                           30-37             32-42
 40 WPM            32-50                           34-42             36-48
 
+Ogni modalità, e la gara, riparte dalla velocità con cui l'hai chiusa l'ultima volta.
 Nessuno scende sotto 10 o sale sopra 60 WPM. Se cambi velocità durante la sessione, la usano solo le
-stazioni che arrivano dopo: quelle già presenti tengono la loro. Lo stesso vale con "Vel. adattiva".
+stazioni che arrivano dopo: quelle già presenti tengono la loro.
 Le stazioni del QRM non dipendono dalla tua velocità.
 
 MANOPOLE E PULSANTI: FLEXCONTROL, E-CODER E ALTRI PANNELLI

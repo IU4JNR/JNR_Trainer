@@ -1,9 +1,13 @@
 **Italiano**
 
-JNR Trainer 3.1.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_3.1.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 3.2.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_3.2.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Nominativo da correggere dopo che il corrispondente ha già passato il suo scambio: Invio manda solo il nominativo giusto e chiude, senza ripetere 5NN. In DXpedition, se ha rimandato solo il nominativo, resta com'era: nominativo e 5NN.
+- F7 ? fa richiamare le stazioni in attesa. Durante un QSO risponde solo il corrispondente. In gara non cambia nulla.
+- La velocità riparte da quella con cui hai chiuso l'ultima volta nella stessa modalità, gara compresa.
+- Tolta la velocità adattiva.
 - Secondo testo in F3: con TU "7" TU {MYCALL} chiudi con TU e dai il nominativo una volta ogni 7 QSO. Il numero va da 2 a 99, nella finestra "Messaggi F1-F8".
 - Passo della manopola a scelta: 10, 50 o 100 Hz per il RIT, per FlexControl ed E-Coder. All'inizio è 10 Hz in tutte le modalità, anche in DXpedition.
 - E-Coder già riconosciuto: collega il pannello (codice USB 1FC9:0003) e la manopola VFO è pronta.
@@ -49,10 +53,14 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 3.1.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_3.1.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 3.2.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_3.2.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- Correcting a callsign after the other station has already sent its exchange: Enter sends only the right callsign and closes, without repeating 5NN. In DXpedition mode, if it only sent its callsign back, nothing changes: callsign and 5NN.
+- F7 ? makes the waiting stations call again. During a QSO only the station you are working answers. Nothing changes in a race.
+- The speed starts from the one you last finished with in the same mode, race included.
+- Auto speed has been removed.
 - Second text in F3: with TU "7" TU {MYCALL} you close with TU and give your callsign once every 7 QSOs. The number goes from 2 to 99, in the "F1-F8 messages" window.
 - Knob step of your choice: 10, 50 or 100 Hz for the RIT, for FlexControl and E-Coder. At first it is 10 Hz in every mode, DXpedition included.
 - E-Coder already recognised: plug in the panel (USB code 1FC9:0003) and the VFO knob is ready.
@@ -96,4 +104,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `0b5bcefaeebe06a0d59aa4937fd0893363ade0db784240376a7a0aa5d7793a3f`
+SHA-256: `0c53b9c78a17a1fd5cb58fec2e1b1235761d33a17de527c3998debadf147c3ab`

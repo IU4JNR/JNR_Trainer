@@ -1,4 +1,4 @@
-JNR TRAINER 3.1.0
+JNR TRAINER 3.2.0
 =================
 
 MAKING A QSO
@@ -14,6 +14,8 @@ own call. After Enter the cursor moves to the
 second field; Left arrow or Space returns to the call. If you complete or fix it, Enter or F2:
   exchange already typed    logs, sends the fixed call, TU and calls: SM6GOB TU IU4JNR TEST
   exchange still empty      sends fixed call and report, then waits for the exchange: SM6GOB 5NN 001
+If the station has already sent you its exchange 5NN is not repeated: with the field empty Enter sends only
+the fixed call and waits for you to type the exchange; in DXpedition mode it sends the fixed call, TU and calls.
 If you did not change the call, Enter sends TU (exchange typed) or repeats call and report (empty).
 In DXpedition mode, if you fix the call after sending it, Enter (or F2) sends the fixed call and 5NN and
 waits for the station to confirm. Another Enter, or F3, logs the QSO, sends TU and calls again.
@@ -29,6 +31,8 @@ F1 clears any callsign left in the field, with its exchange, and calls again.
 F2 repeats only report and exchange (5NN 001), without the call if you already sent it and did
 not change it.
 The Ins key does the same as F2, on both radios.
+F7 ? makes the waiting stations call again. If you are working a station with the right callsign only that
+one answers, with its exchange. In a race only those already calling you call again.
 Fast end: when the rate is high Enter closes with a short text instead of F3. Set it in the F1-F8
 messages window, see below.
 F8 from the callsign field asks for the call (CALL?); from the second field it asks for the
@@ -117,8 +121,9 @@ Your speed        Pile-up, contest, race, DXped.  Single call       Radio 2 (SO2
 35 WPM            28-43                           30-37             32-42
 40 WPM            32-50                           34-42             36-48
 
+Each mode, and the race, starts from the speed you last finished with.
 Nobody goes below 10 or above 60 WPM. If you change speed during the session, only stations that arrive
-later use it: those already there keep their own. The same applies to "Auto speed".
+later use it: those already there keep their own.
 QRM stations do not depend on your speed.
 
 KNOBS AND BUTTONS: FLEXCONTROL, E-CODER AND OTHER PANELS
