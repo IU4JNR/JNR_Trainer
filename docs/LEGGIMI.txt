@@ -1,4 +1,4 @@
-JNR TRAINER 3.0.0
+JNR TRAINER 3.1.0
 =================
 
 COME SI FA UN QSO
@@ -53,6 +53,13 @@ poi la velocità torna normale. Esempio: >>5NN<< oppure CQ >{MYCALL}< TEST.
 Invio unisce tre campi, ognuno con i suoi modificatori: F5 Suo call, F2 RST e F2 Scambio. Quando
 chiude il QSO usa F3 TU. La finestra mostra a che velocità parte ogni parte del messaggio.
 I messaggi per la DXpedition sono separati dagli altri.
+
+Secondo testo in F3: un numero da 2 a 99 tra virgolette separa due messaggi di chiusura.
+Esempio per la DXpedition: TU >>>UP "7" TU {MYCALL} >>>UP
+chiude sei QSO con TU UP e il settimo con TU IU4JNR UP, poi ricomincia: così dai il nominativo una volta
+ogni 7 QSO. Contano i QSO messi a log dall'inizio della sessione, senza quelli della radio 2. Vale con Invio
+e con il tasto F3, in tutte le modalità e in gara. I due testi devono contenere TU, TNX o EE, e in ognuno
+la velocità riparte da quella normale. Quando tocca al secondo testo, parte anche con il fast end attivo.
 
 Fast end, in fondo alla stessa finestra, vale per tutte le modalità. Spunta la casella, scrivi il testo
 che vuoi (TU, EE, 73...; anche {MYCALL}, > e <) e scegli da quanti QSO nell'ultimo minuto parte:

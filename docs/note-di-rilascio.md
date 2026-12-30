@@ -1,9 +1,10 @@
 **Italiano**
 
-JNR Trainer 3.0.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_3.0.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 3.1.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_3.1.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- Secondo testo in F3: con TU "7" TU {MYCALL} chiudi con TU e dai il nominativo una volta ogni 7 QSO. Il numero va da 2 a 99, nella finestra "Messaggi F1-F8".
 - Passo della manopola a scelta: 10, 50 o 100 Hz per il RIT, per FlexControl ed E-Coder. All'inizio è 10 Hz in tutte le modalità, anche in DXpedition.
 - E-Coder già riconosciuto: collega il pannello (codice USB 1FC9:0003) e la manopola VFO è pronta.
 - Tema chiaro color sabbia, meno stancante per gli occhi.
@@ -48,10 +49,11 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 3.0.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_3.0.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 3.1.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_3.1.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- Second text in F3: with TU "7" TU {MYCALL} you close with TU and give your callsign once every 7 QSOs. The number goes from 2 to 99, in the "F1-F8 messages" window.
 - Knob step of your choice: 10, 50 or 100 Hz for the RIT, for FlexControl and E-Coder. At first it is 10 Hz in every mode, DXpedition included.
 - E-Coder already recognised: plug in the panel (USB code 1FC9:0003) and the VFO knob is ready.
 - Sand-coloured light theme, easier on the eyes.
@@ -94,4 +96,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `dc2950b2b1fe1a574263b4efaf15cdef58dd146108f61deda8f170da79a41079`
+SHA-256: `0b5bcefaeebe06a0d59aa4937fd0893363ade0db784240376a7a0aa5d7793a3f`

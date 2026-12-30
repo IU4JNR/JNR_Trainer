@@ -1,2 +1,2 @@
-it=FlexControl ed E-Coder: riconosciuti da soli, con passo da 10, 50 o 100 Hz. Tema chiaro color sabbia, meno stancante.
-en=FlexControl and E-Coder: recognised by themselves, with 10, 50 or 100 Hz steps. Sand-coloured light theme, easier on the eyes.
+it=Secondo testo in F3: con TU "7" TU {MYCALL} dai il nominativo una volta ogni 7 QSO. FlexControl ed E-Coder con passo a scelta.
+en=Second text in F3: with TU "7" TU {MYCALL} you give your callsign once every 7 QSOs. FlexControl and E-Coder with a step of your choice.

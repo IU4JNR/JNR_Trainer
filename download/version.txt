@@ -1,6 +1,6 @@
-version=3.0.0
-file=JNR_Trainer_Setup_3.0.0.exe
-sha256=dc2950b2b1fe1a574263b4efaf15cdef58dd146108f61deda8f170da79a41079
+version=3.1.0
+file=JNR_Trainer_Setup_3.1.0.exe
+sha256=0b5bcefaeebe06a0d59aa4937fd0893363ade0db784240376a7a0aa5d7793a3f
 site=https://iu4jnr.pythonanywhere.com
-it=FlexControl ed E-Coder: riconosciuti da soli, con passo da 10, 50 o 100 Hz. Tema chiaro color sabbia, meno stancante.
-en=FlexControl and E-Coder: recognised by themselves, with 10, 50 or 100 Hz steps. Sand-coloured light theme, easier on the eyes.
+it=Secondo testo in F3: con TU "7" TU {MYCALL} dai il nominativo una volta ogni 7 QSO. FlexControl ed E-Coder con passo a scelta.
+en=Second text in F3: with TU "7" TU {MYCALL} you give your callsign once every 7 QSOs. FlexControl and E-Coder with a step of your choice.

@@ -1,4 +1,4 @@
-JNR TRAINER 3.0.0
+JNR TRAINER 3.1.0
 =================
 
 MAKING A QSO
@@ -53,6 +53,13 @@ the field, then the speed goes back to normal. Example: >>5NN<< or CQ >{MYCALL}<
 Enter joins three fields, each with its own modifiers: F5 His call, F2 RST and F2 Exchange. When
 it closes the QSO it uses F3 TU. The window shows the speed of each part of the message.
 DXpedition messages are separate from the others.
+
+Second text in F3: a number from 2 to 99 in quotes separates two closing messages.
+Example for DXpedition mode: TU >>>UP "7" TU {MYCALL} >>>UP
+closes six QSOs with TU UP and the seventh with TU IU4JNR UP, then starts again: this way you give your
+callsign once every 7 QSOs. It counts the QSOs logged since the start of the session, not those on radio 2.
+It works with Enter and with the F3 key, in every mode and in races. Both texts must contain TU, TNX or EE,
+and each one starts again from the normal speed. When the second text is due, it is sent even with fast end.
 
 Fast end, at the bottom of the same window, applies to all modes. Tick the box, write any text you like
 (TU, EE, 73...; {MYCALL}, > and < too) and choose from how many QSOs in the last minute it is used:
