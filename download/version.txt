@@ -1,6 +1,6 @@
-version=2.9.0
-file=JNR_Trainer_Setup_2.9.0.exe
-sha256=f636dac95558021a432fe50cce7a08150ade4b8880528ead39df027be0439956
+version=3.0.0
+file=JNR_Trainer_Setup_3.0.0.exe
+sha256=dc2950b2b1fe1a574263b4efaf15cdef58dd146108f61deda8f170da79a41079
 site=https://iu4jnr.pythonanywhere.com
-it=FlexControl, E-Coder e altri pannelli USB: manopole e pulsanti per RIT, spot, messaggi e altro. È nel nuovo menu Impostazioni.
-en=FlexControl, E-Coder and other USB panels: knobs and buttons for RIT, spots, messages and more. It is in the new Settings menu.
+it=FlexControl ed E-Coder: riconosciuti da soli, con passo da 10, 50 o 100 Hz. Tema chiaro color sabbia, meno stancante.
+en=FlexControl and E-Coder: recognised by themselves, with 10, 50 or 100 Hz steps. Sand-coloured light theme, easier on the eyes.

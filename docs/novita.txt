@@ -1,2 +1,2 @@
-it=FlexControl, E-Coder e altri pannelli USB: manopole e pulsanti per RIT, spot, messaggi e altro. È nel nuovo menu Impostazioni.
-en=FlexControl, E-Coder and other USB panels: knobs and buttons for RIT, spots, messages and more. It is in the new Settings menu.
+it=FlexControl ed E-Coder: riconosciuti da soli, con passo da 10, 50 o 100 Hz. Tema chiaro color sabbia, meno stancante.
+en=FlexControl and E-Coder: recognised by themselves, with 10, 50 or 100 Hz steps. Sand-coloured light theme, easier on the eyes.

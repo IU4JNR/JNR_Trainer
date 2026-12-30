@@ -1,4 +1,4 @@
-JNR TRAINER 2.9.0
+JNR TRAINER 3.0.0
 =================
 
 MAKING A QSO
@@ -128,11 +128,11 @@ FlexControl
    AUX1          F1 CQ             F4 my call        autorun on or off
    AUX2          F2 report         F8 ask            F7 ?
    AUX3          Enter             F3 TU             Esc
-   Turning the knob moves the RIT (10 Hz per click, 100 Hz in DXpedition mode); on radio 2 it goes from
-   one spot to the next.
+   Turning the knob moves the RIT; on radio 2 it goes from one spot to the next.
 
 E-Coder and other USB panels of the HID type
-The maker of the E-Coder does not publish the codes the panel sends: JNR Trainer learns them from you.
+The E-Coder with USB code 1FC9:0003 is already recognised: plug it in and the VFO knob moves the RIT. Its
+other controls, and other panels, are added as follows, because the maker does not publish the codes:
 1. Close ExpertSDR, plug in the panel and open Settings > Learn a panel.
 2. Choose the panel from the list. If it is not there, press Refresh. Do not touch it for three seconds.
 3. Choose "a knob" or "a button" and press Start.
@@ -154,7 +154,8 @@ Functions
 Knobs     RIT and spots, filter, speed, volume, monitor
 Buttons   F1-F8, Enter, Esc, other radio, clear the fields, autorun, RIT to zero, change band,
           narrower or wider filter, speed -1 or +1
-In the window, use a control to find it in the list. "Clicks per step" slows down a knob that is too
+In the window, use a control to find it in the list. "RIT step for each click" sets 10, 50 or
+100 Hz for each knob, in every mode. "Clicks per step" slows down a knob that is too
 fast; "Reverse" swaps the two directions.
 
 MONITOR AND PANEL
@@ -219,7 +220,7 @@ These are typical averages, not a forecast. Without a locator the app uses your 
 In a race and with a session code propagation is off: same conditions for everyone.
 
 APPEARANCE
-View menu: Light theme or Night theme, also during a session. Your choice is remembered.
+View menu: Light theme (sand coloured) or Night theme, also during a session. Your choice is remembered.
 At the top you see time, QSOs, rate, correct QSOs and points; below, one card per radio: the one in use
 is outlined. During a session "Stop and save" is at the top right. Outside a session Alt opens the menus.
 
