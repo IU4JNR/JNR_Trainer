@@ -1,5 +1,9 @@
-JNR TRAINER 3.2.0
+JNR TRAINER 3.3.0
 =================
+
+On a first installation a guided tour of the app starts: Next and Back, or the arrow keys; Esc or "Skip tour"
+closes it. Open it again at any time from Help > Take the tour, with no session running.
+The "Buy me a coffee" cup at the top right opens IU4JNR's PayPal page: it is optional, the app is free and complete.
 
 MAKING A QSO
 1. Enter           call CQ

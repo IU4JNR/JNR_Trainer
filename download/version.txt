@@ -1,6 +1,6 @@
-version=3.2.0
-file=JNR_Trainer_Setup_3.2.0.exe
-sha256=0c53b9c78a17a1fd5cb58fec2e1b1235761d33a17de527c3998debadf147c3ab
+version=3.3.0
+file=JNR_Trainer_Setup_3.3.0.exe
+sha256=61a9653317fbda60ac6a3a73a760661e49acd8f6b8356300e4ea366b4bf2d4c0
 site=https://iu4jnr.pythonanywhere.com
-it=F7 ? fa richiamare le stazioni, correzione del nominativo senza ripetere 5NN, velocità ricordata per ogni modalità.
-en=F7 ? makes stations call again, callsign correction without repeating 5NN, speed remembered for each mode.
+it=Tour guidato alla prima installazione, icona Buy me a coffee, novità della sola versione nuova.
+en=Guided tour on a first installation, Buy me a coffee icon, release notes for the new version only.

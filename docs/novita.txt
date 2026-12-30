@@ -1,2 +1,2 @@
-it=F7 ? fa richiamare le stazioni, correzione del nominativo senza ripetere 5NN, velocità ricordata per ogni modalità.
-en=F7 ? makes stations call again, callsign correction without repeating 5NN, speed remembered for each mode.
+it=Tour guidato alla prima installazione, icona Buy me a coffee, novità della sola versione nuova.
+en=Guided tour on a first installation, Buy me a coffee icon, release notes for the new version only.
