@@ -1,6 +1,6 @@
-version=2.8.0
-file=JNR_Trainer_Setup_2.8.0.exe
-sha256=953e4788de1a41119e08a8dd14a9c38524aa6856c319648dbb686d11db26a10e
+version=2.9.0
+file=JNR_Trainer_Setup_2.9.0.exe
+sha256=f636dac95558021a432fe50cce7a08150ade4b8880528ead39df027be0439956
 site=https://iu4jnr.pythonanywhere.com
-it=Fast end con il tuo testo (TU, EE, 73...) e da quanti QSO al minuto vuoi, anche sempre: è nella finestra Messaggi F1-F8.
-en=Fast end with your own text (TU, EE, 73...), from as many QSOs per minute as you like or always: it is in the F1-F8 messages window.
+it=FlexControl, E-Coder e altri pannelli USB: manopole e pulsanti per RIT, spot, messaggi e altro. È nel nuovo menu Impostazioni.
+en=FlexControl, E-Coder and other USB panels: knobs and buttons for RIT, spots, messages and more. It is in the new Settings menu.

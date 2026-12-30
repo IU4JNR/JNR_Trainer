@@ -1,4 +1,4 @@
-JNR TRAINER 2.8.0
+JNR TRAINER 2.9.0
 =================
 
 MAKING A QSO
@@ -113,6 +113,49 @@ Your speed        Pile-up, contest, race, DXped.  Single call       Radio 2 (SO2
 Nobody goes below 10 or above 60 WPM. If you change speed during the session, only stations that arrive
 later use it: those already there keep their own. The same applies to "Auto speed".
 QRM stations do not depend on your speed.
+
+KNOBS AND BUTTONS: FLEXCONTROL, E-CODER AND OTHER PANELS
+Settings menu > Knobs and buttons, while no session is running. FlexControl and an HID panel can be used
+together, in every mode and in races too: they do the same things as the keyboard.
+
+FlexControl
+1. Close SmartSDR: only one program at a time can use the knob.
+2. Plug in the FlexControl and tick "FlexControl". With "Automatic" the app finds the port by itself; if
+   it does not, choose it from the list. "connected" must appear next to it.
+3. At first the functions are these, and you can change them all:
+                 short press       double            long
+   Knob          RIT to zero       other radio       clear the fields
+   AUX1          F1 CQ             F4 my call        autorun on or off
+   AUX2          F2 report         F8 ask            F7 ?
+   AUX3          Enter             F3 TU             Esc
+   Turning the knob moves the RIT (10 Hz per click, 100 Hz in DXpedition mode); on radio 2 it goes from
+   one spot to the next.
+
+E-Coder and other USB panels of the HID type
+The maker of the E-Coder does not publish the codes the panel sends: JNR Trainer learns them from you.
+1. Close ExpertSDR, plug in the panel and open Settings > Learn a panel.
+2. Choose the panel from the list. If it is not there, press Refresh. Do not touch it for three seconds.
+3. Choose "a knob" or "a button" and press Start.
+   Knob     one slow turn clockwise, Next, one slow turn anticlockwise, Done
+   Button   press and release the same button three times, Done
+4. Try it: the number on the screen must follow what you do. Then write a name, choose the function and
+   press "Add control".
+5. Repeat for the other controls, press Finish and then Save.
+If you teach a control again, the new one replaces the old one.
+If the panel sends no signals or is not recognised, press "Save the signals..." and attach the file to
+an issue at https://github.com/IU4JNR/JNR_Trainer/issues with the panel model.
+Some panels may only send with the maker's own program: in that case they cannot be used.
+
+Sharing a panel
+"Export..." saves the controls you taught and their functions in a .jnrp file. Anyone with the same model
+presses "Import..." and can use it at once, with nothing to teach. The app keeps one HID panel at a time.
+
+Functions
+Knobs     RIT and spots, filter, speed, volume, monitor
+Buttons   F1-F8, Enter, Esc, other radio, clear the fields, autorun, RIT to zero, change band,
+          narrower or wider filter, speed -1 or +1
+In the window, use a control to find it in the list. "Clicks per step" slows down a knob that is too
+fast; "Reverse" swaps the two directions.
 
 MONITOR AND PANEL
 The main volume is below the F1-F8 keys.

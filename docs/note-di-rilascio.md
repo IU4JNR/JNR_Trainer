@@ -1,9 +1,11 @@
 **Italiano**
 
-JNR Trainer 2.8.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.8.0.exe` e aprilo: puoi scegliere italiano o inglese.
+JNR Trainer 2.9.0 per Windows 10 e 11 a 64 bit. Scarica `JNR_Trainer_Setup_2.9.0.exe` e aprilo: puoi scegliere italiano o inglese.
 
 Novità rispetto alla 2.1.1:
 
+- FlexControl: manopola e pulsanti USB per RIT, spot, messaggi, Invio e altro. Menu Impostazioni, "Manopole e pulsanti".
+- E-Coder e altri pannelli USB di tipo HID: l'app impara manopole e pulsanti, e il profilo si può esportare e dare ad altri. Menu Impostazioni, "Impara un pannello".
 - Fast end con il tuo testo: nella finestra "Messaggi F1-F8" scrivi con che cosa Invio chiude il QSO quando il ritmo è alto (TU, EE, 73...) e da quanti QSO al minuto. Con 0 è sempre attivo. In gara il testo deve contenere TU, TNX o EE.
 - La guida (Aiuto, Guida) riporta le velocità dei corrispondenti in base alla tua, con una tabella.
 - Il tasto Ins manda il rapporto, come F2.
@@ -42,10 +44,12 @@ Il programma non è firmato: Windows può mostrare un avviso. Collaudato in Wine
 
 **English**
 
-JNR Trainer 2.8.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.8.0.exe` and run it: you can choose Italian or English.
+JNR Trainer 2.9.0 for 64-bit Windows 10 and 11. Download `JNR_Trainer_Setup_2.9.0.exe` and run it: you can choose Italian or English.
 
 What's new since 2.1.1:
 
+- FlexControl: USB knob and buttons for RIT, spots, messages, Enter and more. Settings menu, "Knobs and buttons".
+- E-Coder and other USB panels of the HID type: the app learns knobs and buttons, and the profile can be exported and shared. Settings menu, "Learn a panel".
 - Fast end with your own text: in the "F1-F8 messages" window you write what Enter closes the QSO with when the rate is high (TU, EE, 73...) and from how many QSOs per minute. With 0 it is always on. In a race the text must contain TU, TNX or EE.
 - The guide (Help, Guide) lists the speeds of the other stations based on yours, with a table.
 - The Ins key sends the report, like F2.
@@ -82,4 +86,4 @@ Added in recent versions: SO2R with a coloured simulated cluster, autorun, separ
 
 The program is unsigned, so Windows may show a warning. Tested in Wine: please report any problem you find on Windows in Issues.
 
-SHA-256: `953e4788de1a41119e08a8dd14a9c38524aa6856c319648dbb686d11db26a10e`
+SHA-256: `f636dac95558021a432fe50cce7a08150ade4b8880528ead39df027be0439956`

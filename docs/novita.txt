@@ -1,2 +1,2 @@
-it=Fast end con il tuo testo (TU, EE, 73...) e da quanti QSO al minuto vuoi, anche sempre: è nella finestra Messaggi F1-F8.
-en=Fast end with your own text (TU, EE, 73...), from as many QSOs per minute as you like or always: it is in the F1-F8 messages window.
+it=FlexControl, E-Coder e altri pannelli USB: manopole e pulsanti per RIT, spot, messaggi e altro. È nel nuovo menu Impostazioni.
+en=FlexControl, E-Coder and other USB panels: knobs and buttons for RIT, spots, messages and more. It is in the new Settings menu.

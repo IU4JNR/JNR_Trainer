@@ -1,4 +1,4 @@
-JNR TRAINER 2.8.0
+JNR TRAINER 2.9.0
 =================
 
 COME SI FA UN QSO
@@ -113,6 +113,50 @@ La tua velocità   Pile-up, contest, gara, DXped.  Single call       Radio 2 (SO
 Nessuno scende sotto 10 o sale sopra 60 WPM. Se cambi velocità durante la sessione, la usano solo le
 stazioni che arrivano dopo: quelle già presenti tengono la loro. Lo stesso vale con "Vel. adattiva".
 Le stazioni del QRM non dipendono dalla tua velocità.
+
+MANOPOLE E PULSANTI: FLEXCONTROL, E-CODER E ALTRI PANNELLI
+Menu Impostazioni > Manopole e pulsanti, a sessione ferma. FlexControl e pannello HID si possono usare
+insieme, in ogni modalità e anche in gara: fanno le stesse cose della tastiera.
+
+FlexControl
+1. Chiudi SmartSDR: la manopola può essere usata da un solo programma alla volta.
+2. Collega il FlexControl e spunta "FlexControl". Con "Automatica" l'app trova la porta da sola;
+   se non la trova, sceglila dall'elenco. Accanto deve comparire "collegato".
+3. All'inizio le funzioni sono queste, e puoi cambiarle tutte:
+                 pressione breve   doppia            lunga
+   Manopola      RIT a zero        altra radio       svuota i campi
+   AUX1          F1 CQ             F4 mio call       autorun sì o no
+   AUX2          F2 rapporto       F8 richiesta      F7 ?
+   AUX3          Invio             F3 TU             Esc
+   Girando la manopola si sposta il RIT (10 Hz per scatto, 100 Hz in DXpedition); sulla radio 2 si
+   passa da uno spot all'altro.
+
+E-Coder e altri pannelli USB di tipo HID
+Il produttore dell'E-Coder non pubblica i codici che il pannello trasmette: JNR Trainer li impara da te.
+1. Chiudi ExpertSDR, collega il pannello e apri Impostazioni > Impara un pannello.
+2. Scegli il pannello dall'elenco. Se non c'è, premi Aggiorna. Non toccarlo per tre secondi.
+3. Scegli "una manopola" o "un pulsante" e premi Inizia.
+   Manopola   un giro lento in senso orario, Avanti, un giro lento in senso antiorario, Fatto
+   Pulsante   premi e rilascia tre volte lo stesso pulsante, Fatto
+4. Provalo: il numero sullo schermo deve seguire quello che fai. Poi scrivi un nome, scegli la funzione
+   e premi "Aggiungi comando".
+5. Ripeti per gli altri comandi, premi Fine e poi Salva.
+Se rifai un comando già imparato, il nuovo prende il posto del vecchio.
+Se il pannello non manda segnali o non viene riconosciuto, premi "Salva i segnali..." e allega il file
+a una segnalazione su https://github.com/IU4JNR/JNR_Trainer/issues con il modello del pannello.
+Alcuni pannelli potrebbero trasmettere solo con il programma del produttore: in quel caso non si possono
+usare.
+
+Condividere un pannello
+"Esporta..." salva in un file .jnrp i comandi imparati e le loro funzioni. Chi ha lo stesso modello
+preme "Importa..." e lo usa subito, senza insegnare nulla. L'app tiene un pannello HID per volta.
+
+Funzioni
+Manopole   RIT e spot, filtro, velocità, volume, monitor
+Pulsanti   F1-F8, Invio, Esc, altra radio, svuota i campi, autorun, RIT a zero, cambia banda,
+           filtro più stretto o più largo, velocità -1 o +1
+Nella finestra aziona un comando per trovarlo nell'elenco. "Scatti per passo" rallenta una manopola
+troppo rapida; "Inverti il verso" scambia i due sensi.
 
 MONITOR E PANNELLO
 Il volume generale è sotto i tasti F1-F8.
