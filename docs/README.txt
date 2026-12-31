@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.0
+JNR TRAINER 3.3.1
 =================
 
 On a first installation a guided tour of the app starts: Next and Back, or the arrow keys; Esc or "Skip tour"
@@ -276,6 +276,7 @@ _rapporto.html   report: errors, score and buttons to replay each QSO
 
 EXCHANGE
 CQ WW: report + CQ zone. CQ WPX: report + serial (yours advances by itself).
+Zones 1 to 9 are sent as a single digit, 5NN 5 and never 5NN 05; the others as two, 5NN 15.
 Locator: report + 6-character locator. Enter yours in "My locator".
 Received serials stay close to yours: if you send 3 you get low numbers, not 456.
 Station locators are plausible for the area, not the real ones.
@@ -302,7 +303,7 @@ Callsigns menu:
   Remove                    remove the callsigns you added
 In training about one station in five comes from your list.
 Races always use the lists built into the program, the same for everyone.
-Stations send leading zeros at random: 03 or 3, 058 or 58. The log treats them the same.
+In serial numbers stations send leading zeros at random: 058 or 58. The log treats them the same, and 05 counts as zone 5 too.
 
 REGISTRATION (free and optional)
 The program is complete without registration. If you want to let the author know you use it, sign up

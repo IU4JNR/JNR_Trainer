@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.0
+JNR TRAINER 3.3.1
 =================
 
 Alla prima installazione parte un tour guidato dell'app: Avanti e Indietro, oppure le frecce; Esc o "Salta il tour"
@@ -276,6 +276,7 @@ _rapporto.html   errori, punteggio e pulsanti per riascoltare ogni QSO
 
 SCAMBIO
 CQ WW: rapporto + zona CQ.   CQ WPX: rapporto + progressivo (il tuo avanza da solo).
+Le zone da 1 a 9 si passano con una sola cifra, 5NN 5 e mai 5NN 05; le altre con due, 5NN 15.
 Locatore: rapporto + locatore a 6 caratteri. Scrivi il tuo in "Mio locatore".
 I progressivi ricevuti restano vicini ai tuoi: se mandi 3 ricevi numeri bassi, non 456.
 I locatori dei corrispondenti sono verosimili per la zona, non quelli reali.
@@ -302,7 +303,7 @@ Menu Nominativi:
   Rimuovi                   toglie i nominativi aggiunti
 In allenamento circa un corrispondente su cinque viene dalla tua lista.
 In gara si usano sempre gli elenchi inclusi nel programma, uguali per tutti.
-Le stazioni mandano a caso lo zero iniziale: 03 o 3, 058 o 58. Per il log è lo stesso.
+Nei progressivi le stazioni mandano a caso lo zero iniziale: 058 o 58. Per il log è lo stesso, e anche 05 vale zona 5.
 
 REGISTRAZIONE (gratuita e facoltativa)
 Il programma è completo anche senza registrazione. Se vuoi far sapere che lo usi, iscriviti su

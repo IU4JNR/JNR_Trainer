@@ -1,6 +1,6 @@
-version=3.3.0
-file=JNR_Trainer_Setup_3.3.0.exe
-sha256=61a9653317fbda60ac6a3a73a760661e49acd8f6b8356300e4ea366b4bf2d4c0
+version=3.3.1
+file=JNR_Trainer_Setup_3.3.1.exe
+sha256=f200bf9abf38df260d4da8aa3621fc823750d4040c311091228818011f8539ee
 site=https://iu4jnr.pythonanywhere.com
-it=Tour guidato alla prima installazione, icona Buy me a coffee, novità della sola versione nuova.
-en=Guided tour on a first installation, Buy me a coffee icon, release notes for the new version only.
+it=Nello scambio CQ WW le zone da 1 a 9 si passano con una sola cifra: 5 e mai 05.
+en=In the CQ WW exchange zones 1 to 9 are sent as a single digit: 5, never 05.

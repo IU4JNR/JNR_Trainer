@@ -1,2 +1,2 @@
-it=Tour guidato alla prima installazione, icona Buy me a coffee, novità della sola versione nuova.
-en=Guided tour on a first installation, Buy me a coffee icon, release notes for the new version only.
+it=Nello scambio CQ WW le zone da 1 a 9 si passano con una sola cifra: 5 e mai 05.
+en=In the CQ WW exchange zones 1 to 9 are sent as a single digit: 5, never 05.
