@@ -1,2 +1,2 @@
-it=Nello scambio CQ WW le zone da 1 a 9 si passano con una sola cifra: 5 e mai 05.
-en=In the CQ WW exchange zones 1 to 9 are sent as a single digit: 5, never 05.
+it=Nuovo logo sull'icona dell'app e dell'installer.
+en=New logo on the app and installer icons.

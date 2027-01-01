@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.1
+JNR TRAINER 3.3.2
 =================
 
 On a first installation a guided tour of the app starts: Next and Back, or the arrow keys; Esc or "Skip tour"

@@ -1,6 +1,6 @@
-version=3.3.1
-file=JNR_Trainer_Setup_3.3.1.exe
-sha256=f200bf9abf38df260d4da8aa3621fc823750d4040c311091228818011f8539ee
+version=3.3.2
+file=JNR_Trainer_Setup_3.3.2.exe
+sha256=7a28ce9f75721900a10d5f38de4caef0123cdfc85b8070d63044ee38ce0296f9
 site=https://iu4jnr.pythonanywhere.com
-it=Nello scambio CQ WW le zone da 1 a 9 si passano con una sola cifra: 5 e mai 05.
-en=In the CQ WW exchange zones 1 to 9 are sent as a single digit: 5, never 05.
+it=Nuovo logo sull'icona dell'app e dell'installer.
+en=New logo on the app and installer icons.

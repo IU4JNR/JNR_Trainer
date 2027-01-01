@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.1
+JNR TRAINER 3.3.2
 =================
 
 Alla prima installazione parte un tour guidato dell'app: Avanti e Indietro, oppure le frecce; Esc o "Salta il tour"
