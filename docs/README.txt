@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.2
+JNR TRAINER 3.3.3
 =================
 
 On a first installation a guided tour of the app starts: Next and Back, or the arrow keys; Esc or "Skip tour"
@@ -20,6 +20,8 @@ second field; Left arrow or Space returns to the call. If you complete or fix it
   exchange still empty      sends fixed call and report, then waits for the exchange: SM6GOB 5NN 001
 If the station has already sent you its exchange 5NN is not repeated: with the field empty Enter sends only
 the fixed call and waits for you to type the exchange; in DXpedition mode it sends the fixed call, TU and calls.
+If the station repeated only its own call, the QSO is not complete for it: even with the exchange already
+typed, Enter sends call and report, and the next Enter logs.
 If you did not change the call, Enter sends TU (exchange typed) or repeats call and report (empty).
 In DXpedition mode, if you fix the call after sending it, Enter (or F2) sends the fixed call and 5NN and
 waits for the station to confirm. Another Enter, or F3, logs the QSO, sends TU and calls again.

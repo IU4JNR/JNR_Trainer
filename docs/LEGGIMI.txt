@@ -1,4 +1,4 @@
-JNR TRAINER 3.3.2
+JNR TRAINER 3.3.3
 =================
 
 Alla prima installazione parte un tour guidato dell'app: Avanti e Indietro, oppure le frecce; Esc o "Salta il tour"
@@ -20,6 +20,8 @@ secondo campo; freccia sinistra o Spazio torna sul call. Se lo completi o lo cor
   scambio ancora vuoto      manda call corretto e rapporto, poi aspetta lo scambio: SM6GOB 5NN 001
 Se il corrispondente ti ha già passato il suo scambio non si ripete 5NN: con il campo vuoto Invio manda solo
 il call corretto e aspetta che tu scriva lo scambio; in DXpedition manda call corretto, TU e chiama.
+Se invece il corrispondente ha ripetuto solo il suo nominativo, per lui il QSO non è concluso: anche con lo
+scambio già scritto Invio manda call e rapporto, e l'Invio dopo mette a log.
 Se non hai cambiato il call, Invio manda TU (scambio scritto) o ripete call e rapporto (vuoto).
 In DXpedition, se correggi il call dopo averlo trasmesso, Invio (o F2) manda call corretto e 5NN e
 aspetta la conferma del corrispondente. Un altro Invio, o F3, mette a log, manda TU e richiama.

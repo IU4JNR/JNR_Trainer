@@ -1,2 +1,2 @@
-it=Nuovo logo sull'icona dell'app e dell'installer.
-en=New logo on the app and installer icons.
+it=Corretto: dopo un nominativo sbagliato, Invio non mette più a log un QSO che il corrispondente non ha concluso.
+en=Fixed: after a wrong callsign, Enter no longer logs a QSO the other station has not completed.
